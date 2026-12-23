@@ -19,6 +19,7 @@ Non-profit static web portal for Portoscuso (Sulcis, Sardinia), built with Astro
 5. **Freshness metadata (`INV-6`):** every `PracticalGuide` requires `updatedAt`, `sourceEntity`, and `reviewBy` (`rivedere_entro`) validated by Zod in `src/content/config.ts`.
 6. **Extensible i18n (`INV-8`):** add new languages via `src/i18n/locales.json` + dictionary + `src/content/*/<locale>/` without changing layout/routing code.
 7. **Design System (`DESIGN.md`):** follow `_bmad-output/initiative-portale-turistico-portoscuso/ux-system-portale-turistico-portoscuso/DESIGN.md` (*Pietra, Mare e Orizzonte* — warm Portoscuso stone `#F5F1E8`, deep sea `#0F2537`, trachyte `#8F6A48`, editorial serif display, fine SVG icons, zero UI emojis, WCAG 2.1 AA contrast).
+8. **One card format (owner's request, 2026-12-23):** every listing uses `src/components/Card.astro` (picture, date or category, title, place, text, details, links). Do not write card markup by hand in pages.
 
 ## Planning & Specs
 

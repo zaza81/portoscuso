@@ -1,6 +1,5 @@
 ---
-import { Image } from 'astro:assets';
-import EventLocation from './EventLocation.astro';
+import Card from './Card.astro';
 import { sectionPath, t } from '../i18n';
 import { getLocalizedEvent } from '../lib/content';
 import { formatDateRange, type EventRecord } from '../lib/freshness';
@@ -21,41 +20,25 @@ const img = getCuratedImage(event.imageKey, locale);
 const href = `${sectionPath(locale, 'events')}${event.slug}/`;
 ---
 
-<article class="card">
-  <div class="card-top">
-    {img && (
-      <div class={`card-media${img.kind === 'graphic' ? ' card-media--graphic' : ''}`}>
-        <a class="card-media-link" href={href} tabindex="-1">
-          <Image
-            src={img.src}
-            alt={img.alt}
-            widths={[480, 720]}
-            sizes="(max-width: 768px) 100vw, 360px"
-            format="webp"
-          />
-        </a>
-      </div>
+<Card
+  title={content.title}
+  tag={dateLabel}
+  tagStyle={isTbd ? 't-stone' : 't-fresh'}
+  place={event.location}
+  text={content.summary}
+  href={href}
+  image={img}
+  icon="calendar"
+>
+  <div class="meta-line" slot="details">
+    {isTbd && <span>{t(locale, 'events.status.tbd')}</span>}
+    {!isTbd && content.schedule.length > 1 && (
+      <span>{t(locale, 'events.count').replace('{count}', String(content.schedule.length))}</span>
     )}
-    <div class="meta-line">
-      <span class={`tag ${isTbd ? 't-stone' : 't-fresh'}`}>
-        {!isTbd && <span class="meta-dot" aria-hidden="true"></span>}
-        {dateLabel}
-      </span>
-      {!isTbd && content.schedule.length > 1 && (
-        <span class="tag t-sea">
-          {t(locale, 'events.count').replace('{count}', String(content.schedule.length))}
-        </span>
-      )}
-      {isTbd && <span>· {t(locale, 'events.status.tbd')}</span>}
-      {content.italianOnly && <span class="tag t-sea">{t(locale, 'events.itOnly')}</span>}
-    </div>
-    <h3>
-      <a class="card-title-link" href={href}>{content.title}</a>
-    </h3>
-    <EventLocation location={event.location} />
-    <p class="muted">{content.summary}</p>
+    {!isTbd && content.schedule.length <= 1 && event.startTime && (
+      <span>{event.endTime ? `${event.startTime} – ${event.endTime}` : event.startTime}</span>
+    )}
+    {content.italianOnly && <span>{t(locale, 'events.itOnly')}</span>}
   </div>
-  <a class="link-arrow" href={href}>
-    {t(locale, 'events.readMore')}
-  </a>
-</article>
+  <a class="link-arrow" href={href} slot="actions">{t(locale, 'events.readMore')}</a>
+</Card>

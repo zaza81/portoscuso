@@ -1,0 +1,82 @@
+---
+import { Image } from 'astro:assets';
+import EventLocation from './EventLocation.astro';
+import type { LocalizedImage } from '../lib/images';
+import { CARD_ICONS, type CardIcon } from '../lib/card-icons';
+
+/**
+ * The one card used in every section. The order never changes: picture, date or category,
+ * title, place, text, details, links. An element that is missing still keeps its space.
+ */
+interface Props {
+  title: string;
+  tag: string;
+  tagStyle?: 't-sea' | 't-stone' | 't-fresh';
+  place: string;
+  text?: string;
+  /** Page the card opens. Text is shortened only when that page repeats it in full. */
+  href?: string;
+  /** Where the picture leads when the card has no page of its own. */
+  imageHref?: string;
+  image?: LocalizedImage | null;
+  icon: CardIcon;
+  logo?: boolean;
+  [attribute: `data-${string}`]: string | undefined;
+}
+
+const { title, tag, tagStyle = 't-stone', place, text, href, imageHref, image, icon, logo = false, ...data } = Astro.props;
+const target = href ?? imageHref;
+const external = !href && Boolean(imageHref);
+---
+
+<article class="card card--uniform" {...data}>
+  <div
+    class:list={[
+      'card-media',
+      image?.kind === 'graphic' && 'card-media--graphic',
+      image?.kind === 'graphic' && logo && 'card-media--logo',
+    ]}
+  >
+    {image ? (
+      <>
+        <a
+          class="card-media-link"
+          href={target}
+          tabindex="-1"
+          target={external ? '_blank' : undefined}
+          rel={external ? 'noopener' : undefined}
+        >
+          <Image
+            src={image.src}
+            alt={image.alt}
+            widths={[480, 720]}
+            sizes="(max-width: 768px) 100vw, 360px"
+            format="webp"
+          />
+        </a>
+        <p class="photo-credit">
+          <a href={image.licenseUrl} target="_blank" rel="noopener" title={image.credit}>{image.credit}</a>
+        </p>
+      </>
+    ) : (
+      <div class="card-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+          {CARD_ICONS[icon].map((d) => <path d={d} />)}
+        </svg>
+      </div>
+    )}
+  </div>
+  <div class="meta-line card-tag">
+    <span class={`tag ${tagStyle}`} title={tag}>
+      {tagStyle === 't-fresh' && <span class="meta-dot" aria-hidden="true"></span>}
+      {tag}
+    </span>
+  </div>
+  <h3 class="card-title">
+    {href ? <a class="card-title-link" href={href} title={title}>{title}</a> : title}
+  </h3>
+  <div class="card-place"><EventLocation location={place} /></div>
+  <p class:list={['muted', 'card-text', href && 'card-text--short']}>{text}</p>
+  <div class="card-details"><slot name="details" /></div>
+  <div class="actions card-actions"><slot name="actions" /></div>
+</article>

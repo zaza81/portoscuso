@@ -302,9 +302,6 @@ a { color: var(--color-accent-sea); text-underline-offset: 3px; }
 /* The directory is long: tighter cards on phones */
 @media (max-width: 639px) {
   .activity-section .grid-3 { gap: var(--space-4); margin-bottom: var(--space-8); }
-  .activity-section .card { padding: var(--space-4); gap: var(--space-2); }
-  .activity-section .card-media { margin: calc(-1 * var(--space-4)) calc(-1 * var(--space-4)) var(--space-2); }
-  .activity-section .card-media img { height: 136px; }
 }
 
 .market-title { margin: var(--space-2) 0 4px; font-size: 0.9rem; font-weight: 600; }
@@ -375,7 +372,7 @@ h3 {
 
 .grid-2, .grid-3 {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-5);
   margin-bottom: var(--space-10);
 }
@@ -387,7 +384,10 @@ h3 {
 }
 @media (min-width: 768px) {
   .grid-2 { grid-template-columns: repeat(2, 1fr); gap: var(--space-6); }
-  .grid-3 { grid-template-columns: repeat(3, 1fr); gap: var(--space-6); }
+  .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
+}
+@media (min-width: 1024px) {
+  .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 .card {
@@ -1123,4 +1123,59 @@ h3 {
   stroke-width: 1.5;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+
+/* One card format for every section: each element has its own row and keeps its space even when
+   empty. On wide screens the rows are shared (subgrid), so they line up from card to card. */
+.card--uniform { justify-content: flex-start; gap: var(--space-2); min-width: 0; }
+.card--uniform > * { min-width: 0; }
+.card--uniform .card-media {
+  display: flex;
+  flex-direction: column;
+  height: 224px;
+  margin-bottom: var(--space-2);
+}
+.card--uniform .card-media-link { flex: 1; min-height: 0; }
+.card--uniform .card-media img { height: 100%; }
+.card--uniform .photo-credit { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.card-icon { flex: 1; display: grid; place-items: center; color: var(--color-ink-stone-dark); }
+.card-tag { min-height: 26px; align-items: flex-start; }
+.card-tag .tag { display: block; max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.card-tag .meta-dot { display: inline-block; margin-right: 6px; vertical-align: middle; }
+.card--uniform .card-title { margin: 0; min-height: 2lh; }
+.card-place .event-location { margin: 0; min-height: calc(2lh + 10px); align-items: center; }
+.card-place .event-location svg { margin-top: 0; }
+.card-text { min-height: 4lh; }
+.card-title .card-title-link {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+.card-text--short {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  overflow: hidden;
+}
+.card-details { min-height: 56px; }
+.card-details .meta-line > span:last-child:not(:first-child) {
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.card-actions { margin-top: auto; column-gap: var(--space-4); row-gap: 0; }
+.card-actions .link-arrow { min-height: 44px; }
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 768px) {
+    .grid-3 > .card--uniform:not([hidden]) {
+      display: grid;
+      grid-row: span 7;
+      grid-template-rows: subgrid;
+    }
+    .card-actions { margin-top: 0; align-content: flex-start; }
+  }
 }

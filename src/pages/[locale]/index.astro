@@ -1,11 +1,12 @@
 ---
 import { Image } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Card from '../../components/Card.astro';
 import EventCard from '../../components/EventCard.astro';
 import WhatsAppBanner from '../../components/WhatsAppBanner.astro';
 import { homePath, LOCALES, sectionPath, t } from '../../i18n';
 import { getActiveEvents, guidePath } from '../../lib/content';
-import { getCuratedImage } from '../../lib/images';
+import { getBusinessImage, getCuratedImage } from '../../lib/images';
 import { websiteJsonLd } from '../../lib/structured-data';
 
 export function getStaticPaths() {
@@ -105,59 +106,44 @@ const quickLinks = [
     </div>
 
     <div class="grid-3">
-      <article class="card">
-        <div class="card-top">
-          <div class="meta-line">
-            <span class="tag t-sea">{t(locale, 'home.activities.kicker')}</span>
-          </div>
-          <h3>
-            <a class="card-title-link" href={sectionPath(locale, 'activities')}>
-              {t(locale, 'home.activities.title')}
-            </a>
-          </h3>
-          <p class="muted">{t(locale, 'home.activities.desc')}</p>
-        </div>
-        <a class="link-arrow" href={sectionPath(locale, 'activities')}>
-          {t(locale, 'home.activities.cta')}
-        </a>
-      </article>
+      <Card
+        title={t(locale, 'home.activities.title')}
+        tag={t(locale, 'home.activities.kicker')}
+        tagStyle="t-sea"
+        place="Portoscuso"
+        text={t(locale, 'home.activities.desc')}
+        href={sectionPath(locale, 'activities')}
+        image={getCuratedImage('comune-la-caletta', locale)}
+        icon="place"
+      >
+        <a class="link-arrow" href={sectionPath(locale, 'activities')} slot="actions">{t(locale, 'home.activities.cta')}</a>
+      </Card>
 
-      <article class="card">
-        <div class="card-top">
-          <div class="meta-line">
-            <span class="tag t-stone">{t(locale, 'home.guide.kicker')}</span>
-          </div>
-          <h3>
-            <a class="card-title-link" href={sectionPath(locale, 'guide')}>
-              {t(locale, 'home.guide.title')}
-            </a>
-          </h3>
-          <p class="muted">{t(locale, 'home.guide.desc')}</p>
-        </div>
-        <a class="link-arrow" href={sectionPath(locale, 'guide')}>
-          {t(locale, 'home.guide.cta')}
-        </a>
-      </article>
+      <Card
+        title={t(locale, 'home.guide.title')}
+        tag={t(locale, 'home.guide.kicker')}
+        tagStyle="t-stone"
+        place="Portoscuso"
+        text={t(locale, 'home.guide.desc')}
+        href={sectionPath(locale, 'guide')}
+        image={getCuratedImage('torre-spagnola', locale)}
+        icon="place"
+      >
+        <a class="link-arrow" href={sectionPath(locale, 'guide')} slot="actions">{t(locale, 'home.guide.cta')}</a>
+      </Card>
 
-      <article class="card">
-        <div class="card-top">
-          <div class="meta-line">
-            <span class="tag t-fresh">
-              <span class="meta-dot" aria-hidden="true"></span>
-              COSIR · 116117 · 112
-            </span>
-          </div>
-          <h3>
-            <a class="card-title-link" href={sectionPath(locale, 'info')}>
-              {t(locale, 'home.info.title')}
-            </a>
-          </h3>
-          <p class="muted">{t(locale, 'home.info.desc')}</p>
-        </div>
-        <a class="link-arrow" href={sectionPath(locale, 'info')}>
-          {t(locale, 'home.info.cta')}
-        </a>
-      </article>
+      <Card
+        title={t(locale, 'home.info.title')}
+        tag={t(locale, 'home.info.kicker')}
+        tagStyle="t-stone"
+        place="Portoscuso"
+        text={t(locale, 'home.info.desc')}
+        href={sectionPath(locale, 'info')}
+        image={getBusinessImage(752725989, locale)}
+        icon="travel"
+      >
+        <a class="link-arrow" href={sectionPath(locale, 'info')} slot="actions">{t(locale, 'home.info.cta')}</a>
+      </Card>
     </div>
   </main>
 </BaseLayout>

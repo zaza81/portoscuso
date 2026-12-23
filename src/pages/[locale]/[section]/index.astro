@@ -1,6 +1,6 @@
 ---
-import { Image } from 'astro:assets';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Card from '../../../components/Card.astro';
 import EventCard from '../../../components/EventCard.astro';
 import FreshnessBadge from '../../../components/FreshnessBadge.astro';
 import WhatsAppBanner from '../../../components/WhatsAppBanner.astro';
@@ -23,6 +23,7 @@ import {
   isBeachPlace,
   leafSlug,
 } from '../../../lib/content';
+import { GUIDE_ICONS } from '../../../lib/card-icons';
 import { getBusinessImage, getCuratedImage } from '../../../lib/images';
 import { telHref } from '../../../lib/localize';
 import { formatOpeningHours } from '../../../lib/opening-hours';
@@ -85,6 +86,7 @@ const structuredData = [
     itemListJsonLd(sec.title, sec.items.map((item) => businessJsonLd(item, getLocalizedBusiness(item, locale).notes))),
   ),
 ];
+const shortPlace = (address?: string) => address?.split(',')[0] ?? 'Portoscuso';
 const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.name')}`;
 ---
 
@@ -211,55 +213,25 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
                       ? googleMapsDirectionsUrl({ lat: entry.data.lat, lon: entry.data.lon })
                       : null;
                   return (
-                    <article
-                      class="card"
+                    <Card
+                      title={entry.data.title}
+                      tag={entry.data.category}
+                      tagStyle="t-sea"
+                      place={shortPlace(entry.data.address)}
+                      text={entry.data.summary}
+                      href={placeHref}
+                      image={placeImg}
+                      icon="place"
                       data-item-group="beaches"
                       data-item-search={`${entry.data.title} ${entry.data.summary} ${entry.data.address ?? ''} ${entry.data.category} spiaggia spiagge mare beach`.toLowerCase()}
                     >
-                      <div class="card-top">
-                        {placeImg && (
-                          <div class="card-media">
-                            <a class="card-media-link" href={placeHref} tabindex="-1">
-                              <Image
-                                src={placeImg.src}
-                                alt={placeImg.alt}
-                                widths={[480, 720]}
-                                sizes="(max-width: 768px) 100vw, 360px"
-                                format="webp"
-                              />
-                            </a>
-                            <p class="photo-credit">
-                              <a href={placeImg.licenseUrl} target="_blank" rel="noopener">
-                                {placeImg.credit}
-                              </a>
-                            </p>
-                          </div>
-                        )}
-                        <div class="meta-line">
-                          <span class="tag t-sea">{entry.data.category}</span>
-                        </div>
-                        <h3>
-                          <a class="card-title-link" href={placeHref}>{entry.data.title}</a>
-                        </h3>
-                        <p class="muted">{entry.data.summary}</p>
-                      </div>
-                      <div class="actions">
-                        <a class="link-arrow" href={placeHref}>
-                          {t(locale, 'activities.beachDetails')}
+                      <a class="link-arrow" href={placeHref} slot="actions">{t(locale, 'activities.beachDetails')}</a>
+                      {gmapsHref && (
+                        <a class="link-arrow link-quiet" href={gmapsHref} target="_blank" rel="noopener" slot="actions">
+                          {t(locale, 'activities.directions')}
                         </a>
-                        {gmapsHref && (
-                          <a
-                            class="link-arrow"
-                            style="color: var(--color-ink-muted);"
-                            href={gmapsHref}
-                            target="_blank"
-                            rel="noopener"
-                          >
-                            {t(locale, 'activities.directions')}
-                          </a>
-                        )}
-                      </div>
-                    </article>
+                      )}
+                    </Card>
                   );
                 })}
               </div>
@@ -276,51 +248,19 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
                   const bizImg = getBusinessImage(item.osmId, locale);
                   const gmapsHref = googleMapsDirectionsUrl(item);
                   return (
-                    <article
-                      class="card"
+                    <Card
+                      title={item.name}
+                      tag={content.category}
+                      place={item.address ?? 'Portoscuso'}
+                      text={content.notes}
+                      imageHref={item.website ?? gmapsHref}
+                      image={bizImg}
+                      logo={true}
+                      icon={stalls.length > 0 ? 'market' : 'place'}
                       data-item-group={item.group}
                       data-item-search={`${item.name} ${item.address ?? ''} ${item.categoryIt} ${item.categoryEn} ${content.category} ${item.notesIt ?? ''} ${item.notesEn ?? ''} ${content.notes ?? ''} ${stalls.join(' ')}`.toLowerCase()}
                     >
-                      <div class="card-top">
-                        {bizImg && (
-                          <div
-                            class={`card-media${bizImg.kind === 'graphic' ? ' card-media--graphic card-media--logo' : ''}`}
-                          >
-                            <a
-                              class="card-media-link"
-                              href={item.website ?? gmapsHref}
-                              target="_blank"
-                              rel="noopener"
-                              tabindex="-1"
-                            >
-                              <Image
-                                src={bizImg.src}
-                                alt={bizImg.alt}
-                                widths={[480, 720]}
-                                sizes="(max-width: 768px) 100vw, 360px"
-                                format="webp"
-                              />
-                            </a>
-                            <p class="photo-credit">
-                              <a href={bizImg.licenseUrl} target="_blank" rel="noopener">
-                                {bizImg.credit}
-                              </a>
-                            </p>
-                          </div>
-                        )}
-                        <div class="meta-line">
-                          <span class="tag t-stone">
-                            {content.category}
-                          </span>
-                        </div>
-                        <h3>{item.name}</h3>
-                        {item.address && <p class="muted">{item.address}</p>}
-                        {item.openingHours &&
-                          formatOpeningHours(item.openingHours, locale).map((line) => <p class="muted">{line}</p>)}
-                        {item.phone && (
-                          <a class="card-phone" href={telHref(item.phone)}>{item.phone}</a>
-                        )}
-                        {content.notes && <p class="muted">{content.notes}</p>}
+                      <Fragment slot="details">
                         {stalls.length > 0 && (
                           <div>
                             <p class="market-title">{t(locale, 'market.title')}</p>
@@ -329,8 +269,11 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
                             </ul>
                           </div>
                         )}
-                      </div>
-                      <div class="actions">
+                        {item.openingHours &&
+                          formatOpeningHours(item.openingHours, locale).map((line) => <p class="muted">{line}</p>)}
+                        {item.phone && <a class="card-phone" href={telHref(item.phone)}>{item.phone}</a>}
+                      </Fragment>
+                      <Fragment slot="actions">
                         {item.guide === 'regole-e-collegamenti' && (
                           <a class="link-arrow" href={ferryHref}>{t(locale, 'activities.ferryLink')}</a>
                         )}
@@ -338,13 +281,7 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
                           {t(locale, 'activities.directions')}
                         </a>
                         {item.website && (
-                          <a
-                            class="link-arrow"
-                            style="color: var(--color-ink-muted);"
-                            href={item.website}
-                            target="_blank"
-                            rel="noopener"
-                          >
+                          <a class="link-arrow link-quiet" href={item.website} target="_blank" rel="noopener">
                             {t(locale, 'activities.website')}
                           </a>
                         )}
@@ -353,8 +290,8 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
                             {t(locale, 'activities.fixOsm')}
                           </a>
                         )}
-                      </div>
-                    </article>
+                      </Fragment>
+                    </Card>
                   );
                 })}
               </div>
@@ -414,7 +351,7 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
                   const hay = card.getAttribute('data-item-search') || '';
                   const matchText = !q || hay.includes(q);
                   const show = matchGroup && matchText;
-                  card.style.display = show ? 'flex' : 'none';
+                  card.hidden = !show;
                   if (show) {
                     secVisible += 1;
                     visible += 1;
@@ -478,45 +415,24 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
             const placeImg = getCuratedImage(entry.data.imageKey, locale);
             const placeHref = `${sectionPath(locale, 'guide')}${slug}/`;
             return (
-              <article class="card">
-                <div class="card-top">
-                  {placeImg && (
-                    <div class={`card-media${placeImg.kind === 'graphic' ? ' card-media--graphic' : ''}`}>
-                      <a class="card-media-link" href={placeHref} tabindex="-1">
-                        <Image
-                          src={placeImg.src}
-                          alt={placeImg.alt}
-                          widths={[480, 720]}
-                          sizes="(max-width: 768px) 100vw, 360px"
-                          format="webp"
-                        />
-                      </a>
-                      <p class="photo-credit">
-                        <a href={placeImg.licenseUrl} target="_blank" rel="noopener">
-                          {placeImg.credit}
-                        </a>
-                      </p>
-                    </div>
-                  )}
-                  <div class="meta-line">
-                    <span class="tag t-stone">{entry.data.category}</span>
-                    {entry.data.address && <span>{entry.data.address.split(',')[0]}</span>}
-                  </div>
-                  <h3>
-                    <a class="card-title-link" href={placeHref}>{entry.data.title}</a>
-                  </h3>
-                  <p class="muted">{entry.data.summary}</p>
-                  <FreshnessBadge
-                    locale={locale}
-                    updatedAt={entry.data.updatedAt}
-                    sourceEntity={entry.data.sourceEntity}
-                    reviewBy={entry.data.reviewBy}
-                  />
-                </div>
-                <a class="link-arrow" href={placeHref}>
-                  {t(locale, 'guide.readMore')}
-                </a>
-              </article>
+              <Card
+                title={entry.data.title}
+                tag={entry.data.category}
+                place={shortPlace(entry.data.address)}
+                text={entry.data.summary}
+                href={placeHref}
+                image={placeImg}
+                icon="place"
+              >
+                <FreshnessBadge
+                  slot="details"
+                  locale={locale}
+                  updatedAt={entry.data.updatedAt}
+                  sourceEntity={entry.data.sourceEntity}
+                  reviewBy={entry.data.reviewBy}
+                />
+                <a class="link-arrow" href={placeHref} slot="actions">{t(locale, 'guide.readMore')}</a>
+              </Card>
             );
           })}
         </div>
@@ -548,26 +464,23 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
             const slug = leafSlug(entry.id);
             const infoHref = `${sectionPath(locale, 'info')}${slug}/`;
             return (
-              <article class="card">
-                <div class="card-top">
-                  <div class="meta-line">
-                    <span class="tag t-stone">{entry.data.category}</span>
-                  </div>
-                  <h3>
-                    <a class="card-title-link" href={infoHref}>{entry.data.title}</a>
-                  </h3>
-                  <p class="muted">{entry.data.summary}</p>
-                  <FreshnessBadge
-                    locale={locale}
-                    updatedAt={entry.data.updatedAt}
-                    sourceEntity={entry.data.sourceEntity}
-                    reviewBy={entry.data.reviewBy}
-                  />
-                </div>
-                <a class="link-arrow" href={infoHref}>
-                  {t(locale, 'info.readMore')}
-                </a>
-              </article>
+              <Card
+                title={entry.data.title}
+                tag={entry.data.category}
+                place={shortPlace(entry.data.address)}
+                text={entry.data.summary}
+                href={infoHref}
+                icon={GUIDE_ICONS[locale === 'it' ? slug : (entry.data.translationSlug ?? slug)] ?? 'place'}
+              >
+                <FreshnessBadge
+                  slot="details"
+                  locale={locale}
+                  updatedAt={entry.data.updatedAt}
+                  sourceEntity={entry.data.sourceEntity}
+                  reviewBy={entry.data.reviewBy}
+                />
+                <a class="link-arrow" href={infoHref} slot="actions">{t(locale, 'info.readMore')}</a>
+              </Card>
             );
           })}
         </div>
