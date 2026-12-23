@@ -18,7 +18,7 @@ import {
 import { buildEventIcs, formatDateRange, type EventRecord } from '../../../lib/freshness';
 import { getCuratedImage } from '../../../lib/images';
 import { localizedField, telHref } from '../../../lib/localize';
-import { eventJsonLd, guideJsonLd, placeJsonLd } from '../../../lib/structured-data';
+import { eventJsonLd, faqJsonLd, guideJsonLd, placeJsonLd } from '../../../lib/structured-data';
 
 type DetailProps =
   | {
@@ -155,6 +155,9 @@ const structuredData = [
     : props.sectionKey === 'guide'
       ? placeJsonLd(props.entry.data, alternateSlugs.it, urls)
       : guideJsonLd(props.entry.data, locale, urls),
+  props.sectionKey === 'info' && alternateSlugs.it === 'domande-frequenti'
+    ? faqJsonLd(props.entry.body, locale, urls.url)
+    : null,
 ];
 const guideAttachments =
   props.sectionKey === 'info' ? (props.entry.data.attachments ?? []) : [];

@@ -9,6 +9,7 @@ export const CARD_ICONS = {
   medical: ['M4 4h16v16H4z', 'M12 8v8M8 12h8'],
   phone: ['M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z'],
   parking: ['M4 4h16v16H4z', 'M10 17V7h3.5a3 3 0 0 1 0 6H10'],
+  question: ['M4 4h16v12h-8l-4 4v-4H4z', 'M9.8 8.5a2.2 2.2 0 1 1 3.2 2c-.7.3-1 .7-1 1.3M12 13.7h.01'],
   edit: ['M4 20l1-4L16 5l3 3L8 19z', 'M14 7l3 3M12 20h8'],
 } as const;
 
@@ -23,4 +24,5 @@ export const GUIDE_ICONS: Record<string, CardIcon> = {
   'numeri-utili': 'phone',
   parcheggi: 'parking',
   'aggiorna-su-osm': 'edit',
+  'domande-frequenti': 'question',
 };

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { EventRecord } from './freshness';
-import { breadcrumbJsonLd, businessJsonLd, eventJsonLd, romeOffset, serializeJsonLd } from './structured-data';
+import { breadcrumbJsonLd, businessJsonLd, eventJsonLd, faqJsonLd, romeOffset, serializeJsonLd } from './structured-data';
 
 const event: EventRecord = {
   id: 'x', slug: 'x', title: 'X', startDate: '2027-07-10', endDate: '2027-07-10', startTime: '21:00',
@@ -22,6 +22,14 @@ describe('structured data', () => {
     const shop = { osmType: 'node', osmId: 1, name: 'A', group: 'shop', categoryIt: 'Supermercato', categoryEn: '', lat: 1, lon: 2 } as const;
     expect(businessJsonLd({ ...shop, openingHours: 'Mo-Su 08:00-20:30' })).toMatchObject({ '@type': 'GroceryStore', openingHours: 'Mo-Su 08:00-20:30' });
     expect(businessJsonLd({ ...shop, openingHours: 'Mo,We-Su 18:30-23:00; PH closed' })).not.toHaveProperty('openingHours');
+  });
+
+  it('reads questions and plain-text answers from a guide', () => {
+    const faq = faqJsonLd('Intro\n\n### When?\nAt **06:10**. [More](/en/x/).\n\n### Where?\nHere.\n', 'en');
+    expect(faq.mainEntity).toEqual([
+      { '@type': 'Question', name: 'When?', acceptedAnswer: { '@type': 'Answer', text: 'At 06:10. More.' } },
+      { '@type': 'Question', name: 'Where?', acceptedAnswer: { '@type': 'Answer', text: 'Here.' } },
+    ]);
   });
 
   it('skips breadcrumbs without absolute addresses and cannot break out of the script tag', () => {

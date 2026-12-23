@@ -109,6 +109,32 @@ export function guideJsonLd(
   };
 }
 
+/** Questions and answers of a guide written as "### Question?" followed by the answer. */
+export function faqJsonLd(markdown: string, locale: string, url?: string): JsonLd {
+  const plain = (text: string) =>
+    text
+      .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+      .replace(/\*\*/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  return {
+    '@type': 'FAQPage',
+    inLanguage: locale,
+    url,
+    mainEntity: markdown
+      .split(/^### /m)
+      .slice(1)
+      .map((block) => {
+        const [question, ...answer] = block.split('\n');
+        return {
+          '@type': 'Question',
+          name: plain(question),
+          acceptedAnswer: { '@type': 'Answer', text: plain(answer.join('\n')) },
+        };
+      }),
+  };
+}
+
 const TYPE_BY_CATEGORY: Array<[RegExp, string]> = [
   [/Traghetti/, 'BoatTerminal'],
   [/Porticciolo/, 'Place'],

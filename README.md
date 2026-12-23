@@ -46,4 +46,5 @@ npm run sync:osm    # Aggiorna src/data/generated/osm-businesses.json da OpenStr
 
 ## Da aggiornare a scadenza
 - **Orari dei traghetti** (guida «Regole Spiagge, Porti e Traghetti», in tutte le lingue): quelli attuali valgono fino al 30 giugno 2027.
+- **Domande frequenti** (in tutte le lingue): ripete orari e prezzi dei traghetti e giorni della differenziata, quindi va corretta insieme alle altre guide.
 - **Calendario della differenziata**: valido fino a gennaio 2027.
