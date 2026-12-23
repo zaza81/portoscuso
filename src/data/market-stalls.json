@@ -1,0 +1,25 @@
+{
+  "_nota": "Attività dentro il Mercato Civico (id OpenStreetMap). 'names' è facoltativo: quando si conoscono i nomi, aggiungerli in ordine alfabetico e appariranno accanto al tipo. Tipi: bar, fish, produce, meat.",
+  "2438678617": [
+    {
+      "kind": "bar",
+      "count": 1,
+      "names": []
+    },
+    {
+      "kind": "fish",
+      "count": 2,
+      "names": []
+    },
+    {
+      "kind": "produce",
+      "count": 2,
+      "names": []
+    },
+    {
+      "kind": "meat",
+      "count": 3,
+      "names": []
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import EventLocation from '../../../components/EventLocation.astro';
+import FreshnessBadge from '../../../components/FreshnessBadge.astro';
+import LocationCard from '../../../components/LocationCard.astro';
+import { getLocaleDef, LOCALES, sectionPath, t, withBase, type SectionKey } from '../../../i18n';
+import {
+  getActiveEvents,
+  getAlternateSlugs,
+  getGuidesByLocale,
+  getLocalizedEvent,
+  getPlacesByLocale,
+  isBeachPlace,
+  leafSlug,
+} from '../../../lib/content';
+import { buildEventIcs, formatDateRange, type EventRecord } from '../../../lib/freshness';
+import { getCuratedImage } from '../../../lib/images';
+import { localizedField, telHref } from '../../../lib/localize';
+import { eventJsonLd, guideJsonLd, placeJsonLd } from '../../../lib/structured-data';
+
+type DetailProps =
+  | {
+      sectionKey: 'events';
+      event: EventRecord;
+    }
+  | {
+      sectionKey: 'guide';
+      entry: CollectionEntry<'places'>;
+    }
+  | {
+      sectionKey: 'info';
+      entry: CollectionEntry<'guides'>;
+    };
+
+export async function getStaticPaths() {
+  const paths: Array<{
+    params: { locale: string; section: string; slug: string };
+    props: DetailProps;
+  }> = [];
+
+  const activeEvents = getActiveEvents();
+
+  for (const loc of LOCALES) {
+    for (const event of activeEvents) {
+      paths.push({
+        params: {
+          locale: loc.code,
+          section: loc.routes.events,
+          slug: event.slug,
+        },
+        props: { sectionKey: 'events', event },
+      });
+    }
+
+    const places = await getPlacesByLocale(loc.code);
+    for (const entry of places) {
+      paths.push({
+        params: {
+          locale: loc.code,
+          section: loc.routes.guide,
+          slug: leafSlug(entry.id),
+        },
+        props: { sectionKey: 'guide', entry },
+      });
+    }
+
+    const guides = await getGuidesByLocale(loc.code);
+    for (const entry of guides) {
+      paths.push({
+        params: {
+          locale: loc.code,
+          section: loc.routes.info,
+          slug: leafSlug(entry.id),
+        },
+        props: { sectionKey: 'info', entry },
+      });
+    }
+  }
+
+  return paths;
+}
+
+const { locale } = Astro.params;
+const props = Astro.props as DetailProps;
+const localeDef = getLocaleDef(locale);
+
+const alternateSlugs: Record<string, string> =
+  props.sectionKey === 'events'
+    ? Object.fromEntries(LOCALES.map((loc) => [loc.code, props.event.slug]))
+    : await getAlternateSlugs(props.entry);
+
+const isBeachDetail = props.sectionKey === 'guide' && isBeachPlace(props.entry);
+const backHref = isBeachDetail
+  ? sectionPath(locale, 'activities')
+  : sectionPath(locale, props.sectionKey as SectionKey);
+const backLabel = isBeachDetail
+  ? t(locale, 'activities.back')
+  : props.sectionKey === 'events'
+    ? t(locale, 'events.back')
+    : props.sectionKey === 'guide'
+      ? t(locale, 'guide.back')
+      : t(locale, 'info.back');
+
+const evData = props.sectionKey === 'events' ? props.event : null;
+const evText = evData ? getLocalizedEvent(evData, locale) : null;
+const pageTitle = `${props.sectionKey === 'events' ? evText!.title : props.entry.data.title} — ${t(locale, 'brand.name')}`;
+const pageDescription = props.sectionKey === 'events' ? evText!.summary : props.entry.data.summary;
+
+const rendered = props.sectionKey !== 'events' ? await props.entry.render() : null;
+const Content = rendered?.Content;
+
+const evIsTbd = evData?.dateStatus === 'tbd';
+const evImg = getCuratedImage(evData?.imageKey, locale);
+const evPoster = getCuratedImage(evData?.posterKey, locale);
+const evTitle = evText?.title ?? '';
+const evCategory = evText?.category ?? t(locale, 'events.kicker');
+const evExpectedPeriod = evText?.expectedPeriod ?? '2027';
+const evRecurringNote = evText?.recurringNote;
+const evSummary = evText?.summary ?? '';
+const evDetails = evText?.details ?? [];
+const evTips = evText?.tips ?? [];
+const evSchedule = evText?.schedule ?? [];
+const evAttachments = evData?.attachments ?? [];
+const evHours = evData
+  ? evIsTbd
+    ? t(locale, 'events.status.tbd')
+    : evData.startTime && evData.endTime
+      ? `${evData.startTime} – ${evData.endTime}`
+      : (evData.startTime ?? evData.timeLabel ?? (evSchedule.length ? t(locale, 'events.time.seeProgram') : '—'))
+  : '';
+const PHONE = /(\+?\d[\d ]{7,}\d)/;
+const evContactParts = (evData?.organizerContact ?? '')
+  .split(PHONE)
+  .map((text) => ({ text, tel: PHONE.test(text) ? telHref(text) : null }));
+const evCost = evText?.cost;
+const evBookingNote = evText?.bookingNote;
+const evIcsHref =
+  evData && evText && !evIsTbd
+    ? `data:text/calendar;charset=utf-8,${encodeURIComponent(buildEventIcs(evData, evText))}`
+    : '';
+const primaryAttachmentUrl = evAttachments[0] && withBase(evAttachments[0].url);
+
+const placeImg =
+  props.sectionKey === 'guide' ? getCuratedImage(props.entry.data.imageKey, locale) : null;
+const guidePoster =
+  props.sectionKey === 'info' ? getCuratedImage(props.entry.data.posterKey, locale) : null;
+const pageUrl = Astro.site && new URL(Astro.url.pathname, Astro.site).href;
+const cover = evImg ?? placeImg ?? guidePoster;
+const urls = { url: pageUrl, image: Astro.site && cover ? new URL(cover.src.src, Astro.site).href : undefined };
+const structuredData = [
+  props.sectionKey === 'events'
+    ? eventJsonLd(props.event, evText!, urls)
+    : props.sectionKey === 'guide'
+      ? placeJsonLd(props.entry.data, alternateSlugs.it, urls)
+      : guideJsonLd(props.entry.data, locale, urls),
+];
+const guideAttachments =
+  props.sectionKey === 'info' ? (props.entry.data.attachments ?? []) : [];
+---
+
+<BaseLayout
+  locale={localeDef.code}
+  currentSection={props.sectionKey}
+  title={pageTitle}
+  description={pageDescription}
+  image={evImg ?? placeImg}
+  structuredData={structuredData}
+  pageName={props.sectionKey === 'events' ? evTitle : props.entry.data.title}
+  alternateSlugs={alternateSlugs}
+>
+  <main id="main" class="page-main wrap">
+    <p style="margin-bottom: var(--space-4);">
+      <a class="link-arrow" href={backHref}>{backLabel}</a>
+    </p>
+
+    {evData ? (
+      <>
+        <div class="sec-header">
+          <div>
+            <span class="kicker kicker-dark">{evCategory}</span>
+            <h1 class="page-title">{evTitle}</h1>
+          </div>
+          <div class="actions">
+            {evData.bookingEmail && (
+              <a
+                class="btn btn-primary"
+                href={`mailto:${evData.bookingEmail}?subject=${encodeURIComponent(evTitle)}`}
+              >
+                {t(locale, 'events.bookEmail')}
+              </a>
+            )}
+            {!evIsTbd && (
+              <a
+                class={evData.bookingEmail ? 'btn btn-secondary' : 'btn btn-primary'}
+                href={evIcsHref}
+                download={`${evData.slug}.ics`}
+              >
+                {t(locale, 'events.addToCalendar')}
+              </a>
+            )}
+            {evData.externalUrl && (
+              <a class="btn btn-secondary" href={evData.externalUrl} target="_blank" rel="noopener">
+                {evText?.externalLabel ?? t(locale, 'events.source.sardegnaturismo')}
+              </a>
+            )}
+          </div>
+        </div>
+
+        {evIsTbd && (
+          <div class="banner-review" role="status">
+            <strong>{t(locale, 'events.tbd.banner')}</strong>
+            {evRecurringNote && <span> · {evRecurringNote}</span>}
+          </div>
+        )}
+
+        {evBookingNote && (
+          <div class="banner-review" role="note">
+            <strong>{evBookingNote}</strong>
+            {evData.bookingEmail && (
+              <>
+                {' · '}
+                <a href={`mailto:${evData.bookingEmail}`}>{evData.bookingEmail}</a>
+              </>
+            )}
+          </div>
+        )}
+
+        <section class="event-facts" aria-label={evTitle}>
+          <div class="event-fact-item">
+            <span class="event-fact-label">
+              {evIsTbd ? t(locale, 'events.meta.period') : t(locale, 'events.meta.date')}
+            </span>
+            <span class="event-fact-value">
+              {evIsTbd ? evExpectedPeriod : formatDateRange(evData.startDate, evData.endDate, locale)}
+            </span>
+          </div>
+          <div class="event-fact-item">
+            <span class="event-fact-label">{t(locale, 'events.meta.time')}</span>
+            <span class="event-fact-value">{evHours}</span>
+          </div>
+          <div class="event-fact-item">
+            <span class="event-fact-label">{t(locale, 'events.meta.location')}</span>
+            <EventLocation location={evData.location} variant="inline" />
+          </div>
+          {evCost && (
+            <div class="event-fact-item">
+              <span class="event-fact-label">{t(locale, 'events.meta.cost')}</span>
+              <span class="event-fact-value">{evCost}</span>
+            </div>
+          )}
+          <div class="event-fact-item">
+            <span class="event-fact-label">{t(locale, 'events.meta.organizer')}</span>
+            <span class="event-fact-value">{evData.sourceEntity}</span>
+          </div>
+          {evData.organizerContact && (
+            <div class="event-fact-item">
+              <span class="event-fact-label">{t(locale, 'events.meta.contact')}</span>
+              <span class="event-fact-value">
+                {evContactParts.map((part) => (part.tel ? <a href={part.tel}>{part.text}</a> : <>{part.text}</>))}
+              </span>
+            </div>
+          )}
+        </section>
+
+        {evImg && evIsTbd ? (
+          <figure class="dateless-poster">
+            <Image
+              src={evImg.src}
+              alt={evImg.alt}
+              widths={[720, 1120]}
+              sizes="(max-width: 768px) 100vw, 1056px"
+              format="webp"
+            />
+            <figcaption class="dateless-poster-overlay">
+              <div>
+                <span class="kicker" style="margin-bottom: 4px;">
+                  Portoscuso · {evCategory}
+                </span>
+                <h2>{evTitle}</h2>
+                <EventLocation location={evData.location} variant="inverse" />
+                <p class="dateless-poster-meta">
+                  {t(locale, 'events.poster.datelessNote')}
+                </p>
+              </div>
+              <span class="tag t-review">
+                <span class="meta-dot review" aria-hidden="true"></span>
+                {evExpectedPeriod} · {t(locale, 'events.status.tbd')}
+              </span>
+            </figcaption>
+          </figure>
+        ) : evImg ? (
+          <figure class="detail-figure">
+            <Image
+              src={evImg.src}
+              alt={evImg.alt}
+              widths={[720, 1120]}
+              sizes="(max-width: 768px) 100vw, 1056px"
+              format="webp"
+            />
+            <figcaption>
+              {evImg.credit} ·{' '}
+              <a href={evImg.licenseUrl} target="_blank" rel="noopener">
+                {t(locale, 'image.source')}
+              </a>
+            </figcaption>
+          </figure>
+        ) : null}
+
+        <article class="prose">
+          <p><strong>{evSummary}</strong></p>
+          {evDetails.map((para) => <p>{para}</p>)}
+        </article>
+
+        {evSchedule.length > 0 && (
+          <section class="event-section">
+            <h2>{t(locale, 'events.section.program')}</h2>
+            <div class="schedule-list">
+              {evSchedule.map((step) => (
+                <div class="schedule-item">
+                  <div class="schedule-when">
+                    <span class="tag t-stone" style="align-self: flex-start;">
+                      {step.day}
+                    </span>
+                    <span class="schedule-time">{step.time}</span>
+                  </div>
+                  <div>
+                    <h3 style="margin-bottom: 4px;">
+                      {step.title}
+                    </h3>
+                    <p class="muted">
+                      {step.description}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {evTips.length > 0 && (
+          <section class="event-section">
+            <h2>{t(locale, 'events.section.tips')}</h2>
+            <div class="tips-box">
+              <ul class="tips-list">
+                {evTips.map((tip) => <li>{tip}</li>)}
+              </ul>
+            </div>
+          </section>
+        )}
+
+        {(evPoster || evAttachments.length > 0) && (
+          <section class="event-section">
+            <h2>{t(locale, 'events.section.poster')}</h2>
+            <div class="poster-layout">
+              {evPoster && (
+                <a
+                  class="poster-frame"
+                  href={primaryAttachmentUrl ?? evPoster.licenseUrl}
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <Image
+                    src={evPoster.src}
+                    alt={evPoster.alt}
+                    widths={[480, 760]}
+                    sizes="(max-width: 768px) 100vw, 320px"
+                    format="webp"
+                  />
+                </a>
+              )}
+              <div>
+                {evPoster && <p class="muted">{evPoster.credit}</p>}
+                {evAttachments.length > 0 && (
+                  <div class="attachment-list">
+                    {evAttachments.map((att) => (
+                      <div class="attachment-row">
+                        <div>
+                          <div class="meta-line">
+                            <span class="tag t-sea">{att.format}</span>
+                            {att.size && <span>{att.size}</span>}
+                          </div>
+                          <strong style="display: block; margin-top: 4px;">
+                            {localizedField(att, 'label', locale)}
+                          </strong>
+                        </div>
+                        <a class="btn btn-primary" href={withBase(att.url)} target="_blank" rel="noopener">
+                          {t(locale, 'events.downloadAttachment')} ↗
+                        </a>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {evData.lat !== undefined && evData.lon !== undefined && (
+          <LocationCard
+            locale={locale}
+            label={evData.location}
+            address={evData.address}
+            lat={evData.lat}
+            lon={evData.lon}
+          />
+        )}
+      </>
+    ) : props.sectionKey !== 'events' && Content ? (
+      <>
+        <div class="sec-header">
+          <div>
+            <span class="kicker kicker-dark">{props.entry.data.category}</span>
+            <h1 class="page-title">{props.entry.data.title}</h1>
+          </div>
+          {props.entry.data.officialUrl && (
+            <a class="btn btn-secondary" href={props.entry.data.officialUrl} target="_blank" rel="noopener">
+              {t(locale, 'freshness.officialLink')}
+            </a>
+          )}
+        </div>
+
+        <div style="margin-bottom: var(--space-6);">
+          <FreshnessBadge
+            locale={locale}
+            updatedAt={props.entry.data.updatedAt}
+            sourceEntity={props.entry.data.sourceEntity}
+            reviewBy={props.entry.data.reviewBy}
+            officialUrl={props.entry.data.officialUrl}
+            showBanner={true}
+          />
+        </div>
+
+        {placeImg && (
+          <figure class="detail-figure">
+            <Image
+              src={placeImg.src}
+              alt={placeImg.alt}
+              widths={[720, 1120]}
+              sizes="(max-width: 768px) 100vw, 1056px"
+              format="webp"
+            />
+            <figcaption>
+              {placeImg.credit} ·{' '}
+              <a href={placeImg.licenseUrl} target="_blank" rel="noopener">
+                {t(locale, 'image.source')}
+              </a>
+            </figcaption>
+          </figure>
+        )}
+
+        <article class="prose">
+          <Content />
+        </article>
+
+        {(guidePoster || guideAttachments.length > 0) && (
+          <section class="event-section">
+            <h2>{t(locale, 'events.section.poster')}</h2>
+            <div class="poster-layout">
+              {guidePoster && (
+                <a
+                  class="poster-frame"
+                  href={guideAttachments[0] ? withBase(guideAttachments[0].url) : guidePoster.licenseUrl}
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <Image
+                    src={guidePoster.src}
+                    alt={guidePoster.alt}
+                    widths={[480, 760]}
+                    sizes="(max-width: 768px) 100vw, 320px"
+                    format="webp"
+                  />
+                </a>
+              )}
+              <div>
+                {guidePoster && <p class="muted">{guidePoster.credit}</p>}
+                {guideAttachments.length > 0 && (
+                  <div class="attachment-list">
+                    {guideAttachments.map((att) => (
+                      <div class="attachment-row">
+                        <div>
+                          <div class="meta-line">
+                            <span class="tag t-sea">{att.format}</span>
+                            {att.size && <span>{att.size}</span>}
+                          </div>
+                          <strong style="display: block; margin-top: 4px;">
+                            {att.label ?? localizedField(att, 'label', locale)}
+                          </strong>
+                        </div>
+                        <a class="btn btn-primary" href={withBase(att.url)} target="_blank" rel="noopener">
+                          {t(locale, 'events.downloadAttachment')} ↗
+                        </a>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {props.entry.data.lat !== undefined && props.entry.data.lon !== undefined && (
+          <LocationCard
+            locale={locale}
+            label={props.entry.data.title}
+            address={props.entry.data.address}
+            lat={props.entry.data.lat}
+            lon={props.entry.data.lon}
+          />
+        )}
+      </>
+    ) : null}
+  </main>
+</BaseLayout>

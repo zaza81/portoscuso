@@ -1,0 +1,137 @@
+{
+  "_nota": "Dettagli curati per id OpenStreetMap: completano le schede e sopravvivono a npm run sync:osm. Se OpenStreetMap ha già indirizzo, telefono o sito, vince OpenStreetMap. Traduzioni de/fr in translations/businesses.json. Verificato il 2026-12-23.",
+  "2438678591": {
+    "notesIt": "Tavoli all'aperto",
+    "notesEn": "Outdoor seating"
+  },
+  "2438678640": {
+    "notesIt": "Tavoli all'aperto",
+    "notesEn": "Outdoor seating"
+  },
+  "2438678610": {
+    "notesIt": "Wi-Fi gratuito · tavoli all'aperto",
+    "notesEn": "Free Wi-Fi · outdoor seating"
+  },
+  "2337672663": {
+    "notesIt": "Gelateria vicino al porto turistico, aperta fino a tarda sera.",
+    "notesEn": "Gelato shop near the marina, open until late evening."
+  },
+  "2440099041": {
+    "notesIt": "Gelateria di Portoscuso. Orari da verificare sul posto.",
+    "notesEn": "Gelato shop in Portoscuso. Check opening hours locally."
+  },
+  "2337672651": {
+    "address": "Via Cavour 26",
+    "phone": "+39 0781 508143",
+    "notesIt": "Relais con ristorante di mare in un'antica casa di pescatori a Sa Caletta, sotto la torre. Pochi coperti: meglio prenotare.",
+    "notesEn": "Small hotel with a seafood restaurant in an old seafarers' house at Sa Caletta, below the tower. Few tables, so book ahead."
+  },
+  "2337672657": {
+    "address": "Via Amerigo Vespucci 15",
+    "phone": "+39 0781 510002",
+    "website": "http://www.hotel-donpedro.com/",
+    "notesIt": "Hotel 3 stelle con ristorante davanti al porto turistico, a circa 100 metri dalla spiaggetta di Sa Caletta. Animali ammessi.",
+    "notesEn": "3-star hotel with restaurant facing the marina, about 100 metres from the small Sa Caletta beach. Pets welcome."
+  },
+  "2337672659": {
+    "notesIt": "Accessibile in sedia a rotelle · asporto e consegna",
+    "notesEn": "Wheelchair accessible · takeaway & delivery"
+  },
+  "7148636885": {
+    "notesIt": "Ristorante nelle vie interne del paese, con piatti di pesce locale.",
+    "notesEn": "Restaurant in the inner streets of the village, serving local fish dishes."
+  },
+  "9212806226": {
+    "address": "Lungomare Cristoforo Colombo 67/69",
+    "notesIt": "Ristorante e pizzeria sul lungomare, con piatti di pesce e vista sul mare.",
+    "notesEn": "Seafront restaurant and pizzeria with fish dishes and sea views."
+  },
+  "2440099033": {
+    "address": "Via Fratelli Bandiera 5",
+    "notesIt": "Pizzeria nel centro storico con pizza cotta nel forno a legna.",
+    "notesEn": "Pizzeria in the old town with wood-fired pizza."
+  },
+  "2440099054": {
+    "address": "Lungomare Cristoforo Colombo 27",
+    "notesIt": "Friggitoria e pizzeria da asporto sul lungomare, con specialità di mare e di terra.",
+    "notesEn": "Takeaway pizza and fried specialities on the seafront, from both land and sea."
+  },
+  "2440099073": {
+    "address": "Lungomare Cristoforo Colombo 15",
+    "notesIt": "Ristorante di pesce al porto turistico, accanto al municipio, con vista sul mare.",
+    "notesEn": "Seafood restaurant at the marina, next to the town hall, with sea views."
+  },
+  "2337672645": {
+    "address": "Viale Adriatico 32",
+    "phone": "+39 0781 508453",
+    "notesIt": "Hotel con piscina all'aperto e camere vista mare, a circa 3 minuti a piedi dalla spiaggia di Portopaglietto.",
+    "notesEn": "Hotel with outdoor pool and sea-view rooms, about a 3-minute walk from Portopaglietto beach."
+  },
+  "2431398335": {
+    "address": "Via Giulio Cesare 40",
+    "phone": "+39 0781 508077",
+    "notesIt": "Hotel in paese, comodo per raggiungere a piedi il centro e il lungomare.",
+    "notesEn": "Hotel in the village, handy for walking to the centre and the seafront."
+  },
+  "2431849732": {
+    "address": "Via Umbria 24",
+    "phone": "+39 338 466 5261",
+    "notesIt": "Bed & breakfast a circa 5 minuti a piedi dal porto turistico e 8 dalla spiaggia di Portopaglietto.",
+    "notesEn": "Bed & breakfast about 5 minutes' walk from the marina and 8 from Portopaglietto beach."
+  },
+  "4695885452": {
+    "address": "Lungomare Cristoforo Colombo",
+    "website": "https://www.marinadicapitana.it/marina-di-portoscuso",
+    "notesIt": "395 posti barca fino a 25 metri, con acqua ed elettricità in banchina. Fondali da 2 a 4 metri, VHF canale 9.",
+    "notesEn": "395 berths for boats up to 25 metres, with water and electricity on the quay. Depth 2 to 4 metres, VHF channel 9."
+  },
+  "752725989": {
+    "address": "Porto di Portovesme",
+    "phone": "800 195 344",
+    "website": "https://delcomar.it/carloforte-portovesme/",
+    "guide": "regole-e-collegamenti",
+    "notesIt": "Traghetti per Carloforte ogni giorno in circa 40 minuti: prima corsa 06:10 (festivi 06:15), ultima 22:30. A tratta: adulto 5,00 € (estate 5,40 €), auto fino a 4 m 12,80 € (estate 13,20 €).",
+    "notesEn": "Daily ferries to Carloforte in about 40 minutes: first departure 06:10 (06:15 on Sundays and holidays), last 22:30. One way: adult €5.00 (summer €5.40), car up to 4 m €12.80 (summer €13.20)."
+  },
+  "13923184262": {
+    "notesIt": "Sistema Bibliotecario SBIS · Inv: Lun/Mar/Gio/Ven 08:30–13:00; Lun/Mer 15:30–18:30, Ven 15:00–18:00",
+    "notesEn": "SBIS Library Network · Winter: Mon/Tue/Thu/Fri 08:30–13:00; Mon/Wed 15:30–18:30, Fri 15:00–18:00"
+  },
+  "2440726186": {
+    "notesIt": "Informazioni turistiche, eventi e consigli per la visita, nella sede del Museo del Mare vicino alla torre.",
+    "notesEn": "Tourist information, events and visiting tips, based at the Museo del Mare near the tower."
+  },
+  "2434907409": {
+    "notesIt": "Supermercato aperto tutti i giorni, domenica compresa.",
+    "notesEn": "Supermarket open every day, Sundays included."
+  },
+  "294651669": {
+    "notesIt": "Supermercato discount in Via Dante.",
+    "notesEn": "Discount supermarket on Via Dante."
+  },
+  "12050808526": {
+    "notesIt": "Supermercato nelle vie del paese, per la spesa di tutti i giorni.",
+    "notesEn": "Village supermarket for everyday shopping."
+  },
+  "14085923625": {
+    "notesIt": "Supermercato in Via delle Regioni, per la spesa di tutti i giorni.",
+    "notesEn": "Supermarket on Via delle Regioni for everyday shopping."
+  },
+  "2438678617": {
+    "address": "Piazza Mercato",
+    "notesIt": "Il mercato del paese per la spesa fresca: pesce, carne, frutta e verdura, con un bar all'interno.",
+    "notesEn": "The village market for fresh food: fish, meat, fruit and vegetables, with a bar inside."
+  },
+  "12279353664": {
+    "notesIt": "Farmaci senza ricetta e prodotti per la salute. Per le ricette servono le farmacie del paese.",
+    "notesEn": "Over-the-counter medicines and health products. For prescriptions, use the village pharmacies."
+  },
+  "2431398337": {
+    "notesIt": "Sportello automatico per il prelievo di contanti.",
+    "notesEn": "Cash machine."
+  },
+  "2434907395": {
+    "notesIt": "Distributore di carburante in Via Dante.",
+    "notesEn": "Fuel station on Via Dante."
+  }
+}

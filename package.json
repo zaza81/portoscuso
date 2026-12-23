@@ -1,0 +1,24 @@
+{
+  "name": "portoscuso-portal",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Portale turistico e civico no-profit di Portoscuso (Sulcis, Sardegna) — Astro statico, IT/EN/DE/FR estensibile, cookie statistici solo con consenso, bassa manutenzione.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build && node --experimental-strip-types scripts/build-health-report.ts",
+    "preview": "astro preview",
+    "test": "vitest run",
+    "sync:events": "node --experimental-strip-types scripts/sync-events.ts",
+    "sync:osm": "node --experimental-strip-types scripts/sync-osm.ts"
+  },
+  "dependencies": {
+    "astro": "^5.7.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@types/node": "^26.6.11",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}

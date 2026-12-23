@@ -1,0 +1,171 @@
+# Sveltia CMS configuration — portable Git-backed content editing (AD-2)
+backend:
+  name: github
+  repo: zaza81/portoscuso
+  branch: main
+
+media_folder: src/assets/places
+public_folder: /src/assets/places
+
+locale: it
+
+collections:
+  - name: places_it
+    label: "Guida e Storia (Italiano)"
+    folder: src/content/places/it
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Titolo", name: title, widget: string }
+      - { label: "Lingua", name: locale, widget: hidden, default: "it" }
+      - { label: "Slug traduzione EN", name: translationSlug, widget: string, required: false }
+      - { label: "Categoria", name: category, widget: string }
+      - { label: "Sintesi breve", name: summary, widget: text }
+      - { label: "Chiave immagine (images.ts)", name: imageKey, widget: string, required: false }
+      - { label: "Indirizzo", name: address, widget: string, required: false }
+      - { label: "Latitudine GPS", name: lat, widget: number, value_type: float, required: false }
+      - { label: "Longitudine GPS", name: lon, widget: number, value_type: float, required: false }
+      - { label: "Ultimo aggiornamento (YYYY-MM-DD)", name: updatedAt, widget: string }
+      - { label: "Fonte / Ente", name: sourceEntity, widget: string }
+      - { label: "Rivedere entro (YYYY-MM-DD)", name: reviewBy, widget: string, required: false }
+      - { label: "Link ufficiale", name: officialUrl, widget: string, required: false }
+      - { label: "Ordine", name: order, widget: number, default: 10 }
+      - { label: "Testo completo", name: body, widget: markdown }
+
+  - name: places_en
+    label: "Guide & History (English)"
+    folder: src/content/places/en
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: title, widget: string }
+      - { label: "Locale", name: locale, widget: hidden, default: "en" }
+      - { label: "Italian translation slug", name: translationSlug, widget: string, required: false }
+      - { label: "Category", name: category, widget: string }
+      - { label: "Short summary", name: summary, widget: text }
+      - { label: "Image key (images.ts)", name: imageKey, widget: string, required: false }
+      - { label: "Address", name: address, widget: string, required: false }
+      - { label: "GPS Latitude", name: lat, widget: number, value_type: float, required: false }
+      - { label: "GPS Longitude", name: lon, widget: number, value_type: float, required: false }
+      - { label: "Updated at (YYYY-MM-DD)", name: updatedAt, widget: string }
+      - { label: "Source entity", name: sourceEntity, widget: string }
+      - { label: "Review by (YYYY-MM-DD)", name: reviewBy, widget: string, required: false }
+      - { label: "Official URL", name: officialUrl, widget: string, required: false }
+      - { label: "Order", name: order, widget: number, default: 10 }
+      - { label: "Body", name: body, widget: markdown }
+
+  - name: guides_it
+    label: "Informazioni Utili (Italiano)"
+    folder: src/content/guides/it
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Titolo", name: title, widget: string }
+      - { label: "Lingua", name: locale, widget: hidden, default: "it" }
+      - { label: "Slug traduzione EN", name: translationSlug, widget: string, required: false }
+      - { label: "Categoria", name: category, widget: string }
+      - { label: "Sintesi breve", name: summary, widget: text }
+      - { label: "Ultimo aggiornamento (YYYY-MM-DD)", name: updatedAt, widget: string }
+      - { label: "Fonte / Ente", name: sourceEntity, widget: string }
+      - { label: "Rivedere entro (OBBLIGATORIO YYYY-MM-DD)", name: reviewBy, widget: string }
+      - { label: "Link ufficiale", name: officialUrl, widget: string, required: false }
+      - { label: "Ordine", name: order, widget: number, default: 10 }
+      - { label: "Testo completo", name: body, widget: markdown }
+
+  - name: guides_en
+    label: "Practical Information (English)"
+    folder: src/content/guides/en
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: title, widget: string }
+      - { label: "Locale", name: locale, widget: hidden, default: "en" }
+      - { label: "Italian translation slug", name: translationSlug, widget: string, required: false }
+      - { label: "Category", name: category, widget: string }
+      - { label: "Short summary", name: summary, widget: text }
+      - { label: "Updated at (YYYY-MM-DD)", name: updatedAt, widget: string }
+      - { label: "Source entity", name: sourceEntity, widget: string }
+      - { label: "Review by (REQUIRED YYYY-MM-DD)", name: reviewBy, widget: string }
+      - { label: "Official URL", name: officialUrl, widget: string, required: false }
+      - { label: "Order", name: order, widget: number, default: 10 }
+      - { label: "Body", name: body, widget: markdown }
+
+  - name: places_de
+    label: "Guida e Storia (Tedesco)"
+    folder: src/content/places/de
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: title, widget: string }
+      - { label: "Locale", name: locale, widget: hidden, default: "de" }
+      - { label: "Italian translation slug", name: translationSlug, widget: string, required: false }
+      - { label: "Category", name: category, widget: string }
+      - { label: "Short summary", name: summary, widget: text }
+      - { label: "Image key (images.ts)", name: imageKey, widget: string, required: false }
+      - { label: "Address", name: address, widget: string, required: false }
+      - { label: "GPS Latitude", name: lat, widget: number, value_type: float, required: false }
+      - { label: "GPS Longitude", name: lon, widget: number, value_type: float, required: false }
+      - { label: "Updated at (YYYY-MM-DD)", name: updatedAt, widget: string }
+      - { label: "Source entity", name: sourceEntity, widget: string }
+      - { label: "Review by (YYYY-MM-DD)", name: reviewBy, widget: string, required: false }
+      - { label: "Official URL", name: officialUrl, widget: string, required: false }
+      - { label: "Order", name: order, widget: number, default: 10 }
+      - { label: "Body", name: body, widget: markdown }
+
+  - name: guides_de
+    label: "Informazioni Utili (Tedesco)"
+    folder: src/content/guides/de
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: title, widget: string }
+      - { label: "Locale", name: locale, widget: hidden, default: "de" }
+      - { label: "Italian translation slug", name: translationSlug, widget: string, required: false }
+      - { label: "Category", name: category, widget: string }
+      - { label: "Short summary", name: summary, widget: text }
+      - { label: "Updated at (YYYY-MM-DD)", name: updatedAt, widget: string }
+      - { label: "Source entity", name: sourceEntity, widget: string }
+      - { label: "Review by (REQUIRED YYYY-MM-DD)", name: reviewBy, widget: string }
+      - { label: "Official URL", name: officialUrl, widget: string, required: false }
+      - { label: "Order", name: order, widget: number, default: 10 }
+      - { label: "Body", name: body, widget: markdown }
+
+  - name: places_fr
+    label: "Guida e Storia (Francese)"
+    folder: src/content/places/fr
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: title, widget: string }
+      - { label: "Locale", name: locale, widget: hidden, default: "fr" }
+      - { label: "Italian translation slug", name: translationSlug, widget: string, required: false }
+      - { label: "Category", name: category, widget: string }
+      - { label: "Short summary", name: summary, widget: text }
+      - { label: "Image key (images.ts)", name: imageKey, widget: string, required: false }
+      - { label: "Address", name: address, widget: string, required: false }
+      - { label: "GPS Latitude", name: lat, widget: number, value_type: float, required: false }
+      - { label: "GPS Longitude", name: lon, widget: number, value_type: float, required: false }
+      - { label: "Updated at (YYYY-MM-DD)", name: updatedAt, widget: string }
+      - { label: "Source entity", name: sourceEntity, widget: string }
+      - { label: "Review by (YYYY-MM-DD)", name: reviewBy, widget: string, required: false }
+      - { label: "Official URL", name: officialUrl, widget: string, required: false }
+      - { label: "Order", name: order, widget: number, default: 10 }
+      - { label: "Body", name: body, widget: markdown }
+
+  - name: guides_fr
+    label: "Informazioni Utili (Francese)"
+    folder: src/content/guides/fr
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: title, widget: string }
+      - { label: "Locale", name: locale, widget: hidden, default: "fr" }
+      - { label: "Italian translation slug", name: translationSlug, widget: string, required: false }
+      - { label: "Category", name: category, widget: string }
+      - { label: "Short summary", name: summary, widget: text }
+      - { label: "Updated at (YYYY-MM-DD)", name: updatedAt, widget: string }
+      - { label: "Source entity", name: sourceEntity, widget: string }
+      - { label: "Review by (REQUIRED YYYY-MM-DD)", name: reviewBy, widget: string }
+      - { label: "Official URL", name: officialUrl, widget: string, required: false }
+      - { label: "Order", name: order, widget: number, default: 10 }
+      - { label: "Body", name: body, widget: markdown }

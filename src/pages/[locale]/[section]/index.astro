@@ -1,0 +1,799 @@
+---
+import { Image } from 'astro:assets';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import EventCard from '../../../components/EventCard.astro';
+import FreshnessBadge from '../../../components/FreshnessBadge.astro';
+import WhatsAppBanner from '../../../components/WhatsAppBanner.astro';
+import {
+  LOCALES,
+  resolveSectionKey,
+  sectionPath,
+  t,
+  type SectionKey,
+} from '../../../i18n';
+import {
+  getActiveEvents,
+  getBusinesses,
+  getGuidesByLocale,
+  getLocalizedBusiness,
+  getLocalizedEvent,
+  getMarketStalls,
+  getPlacesByLocale,
+  guidePath,
+  isBeachPlace,
+  leafSlug,
+} from '../../../lib/content';
+import { getBusinessImage, getCuratedImage } from '../../../lib/images';
+import { telHref } from '../../../lib/localize';
+import { formatOpeningHours } from '../../../lib/opening-hours';
+import { GA_ID } from '../../../lib/analytics';
+import { googleMapsDirectionsUrl, osmEditUrl } from '../../../lib/osm';
+import { businessJsonLd, eventJsonLd, itemListJsonLd } from '../../../lib/structured-data';
+
+export function getStaticPaths() {
+  const paths: Array<{ params: { locale: string; section: string }; props: { sectionKey: SectionKey } }> = [];
+  for (const loc of LOCALES) {
+    for (const [key, slug] of Object.entries(loc.routes)) {
+      paths.push({
+        params: { locale: loc.code, section: slug },
+        props: { sectionKey: key as SectionKey },
+      });
+    }
+  }
+  return paths;
+}
+
+const { locale, section } = Astro.params;
+const sectionKey = Astro.props.sectionKey ?? resolveSectionKey(locale, section) ?? 'events';
+
+const events = sectionKey === 'events' ? getActiveEvents() : [];
+const businesses = sectionKey === 'activities' ? getBusinesses() : null;
+const allPlaces = sectionKey === 'guide' || sectionKey === 'activities' ? await getPlacesByLocale(locale) : [];
+const beachPlaces = sectionKey === 'activities' ? allPlaces.filter(isBeachPlace) : [];
+const heritagePlaces = sectionKey === 'guide' ? allPlaces.filter((p) => !isBeachPlace(p)) : [];
+const guides = sectionKey === 'info' ? await getGuidesByLocale(locale) : [];
+
+const activityGroupsOrder = ['sea', 'food', 'bar', 'stay', 'shop'] as const;
+const businessSections = businesses
+  ? activityGroupsOrder
+      .map((group) => ({
+        group,
+        title: t(locale, `activities.section.${group}`),
+        items: businesses.items.filter((item) => item.group === group),
+      }))
+      .filter((sec) => sec.items.length > 0)
+  : [];
+const osmGuideHref = await guidePath(locale, 'aggiorna-su-osm');
+const totalActivitiesCount = beachPlaces.length + (businesses?.items.length ?? 0);
+
+const ferryHref = await guidePath(locale, 'regole-e-collegamenti');
+const descriptions: Record<SectionKey, string> = {
+  events: 'events.description',
+  activities: 'home.activities.desc',
+  guide: 'guide.intro',
+  info: 'info.intro',
+  about: 'about.intro',
+  submitEvent: 'submitEvent.intro',
+};
+const structuredData = [
+  ...events.map((event) =>
+    eventJsonLd(event, getLocalizedEvent(event, locale), {
+      url: Astro.site && new URL(`${sectionPath(locale, 'events')}${event.slug}/`, Astro.site).href,
+    }),
+  ),
+  ...businessSections.map((sec) =>
+    itemListJsonLd(sec.title, sec.items.map((item) => businessJsonLd(item, getLocalizedBusiness(item, locale).notes))),
+  ),
+];
+const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.name')}`;
+---
+
+<BaseLayout
+  locale={locale}
+  currentSection={sectionKey}
+  title={pageTitle}
+  description={t(locale, descriptions[sectionKey])}
+  structuredData={structuredData}
+>
+  <main id="main" class="page-main wrap">
+    {sectionKey === 'events' && (
+      <>
+        <div class="sec-header">
+          <div>
+            <h1 class="page-title">{t(locale, 'events.title')}</h1>
+          </div>
+        </div>
+
+        {events.length === 0 ? (
+          <div class="card" style="margin-bottom: var(--space-8);">
+            <h3>{t(locale, 'events.empty.title')}</h3>
+            <p class="muted">{t(locale, 'events.empty.desc')}</p>
+            <a class="link-arrow" href="https://www.sardegnaturismo.it" target="_blank" rel="noopener">
+              {t(locale, 'events.source.sardegnaturismo')}
+            </a>
+          </div>
+        ) : (
+          <div class="grid-3">
+            {events.map((event) => <EventCard event={event} locale={locale} />)}
+          </div>
+        )}
+
+        <WhatsAppBanner locale={locale} compact={true} />
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-top">
+              <h3>{t(locale, 'events.sources.title')}</h3>
+              <p class="muted">{t(locale, 'events.sources.desc')}</p>
+            </div>
+            <div class="actions">
+              <a
+                class="btn btn-primary"
+                href="https://www.facebook.com/portoscusoinfesta"
+                target="_blank"
+                rel="noopener"
+              >
+                {t(locale, 'events.sources.fb')}
+              </a>
+              <a
+                class="btn btn-secondary"
+                href="https://www.comune.portoscuso.ci.it/it/vivere-portoscuso"
+                target="_blank"
+                rel="noopener"
+              >
+                {t(locale, 'events.sources.comune')}
+              </a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <h3>{t(locale, 'events.submit.title')}</h3>
+              <p class="muted">{t(locale, 'events.submit.desc')}</p>
+            </div>
+            <a class="btn btn-secondary" style="align-self: flex-start;" href={sectionPath(locale, 'submitEvent')}>
+              {t(locale, 'events.submit.cta')}
+            </a>
+          </div>
+        </div>
+      </>
+    )}
+
+    {sectionKey === 'activities' && businesses && (
+      <>
+        <div class="sec-header">
+          <div>
+            <h1 class="page-title">{t(locale, 'activities.title')}</h1>
+          </div>
+        </div>
+
+        <div class="directory-controls">
+          <div class="filter-bar" role="group" aria-label={t(locale, 'activities.filter.label')}>
+            <button type="button" class="filter-btn active" data-group="all" aria-pressed="true">{t(locale, 'activities.filter.all')}</button>
+            <button type="button" class="filter-btn" data-group="beaches" aria-pressed="false">{t(locale, 'activities.filter.beaches')}</button>
+            <button type="button" class="filter-btn" data-group="sea" aria-pressed="false">{t(locale, 'activities.filter.sea')}</button>
+            <button type="button" class="filter-btn" data-group="food" aria-pressed="false">{t(locale, 'activities.filter.food')}</button>
+            <button type="button" class="filter-btn" data-group="bar" aria-pressed="false">{t(locale, 'activities.filter.bar')}</button>
+            <button type="button" class="filter-btn" data-group="stay" aria-pressed="false">{t(locale, 'activities.filter.stay')}</button>
+            <button type="button" class="filter-btn" data-group="shop" aria-pressed="false">{t(locale, 'activities.filter.shop')}</button>
+          </div>
+          <input
+            id="osm-search"
+            class="search-input"
+            type="search"
+            placeholder={t(locale, 'activities.search.placeholder')}
+            aria-label={t(locale, 'activities.search.label')}
+          />
+        </div>
+
+        <p
+          id="osm-status"
+          class="directory-status"
+          aria-live="polite"
+          data-template={t(locale, 'activities.count.showing')}
+        >
+          {t(locale, 'activities.count.showing')
+            .replace('{visible}', String(totalActivitiesCount))
+            .replace('{total}', String(totalActivitiesCount))}
+        </p>
+
+        <div id="osm-directory">
+          {beachPlaces.length > 0 && (
+            <section class="activity-section" id="spiagge" data-activity-section="beaches">
+              <h2 class="activity-section-title">{t(locale, 'activities.section.beaches')}</h2>
+              <div class="grid-3">
+                {beachPlaces.map((entry) => {
+                  const slug = leafSlug(entry.id);
+                  const placeImg = getCuratedImage(entry.data.imageKey, locale);
+                  const placeHref = `${sectionPath(locale, 'guide')}${slug}/`;
+                  const gmapsHref =
+                    entry.data.lat !== undefined && entry.data.lon !== undefined
+                      ? googleMapsDirectionsUrl({ lat: entry.data.lat, lon: entry.data.lon })
+                      : null;
+                  return (
+                    <article
+                      class="card"
+                      data-item-group="beaches"
+                      data-item-search={`${entry.data.title} ${entry.data.summary} ${entry.data.address ?? ''} ${entry.data.category} spiaggia spiagge mare beach`.toLowerCase()}
+                    >
+                      <div class="card-top">
+                        {placeImg && (
+                          <div class="card-media">
+                            <a class="card-media-link" href={placeHref} tabindex="-1">
+                              <Image
+                                src={placeImg.src}
+                                alt={placeImg.alt}
+                                widths={[480, 720]}
+                                sizes="(max-width: 768px) 100vw, 360px"
+                                format="webp"
+                              />
+                            </a>
+                            <p class="photo-credit">
+                              <a href={placeImg.licenseUrl} target="_blank" rel="noopener">
+                                {placeImg.credit}
+                              </a>
+                            </p>
+                          </div>
+                        )}
+                        <div class="meta-line">
+                          <span class="tag t-sea">{entry.data.category}</span>
+                        </div>
+                        <h3>
+                          <a class="card-title-link" href={placeHref}>{entry.data.title}</a>
+                        </h3>
+                        <p class="muted">{entry.data.summary}</p>
+                      </div>
+                      <div class="actions">
+                        <a class="link-arrow" href={placeHref}>
+                          {t(locale, 'activities.beachDetails')}
+                        </a>
+                        {gmapsHref && (
+                          <a
+                            class="link-arrow"
+                            style="color: var(--color-ink-muted);"
+                            href={gmapsHref}
+                            target="_blank"
+                            rel="noopener"
+                          >
+                            {t(locale, 'activities.directions')}
+                          </a>
+                        )}
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+            </section>
+          )}
+
+          {businessSections.map((sec) => (
+            <section class="activity-section" data-activity-section={sec.group}>
+              <h2 class="activity-section-title">{sec.title}</h2>
+              <div class="grid-3">
+                {sec.items.map((item) => {
+                  const content = getLocalizedBusiness(item, locale);
+                  const stalls = getMarketStalls(item, locale);
+                  const bizImg = getBusinessImage(item.osmId, locale);
+                  const gmapsHref = googleMapsDirectionsUrl(item);
+                  return (
+                    <article
+                      class="card"
+                      data-item-group={item.group}
+                      data-item-search={`${item.name} ${item.address ?? ''} ${item.categoryIt} ${item.categoryEn} ${content.category} ${item.notesIt ?? ''} ${item.notesEn ?? ''} ${content.notes ?? ''} ${stalls.join(' ')}`.toLowerCase()}
+                    >
+                      <div class="card-top">
+                        {bizImg && (
+                          <div
+                            class={`card-media${bizImg.kind === 'graphic' ? ' card-media--graphic card-media--logo' : ''}`}
+                          >
+                            <a
+                              class="card-media-link"
+                              href={item.website ?? gmapsHref}
+                              target="_blank"
+                              rel="noopener"
+                              tabindex="-1"
+                            >
+                              <Image
+                                src={bizImg.src}
+                                alt={bizImg.alt}
+                                widths={[480, 720]}
+                                sizes="(max-width: 768px) 100vw, 360px"
+                                format="webp"
+                              />
+                            </a>
+                            <p class="photo-credit">
+                              <a href={bizImg.licenseUrl} target="_blank" rel="noopener">
+                                {bizImg.credit}
+                              </a>
+                            </p>
+                          </div>
+                        )}
+                        <div class="meta-line">
+                          <span class="tag t-stone">
+                            {content.category}
+                          </span>
+                        </div>
+                        <h3>{item.name}</h3>
+                        {item.address && <p class="muted">{item.address}</p>}
+                        {item.openingHours &&
+                          formatOpeningHours(item.openingHours, locale).map((line) => <p class="muted">{line}</p>)}
+                        {item.phone && (
+                          <a class="card-phone" href={telHref(item.phone)}>{item.phone}</a>
+                        )}
+                        {content.notes && <p class="muted">{content.notes}</p>}
+                        {stalls.length > 0 && (
+                          <div>
+                            <p class="market-title">{t(locale, 'market.title')}</p>
+                            <ul class="market-list">
+                              {stalls.map((stall) => <li>{stall}</li>)}
+                            </ul>
+                          </div>
+                        )}
+                      </div>
+                      <div class="actions">
+                        {item.guide === 'regole-e-collegamenti' && (
+                          <a class="link-arrow" href={ferryHref}>{t(locale, 'activities.ferryLink')}</a>
+                        )}
+                        <a class="link-arrow" href={gmapsHref} target="_blank" rel="noopener">
+                          {t(locale, 'activities.directions')}
+                        </a>
+                        {item.website && (
+                          <a
+                            class="link-arrow"
+                            style="color: var(--color-ink-muted);"
+                            href={item.website}
+                            target="_blank"
+                            rel="noopener"
+                          >
+                            {t(locale, 'activities.website')}
+                          </a>
+                        )}
+                        {item.osmId > 0 && (
+                          <a class="link-arrow link-quiet" href={osmEditUrl(item)} target="_blank" rel="noopener">
+                            {t(locale, 'activities.fixOsm')}
+                          </a>
+                        )}
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+            </section>
+          ))}
+        </div>
+
+        <div id="osm-empty" class="card" hidden style="margin-bottom: var(--space-8);">
+          <div class="card-top">
+            <h3>{t(locale, 'activities.empty.title')}</h3>
+            <p class="muted">{t(locale, 'activities.empty.desc')}</p>
+          </div>
+          <div class="actions">
+            <button type="button" id="osm-reset" class="btn btn-primary">
+              {t(locale, 'activities.empty.reset')}
+            </button>
+            <a
+              class="btn btn-secondary"
+              href={osmGuideHref}
+            >
+              {t(locale, 'activities.osmAdd')}
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>{t(locale, 'activities.osmGuide.title')}</h3>
+          <p class="muted">{t(locale, 'activities.osmGuide.desc')}</p>
+          <a
+            class="link-arrow"
+            href={osmGuideHref}
+          >
+            {t(locale, 'activities.osmGuide.cta')}
+          </a>
+        </div>
+
+        <script is:inline>
+          (function () {
+            let activeGroup = 'all';
+            const searchEl = document.getElementById('osm-search');
+            const statusEl = document.getElementById('osm-status');
+            const directoryEl = document.getElementById('osm-directory');
+            const emptyEl = document.getElementById('osm-empty');
+            const resetBtn = document.getElementById('osm-reset');
+            const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
+            const sections = Array.from(document.querySelectorAll('[data-activity-section]'));
+            const cards = Array.from(document.querySelectorAll('[data-item-group]'));
+
+            function applyFilters() {
+              const q = (searchEl && searchEl.value ? searchEl.value : '').trim().toLowerCase();
+              let visible = 0;
+              sections.forEach((sec) => {
+                const secCards = Array.from(sec.querySelectorAll('[data-item-group]'));
+                let secVisible = 0;
+                secCards.forEach((card) => {
+                  const matchGroup = activeGroup === 'all' || card.getAttribute('data-item-group') === activeGroup;
+                  const hay = card.getAttribute('data-item-search') || '';
+                  const matchText = !q || hay.includes(q);
+                  const show = matchGroup && matchText;
+                  card.style.display = show ? 'flex' : 'none';
+                  if (show) {
+                    secVisible += 1;
+                    visible += 1;
+                  }
+                });
+                sec.hidden = secVisible === 0;
+              });
+              if (statusEl) {
+                const tpl = statusEl.getAttribute('data-template') || '{visible} / {total}';
+                statusEl.textContent = tpl
+                  .replace('{visible}', String(visible))
+                  .replace('{total}', String(cards.length));
+              }
+              if (directoryEl) directoryEl.hidden = visible === 0;
+              if (emptyEl) emptyEl.hidden = visible > 0;
+            }
+
+            filterBtns.forEach((btn) => {
+              btn.addEventListener('click', () => {
+                activeGroup = btn.getAttribute('data-group') || 'all';
+                filterBtns.forEach((b) => {
+                  const isActive = b === btn;
+                  b.classList.toggle('active', isActive);
+                  b.setAttribute('aria-pressed', String(isActive));
+                });
+                applyFilters();
+              });
+            });
+            if (searchEl) searchEl.addEventListener('input', applyFilters);
+            if (resetBtn) {
+              resetBtn.addEventListener('click', () => {
+                activeGroup = 'all';
+                if (searchEl) searchEl.value = '';
+                filterBtns.forEach((b) => {
+                  const isAll = b.getAttribute('data-group') === 'all';
+                  b.classList.toggle('active', isAll);
+                  b.setAttribute('aria-pressed', String(isAll));
+                });
+                applyFilters();
+                if (searchEl) searchEl.focus();
+              });
+            }
+          })();
+        </script>
+      </>
+    )}
+
+    {sectionKey === 'guide' && (
+      <>
+        <div class="sec-header">
+          <div>
+            <span class="kicker kicker-dark">{t(locale, 'guide.kicker')}</span>
+            <h1 class="page-title">{t(locale, 'guide.title')}</h1>
+          </div>
+        </div>
+        <p class="lead">{t(locale, 'guide.intro')}</p>
+
+        <div class="grid-3">
+          {heritagePlaces.map((entry) => {
+            const slug = leafSlug(entry.id);
+            const placeImg = getCuratedImage(entry.data.imageKey, locale);
+            const placeHref = `${sectionPath(locale, 'guide')}${slug}/`;
+            return (
+              <article class="card">
+                <div class="card-top">
+                  {placeImg && (
+                    <div class={`card-media${placeImg.kind === 'graphic' ? ' card-media--graphic' : ''}`}>
+                      <a class="card-media-link" href={placeHref} tabindex="-1">
+                        <Image
+                          src={placeImg.src}
+                          alt={placeImg.alt}
+                          widths={[480, 720]}
+                          sizes="(max-width: 768px) 100vw, 360px"
+                          format="webp"
+                        />
+                      </a>
+                      <p class="photo-credit">
+                        <a href={placeImg.licenseUrl} target="_blank" rel="noopener">
+                          {placeImg.credit}
+                        </a>
+                      </p>
+                    </div>
+                  )}
+                  <div class="meta-line">
+                    <span class="tag t-stone">{entry.data.category}</span>
+                    {entry.data.address && <span>{entry.data.address.split(',')[0]}</span>}
+                  </div>
+                  <h3>
+                    <a class="card-title-link" href={placeHref}>{entry.data.title}</a>
+                  </h3>
+                  <p class="muted">{entry.data.summary}</p>
+                  <FreshnessBadge
+                    locale={locale}
+                    updatedAt={entry.data.updatedAt}
+                    sourceEntity={entry.data.sourceEntity}
+                    reviewBy={entry.data.reviewBy}
+                  />
+                </div>
+                <a class="link-arrow" href={placeHref}>
+                  {t(locale, 'guide.readMore')}
+                </a>
+              </article>
+            );
+          })}
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <h3>{t(locale, 'guide.beachesCallout.title')}</h3>
+            <p class="muted">{t(locale, 'guide.beachesCallout.desc')}</p>
+          </div>
+          <a class="btn btn-primary" style="align-self: flex-start;" href={`${sectionPath(locale, 'activities')}#spiagge`}>
+            {t(locale, 'guide.beachesCallout.cta')}
+          </a>
+        </div>
+      </>
+    )}
+
+    {sectionKey === 'info' && (
+      <>
+        <div class="sec-header">
+          <div>
+            <span class="kicker kicker-dark">{t(locale, 'info.kicker')}</span>
+            <h1 class="page-title">{t(locale, 'info.title')}</h1>
+          </div>
+        </div>
+        <p class="lead">{t(locale, 'info.intro')}</p>
+
+        <div class="grid-3">
+          {guides.map((entry) => {
+            const slug = leafSlug(entry.id);
+            const infoHref = `${sectionPath(locale, 'info')}${slug}/`;
+            return (
+              <article class="card">
+                <div class="card-top">
+                  <div class="meta-line">
+                    <span class="tag t-stone">{entry.data.category}</span>
+                  </div>
+                  <h3>
+                    <a class="card-title-link" href={infoHref}>{entry.data.title}</a>
+                  </h3>
+                  <p class="muted">{entry.data.summary}</p>
+                  <FreshnessBadge
+                    locale={locale}
+                    updatedAt={entry.data.updatedAt}
+                    sourceEntity={entry.data.sourceEntity}
+                    reviewBy={entry.data.reviewBy}
+                  />
+                </div>
+                <a class="link-arrow" href={infoHref}>
+                  {t(locale, 'info.readMore')}
+                </a>
+              </article>
+            );
+          })}
+        </div>
+        <WhatsAppBanner locale={locale} compact={true} />
+      </>
+    )}
+
+    {sectionKey === 'submitEvent' && (
+      <>
+        <p style="margin-bottom: var(--space-4);">
+          <a class="link-arrow" href={sectionPath(locale, 'events')}>{t(locale, 'events.back')}</a>
+        </p>
+        <div class="sec-header">
+          <div>
+            <span class="kicker kicker-dark">{t(locale, 'submitEvent.kicker')}</span>
+            <h1 class="page-title">{t(locale, 'submitEvent.title')}</h1>
+          </div>
+        </div>
+        <p class="lead">{t(locale, 'submitEvent.intro')}</p>
+
+        <form
+          id="submit-event-form"
+          class="prose"
+          style="max-width: 720px;"
+          data-err-date-order={t(locale, 'submitEvent.err.dateOrder')}
+          data-msg-copied={t(locale, 'submitEvent.msg.copied')}
+          data-msg-ics={t(locale, 'submitEvent.msg.icsDownloaded')}
+          data-sum-header={t(locale, 'submitEvent.summary.header')}
+          data-sum-title={t(locale, 'submitEvent.summary.title')}
+          data-sum-dates={t(locale, 'submitEvent.summary.dates')}
+          data-sum-location={t(locale, 'submitEvent.summary.location')}
+          data-sum-org={t(locale, 'submitEvent.summary.org')}
+          data-sum-desc={t(locale, 'submitEvent.summary.desc')}
+          data-ics-filename={t(locale, 'submitEvent.ics.filename')}
+        >
+          <div class="form-grid">
+            <div class="field">
+              <label for="ev-title">{t(locale, 'submitEvent.field.title')}</label>
+              <input id="ev-title" type="text" required placeholder={t(locale, 'submitEvent.field.title.ph')} />
+            </div>
+
+            <div class="form-grid two-col">
+              <div class="field">
+                <label for="ev-start">{t(locale, 'submitEvent.field.start')}</label>
+                <input id="ev-start" type="date" required />
+              </div>
+              <div class="field">
+                <label for="ev-end">{t(locale, 'submitEvent.field.end')}</label>
+                <input id="ev-end" type="date" required />
+              </div>
+            </div>
+
+            <div class="form-grid two-col">
+              <div class="field">
+                <label for="ev-time">{t(locale, 'submitEvent.field.time')}</label>
+                <input id="ev-time" type="text" placeholder="19:30 – 22:30" />
+              </div>
+              <div class="field">
+                <label for="ev-location">{t(locale, 'submitEvent.field.location')}</label>
+                <input id="ev-location" type="text" required placeholder="Piazza Santa Maria d'Itria, Portoscuso" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="ev-org">{t(locale, 'submitEvent.field.org')}</label>
+              <input id="ev-org" type="text" required placeholder={t(locale, 'submitEvent.field.org.ph')} />
+            </div>
+
+            <div class="field">
+              <label for="ev-desc">{t(locale, 'submitEvent.field.desc')}</label>
+              <textarea id="ev-desc" required placeholder={t(locale, 'submitEvent.field.desc.ph')}></textarea>
+            </div>
+          </div>
+
+          <p class="muted" style="margin: var(--space-4) 0;">
+            {t(locale, 'submitEvent.rights')}
+          </p>
+
+          <div class="actions">
+            <button type="button" id="btn-copy-summary" class="btn btn-primary">
+              {t(locale, 'submitEvent.btn.copy')}
+            </button>
+            <button type="button" id="btn-download-ics" class="btn btn-secondary">
+              {t(locale, 'submitEvent.btn.ics')}
+            </button>
+          </div>
+          <p id="submit-feedback" class="muted" style="margin-top: var(--space-3); font-weight: 600;" aria-live="polite"></p>
+        </form>
+
+        <script is:inline>
+          (function () {
+            const form = document.getElementById('submit-event-form');
+            const feedback = document.getElementById('submit-feedback');
+            const msg = form ? form.dataset : {};
+            function readValues() {
+              if (!form.reportValidity()) return null;
+              const start = document.getElementById('ev-start').value;
+              const end = document.getElementById('ev-end').value;
+              if (end < start) {
+                feedback.textContent = msg.errDateOrder || 'End date must be >= start date.';
+                return null;
+              }
+              return {
+                title: document.getElementById('ev-title').value.trim(),
+                start,
+                end,
+                time: document.getElementById('ev-time').value.trim(),
+                location: document.getElementById('ev-location').value.trim(),
+                org: document.getElementById('ev-org').value.trim(),
+                desc: document.getElementById('ev-desc').value.trim(),
+              };
+            }
+            document.getElementById('btn-copy-summary').addEventListener('click', async () => {
+              const v = readValues();
+              if (!v) return;
+              const text = [
+                msg.sumHeader || 'PORTOSCUSO EVENT SUBMISSION',
+                (msg.sumTitle || 'Title') + ': ' + v.title,
+                (msg.sumDates || 'Dates') + ': ' + v.start + ' -> ' + v.end + (v.time ? ' (' + v.time + ')' : ''),
+                (msg.sumLocation || 'Location') + ': ' + v.location,
+                (msg.sumOrg || 'Contact') + ': ' + v.org,
+                (msg.sumDesc || 'Description') + ': ' + v.desc,
+              ].join('\n');
+              try {
+                await navigator.clipboard.writeText(text);
+                feedback.textContent = msg.msgCopied || text;
+              } catch {
+                feedback.textContent = text;
+              }
+            });
+            document.getElementById('btn-download-ics').addEventListener('click', () => {
+              const v = readValues();
+              if (!v) return;
+              const contactLabel = msg.sumOrg || 'Contact';
+              const esc = (text) => text.replace(/\\/g, '\\\\').replace(/([,;])/g, '\\$1').replace(/\r?\n/g, '\\n');
+              // RFC 5545: DTEND of an all-day event is exclusive, so it is the day after the last one
+              const dayAfterEnd = new Date(v.end + 'T00:00:00Z');
+              dayAfterEnd.setUTCDate(dayAfterEnd.getUTCDate() + 1);
+              const stamp = new Date().toISOString().replace(/[-:]|\.\d{3}/g, '');
+              const description = [v.time, v.desc, contactLabel + ': ' + v.org].filter(Boolean).join('\n');
+              const ics = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//Portoscuso Civic Portal//EN',
+                'BEGIN:VEVENT',
+                'UID:' + stamp + '-submission@portoscuso-portal',
+                'DTSTAMP:' + stamp,
+                'DTSTART;VALUE=DATE:' + v.start.replace(/-/g, ''),
+                'DTEND;VALUE=DATE:' + dayAfterEnd.toISOString().slice(0, 10).replace(/-/g, ''),
+                'SUMMARY:' + esc(v.title),
+                'LOCATION:' + esc(v.location),
+                'DESCRIPTION:' + esc(description),
+                'END:VEVENT',
+                'END:VCALENDAR',
+              ].join('\r\n');
+              const a = document.createElement('a');
+              a.href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
+              a.download = msg.icsFilename || 'portoscuso-event-submission.ics';
+              a.click();
+              feedback.textContent = msg.msgIcs || '';
+            });
+          })();
+        </script>
+      </>
+    )}
+
+    {sectionKey === 'about' && (
+      <>
+        <div class="sec-header">
+          <div>
+            <span class="kicker kicker-dark">{t(locale, 'about.kicker')}</span>
+            <h1 class="page-title">{t(locale, 'about.title')}</h1>
+          </div>
+        </div>
+        <div class="prose">
+          <p>{t(locale, 'about.intro')}</p>
+          <h2>{t(locale, 'about.ads.title')}</h2>
+          <p>
+            {t(locale, 'about.ads.body')}
+          </p>
+          <h2>{t(locale, 'about.pwa.title')}</h2>
+          <p>
+            {t(locale, 'about.pwa.body')}
+          </p>
+          <h2 id="privacy">{t(locale, GA_ID ? 'about.privacy.analytics.title' : 'about.privacy.title')}</h2>
+          <p>
+            {t(locale, GA_ID ? 'about.privacy.analytics.body' : 'about.privacy.body')}
+          </p>
+          <h2>{t(locale, 'about.sources.title')}</h2>
+          <ul>
+            <li>
+              <a href="https://www.comune.portoscuso.ci.it/it/vivere-portoscuso" target="_blank" rel="noopener">
+                {t(locale, 'about.sources.comune')}
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/portoscusoinfesta" target="_blank" rel="noopener">
+                {t(locale, 'about.sources.festa')}
+              </a>
+            </li>
+            <li>
+              <a href="https://www.aslsulcis.it/guardia/guardia-medica-di-portoscuso/" target="_blank" rel="noopener">
+                {t(locale, 'about.sources.asl')}
+              </a>
+            </li>
+            <li>
+              <a href="https://www.cosir.org/raccolta-differenziata/comune/portoscuso/" target="_blank" rel="noopener">
+                {t(locale, 'about.sources.cosir')}
+              </a>
+            </li>
+            <li>
+              <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">
+                OpenStreetMap (ODbL)
+              </a>
+            </li>
+          </ul>
+          <h2>{t(locale, 'about.licenses.title')}</h2>
+          <p>
+            {t(locale, 'about.licenses.body')}
+          </p>
+          <h2>{t(locale, 'about.contact.title')}</h2>
+          <p>
+            {t(locale, 'about.contact.body')}
+          </p>
+        </div>
+      </>
+    )}
+  </main>
+</BaseLayout>

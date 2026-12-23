@@ -1,0 +1,88 @@
+---
+import { sectionPath, t } from '../i18n';
+import { GA_ID as gaId } from '../lib/analytics';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+---
+
+{gaId && (
+  <section class="consent" id="consent" aria-labelledby="consent-title" hidden>
+    <div>
+      <h2 id="consent-title">{t(locale, 'consent.title')}</h2>
+      <p>
+        {t(locale, 'consent.text')}{' '}
+        <a href={`${sectionPath(locale, 'about')}#privacy`}>{t(locale, 'consent.more')}</a>
+      </p>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-secondary" data-consent="denied">{t(locale, 'consent.decline')}</button>
+      <button type="button" class="btn btn-secondary" data-consent="granted">{t(locale, 'consent.accept')}</button>
+    </div>
+  </section>
+  <script is:inline define:vars={{ gaId }}>
+    // Nothing is requested from Google until the visitor accepts. The choice lasts six months.
+    (function () {
+      const KEY = 'analytics-consent';
+      const MAX_AGE = 1000 * 60 * 60 * 24 * 182;
+      const banner = document.getElementById('consent');
+
+      function readChoice() {
+        try {
+          const saved = JSON.parse(localStorage.getItem(KEY));
+          return saved && Date.now() - saved.at < MAX_AGE ? saved.value : null;
+        } catch {
+          return null;
+        }
+      }
+      function load() {
+        window[`ga-disable-${gaId}`] = false;
+        if (document.getElementById('ga-script')) return;
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('consent', 'default', {
+          ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted',
+        });
+        window.gtag('js', new Date());
+        window.gtag('config', gaId, {
+          cookie_expires: MAX_AGE / 1000, cookie_update: false,
+          allow_google_signals: false, allow_ad_personalization_signals: false,
+        });
+        const script = document.createElement('script');
+        script.id = 'ga-script';
+        script.async = true;
+        script.src = `https://www.googletagmanager.com/gtag/js?id=${gaId}`;
+        document.head.appendChild(script);
+      }
+      function stop() {
+        window[`ga-disable-${gaId}`] = true;
+        const parts = location.hostname.split('.');
+        const domains = ['', ...parts.map((_, i) => `; domain=.${parts.slice(i).join('.')}`)];
+        document.cookie.split('; ').map((c) => c.split('=')[0]).filter((n) => n.startsWith('_ga')).forEach((name) => {
+          domains.forEach((domain) => { document.cookie = `${name}=; Max-Age=0; path=/${domain}`; });
+        });
+      }
+
+      const choice = readChoice();
+      if (choice === 'granted') load();
+      banner.hidden = choice !== null;
+
+      banner.addEventListener('click', (e) => {
+        const button = e.target.closest('[data-consent]');
+        if (!button) return;
+        const value = button.dataset.consent;
+        try { localStorage.setItem(KEY, JSON.stringify({ value, at: Date.now() })); } catch { /* private mode: ask again next time */ }
+        banner.hidden = true;
+        if (value === 'granted') load(); else stop();
+      });
+      document.addEventListener('click', (e) => {
+        if (!e.target.closest('[data-consent-open]')) return;
+        banner.hidden = false;
+        banner.querySelector('button').focus();
+      });
+    })();
+  </script>
+)}

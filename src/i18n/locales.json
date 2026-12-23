@@ -1,0 +1,57 @@
+{
+  "defaultLocale": "it",
+  "locales": [
+    {
+      "code": "it",
+      "label": "IT",
+      "nativeName": "Italiano",
+      "routes": {
+        "events": "eventi",
+        "activities": "attivita",
+        "guide": "guida-storia",
+        "info": "informazioni",
+        "about": "info-portale",
+        "submitEvent": "segnala-evento"
+      }
+    },
+    {
+      "code": "en",
+      "label": "EN",
+      "nativeName": "English",
+      "routes": {
+        "events": "events",
+        "activities": "activities",
+        "guide": "guide-history",
+        "info": "information",
+        "about": "about",
+        "submitEvent": "submit-event"
+      }
+    },
+    {
+      "code": "de",
+      "label": "DE",
+      "nativeName": "Deutsch",
+      "routes": {
+        "events": "veranstaltungen",
+        "activities": "erleben",
+        "guide": "ort-geschichte",
+        "info": "informationen",
+        "about": "ueber-uns",
+        "submitEvent": "veranstaltung-melden"
+      }
+    },
+    {
+      "code": "fr",
+      "label": "FR",
+      "nativeName": "Français",
+      "routes": {
+        "events": "evenements",
+        "activities": "a-faire",
+        "guide": "village-histoire",
+        "info": "informations",
+        "about": "a-propos",
+        "submitEvent": "proposer-un-evenement"
+      }
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "de": {
+    "torre-spagnola": {
+      "alt": "Spanischer Turm von Portoscuso aus Tuff und Trachyt über der Küste"
+    },
+    "tonnara-su-pranu": {
+      "alt": "Historische Thunfischfanganlage Tonnara Su Pranu in Portoscuso"
+    },
+    "portopaglietto": {
+      "alt": "Strand von Portopaglietto mit klarem Wasser und Trachytfelsen"
+    },
+    "tramonto-portopaglietto": {
+      "alt": "Sonnenuntergang über dem Meer bei Portopaglietto mit Blick zur Insel San Pietro"
+    },
+    "la-caletta": {
+      "alt": "Bucht La Caletta in Portoscuso mit klarem Wasser und Felsen"
+    },
+    "capo-altano": {
+      "alt": "Küstenweg Richtung Capo Altano mit Blick auf das Meer des Sulcis"
+    },
+    "comune-portopaglietto": {
+      "alt": "Strand Porto Paglietto (Portopaleddu) mit türkisfarbenem Wasser gegenüber der Insel San Pietro"
+    },
+    "comune-la-caletta": {
+      "alt": "Strand La Caletta unterhalb der weißen Häuser der Altstadt"
+    },
+    "is-canneddas": {
+      "alt": "Strand Is Canneddas bei Portovesme mit klarem Meer und Bäumen am Ufer"
+    },
+    "sa-punta-de-saliga": {
+      "alt": "Weiße Landzunge und türkisfarbenes Wasser am Strand Sa Punta de S’Aliga bei Paringianu"
+    },
+    "isola-dei-meli": {
+      "alt": "Felsinsel Su Scogliu Mannu – Isola dei Meli vor der Küste von Portoscuso"
+    },
+    "scoglio-la-ghinghetta": {
+      "alt": "Felsen Su Scoglieddu / La Ghinghetta mit rot-schwarzem Leuchtfeuer vor Portoscuso"
+    },
+    "punta-de-sa-furungonara": {
+      "alt": "Küstenabschnitt Punta de Sa Furungonara an Hafen und Promenade von Portoscuso"
+    },
+    "laguna-boi-cerbus": {
+      "alt": "Ruhiges Wasser und Schilf in der Lagune Boi Cerbus südlich von Portoscuso"
+    },
+    "costa-pescatore-bruncu-teula": {
+      "alt": "Traditionelle Fischerboote und Holzsteg an der Costa del Pescatore – Bruncu Teula"
+    },
+    "chiesa-santa-maria-ditria": {
+      "alt": "Pfarrkirche Santa Maria d’Itria mit Glockenturm aus Trachyt bei Sonnenuntergang"
+    },
+    "su-pranu-cappella": {
+      "alt": "Trachytbogen und Innenhof der Tonnara Su Pranu mit der Kapelle des heiligen Antonius"
+    },
+    "villa-su-marchesu": {
+      "alt": "Steinernes Eingangstor der Villa Su Marchesu (Poggio Maureddu) mit tropischem Garten"
+    },
+    "capo-giordano": {
+      "alt": "Steinbänke am Aussichtspunkt Capo Giordano mit Blick auf Meer und Klippen"
+    },
+    "grotta-punta-niedda": {
+      "alt": "Felsiger Eingang der Höhle von Punta Niedda an der Nordküste von Portoscuso"
+    },
+    "nuraghe-punta-maiorchina": {
+      "alt": "Alte Basaltkammer der Nuraghe Punta Maiorchina in Portoscuso"
+    },
+    "cover-programma-natalizio": {
+      "alt": "Traditionelle Weihnachtskrippe von Portoscuso, aufgebaut von der Pro Loco im Museo del Mare"
+    },
+    "cover-carnevale": {
+      "alt": "Offizielles Motiv des Karnevals von Portoscuso — Apixedda Dance Parade (ohne Datum)"
+    },
+    "cover-sincontru": {
+      "alt": "Osterprozession S’Incontru in der Altstadt von Portoscuso"
+    },
+    "cover-santa-maria-ditria": {
+      "alt": "Patronatsfest Santa Maria d’Itria in Portoscuso (offizielles Motiv ohne Datum)"
+    },
+    "cover-sagra-del-tonno": {
+      "alt": "Offizielles Motiv des Thunfischfests von Portoscuso (ohne Datum)"
+    },
+    "cover-mare-e-miniere": {
+      "alt": "Offizielles Logo des Festivals Mare e Miniere (ohne Datum)"
+    },
+    "cover-calici-in-tonnara": {
+      "alt": "Offizielles Motiv des Weinfests Calici in Tonnara (ohne Datum)"
+    },
+    "cover-fritto-misto": {
+      "alt": "Offizielles Motiv des Fischfests „Il Mare Dorato“ (ohne Datum)"
+    },
+    "cover-liberevento": {
+      "alt": "Offizielle Illustration des Kulturfestivals Liberevento (ohne Datum)"
+    },
+    "cover-portoscuso-festa-art": {
+      "alt": "Offizielle Sommerillustration von Portoscuso zwischen Spanischem Turm und Tonnara Su Pranu"
+    },
+    "cover-sa-cena-piscarori": {
+      "alt": "Offizielles Motiv des Fischerfests „Sa Cena de su Piscarori“ (ohne Datum)"
+    },
+    "cover-arrusteddara": {
+      "alt": "Offizielles Motiv des Grillfischfests S’Arrusteddara (ohne Datum)"
+    },
+    "cover-fiera-sud-ovest": {
+      "alt": "Offizielles Motiv der Messe Fiera del Sud Ovest mit dem Spanischen Turm (ohne Datum)"
+    },
+    "cover-halloween-tonnara": {
+      "alt": "Offizielles Motiv von Halloween in Tonnara (ohne Datum)"
+    },
+    "cover-sant-antoni-tonnaria": {
+      "alt": "Offizielles Motiv des Fests Sa Festa de Sant’Antoni de Tonnaria (ohne Datum)"
+    },
+    "cover-san-giovanni-battista": {
+      "alt": "Offizielles Motiv des Johannisfests in Portoscuso (ohne Datum)"
+    },
+    "calendario-differenziata-domestiche": {
+      "alt": "Offizieller Abfallkalender für Haushalte in Portoscuso (COSIR)"
+    },
+    "2337672651": {
+      "alt": "Relais und Restaurant La Ghinghetta in Portoscuso"
+    },
+    "2337672657": {
+      "alt": "Eingang des Hotel-Restaurants Don Pedro am Hafen von Portoscuso"
+    },
+    "2337672645": {
+      "alt": "Logo des Hotels Lido degli Spagnoli in Portoscuso"
+    },
+    "2431849732": {
+      "alt": "Sonnenuntergang an der Küste von Portoscuso — B&B I Ginepri"
+    },
+    "2440099073": {
+      "alt": "Fisch- und Thunfischgerichte im Sa Musciara in Portoscuso"
+    },
+    "2337672659": {
+      "alt": "Restaurant-Pizzeria Ciccittu in Portoscuso"
+    },
+    "4695885452": {
+      "alt": "Jachthafen von Portoscuso mit Sportbooten"
+    },
+    "752725989": {
+      "alt": "Delcomar-Fähre Nando Murrau auf der Strecke Portovesme – Carloforte"
+    },
+    "13923184262": {
+      "alt": "Gebäude der Gemeindebibliothek von Portoscuso"
+    },
+    "2440726186": {
+      "alt": "Via Torre und Spanischer Turm neben der Touristeninformation der Pro Loco und dem Museo del Mare"
+    },
+    "2434907409": {
+      "alt": "Logo von Conad — Supermarkt in der Via delle Regioni"
+    },
+    "294651669": {
+      "alt": "Logo von EuroSpin — Supermarkt in der Via Dante 99"
+    },
+    "12050808526": {
+      "alt": "Logo von Sigma — Supermarkt in der Via Tempio 13"
+    },
+    "2431398337": {
+      "alt": "Logo des Banco di Sardegna — Geldautomat in Portoscuso"
+    },
+    "2434907395": {
+      "alt": "Logo von Tamoil — Tankstelle in der Via Dante 74"
+    },
+    "-101": {
+      "alt": "Schnorcheln und Tauchen im klaren Wasser des Sulcis mit Ajòò dive!"
+    },
+    "-104": {
+      "alt": "Mietschlauchboote unter den Klippen von Porto Flavia — Isola Nera"
+    },
+    "-109": {
+      "alt": "Logo des Restaurants CRVDO in Portoscuso"
+    },
+    "-105": {
+      "alt": "Segelboot auf dem Mittelmeer — Sud Sardegna a Gonfie Vele"
+    },
+    "-106": {
+      "alt": "Segeljacht vor der Mittelmeerküste — Zanzibar"
+    },
+    "-102": {
+      "alt": "Ausflugsboot an der Küste — Boat Lucky Adventurer"
+    },
+    "-103": {
+      "alt": "Charterboot in Fahrt — Captain Nemo Charter"
+    },
+    "7148636885": {
+      "alt": "Spaghetti alle vongole — Restaurant L’Ancora"
+    },
+    "-110": {
+      "alt": "Pasta mit Meeresfrüchten — Restaurant Giro di Boa"
+    },
+    "-114": {
+      "alt": "Frittierter Fisch — Nettuno Feinkost und Restaurant"
+    },
+    "-112": {
+      "alt": "Gegrillter Fisch — Il Chiosco La Pineta"
+    },
+    "-108": {
+      "alt": "Fisch und italienische Gerichte — Coco Loco’s"
+    },
+    "-118": {
+      "alt": "Pasta mit Meeresfrüchten — La Vecchia Tonnara"
+    },
+    "-119": {
+      "alt": "Holzofenpizza — Su Strintu"
+    },
+    "9212806226": {
+      "alt": "Pasta mit Meeresfrüchten — Nautilus"
+    },
+    "2440099033": {
+      "alt": "Holzofenpizza — Pizzeria da Guzzo"
+    },
+    "-111": {
+      "alt": "Handgemachte Pizza und sardische Küche — Il Barbaccio"
+    },
+    "2440099054": {
+      "alt": "Pizza zum Mitnehmen — La Rosa dei Venti"
+    },
+    "-116": {
+      "alt": "Frisch gebackene Pizza — Pizzeria Il Molo"
+    },
+    "-115": {
+      "alt": "Pizza und Feinkost — Il Galeone"
+    },
+    "-117": {
+      "alt": "Italienische Feinkost zum Mitnehmen — Da Iole & Daniele"
+    },
+    "-113": {
+      "alt": "Italienische Piadina — N’attimo"
+    },
+    "-122": {
+      "alt": "Cocktail zum Sonnenuntergang — Raìs Café"
+    },
+    "2438678591": {
+      "alt": "Bier vom Fass an der Promenade — New Byron Bay"
+    },
+    "2438678640": {
+      "alt": "Aperitif am Meer — L’Ammiraglio"
+    },
+    "2438678610": {
+      "alt": "Leuchtfeuer von Portoscuso gegenüber der Promenade — Café Il Faro"
+    },
+    "2337672663": {
+      "alt": "Hausgemachtes Eis — Gelateria Del Porto"
+    },
+    "2440099041": {
+      "alt": "Hausgemachtes Eis — F/lli Sanna"
+    },
+    "-107": {
+      "alt": "Aperitif am Hafen — Bar Del Porto"
+    },
+    "-120": {
+      "alt": "Italienischer Espresso — Bar Su Pranu"
+    },
+    "-121": {
+      "alt": "Cocktail am Abend — Lunarossa Lounge Bar"
+    },
+    "2431398335": {
+      "alt": "Helles Hotelzimmer — Panorama Hotel"
+    },
+    "-123": {
+      "alt": "Hotelzimmer — Hotel Mistral"
+    },
+    "12279353664": {
+      "alt": "Gesundheitsprodukte — Parafarmacia Biggio"
+    },
+    "14085923625": {
+      "alt": "Obst- und Gemüseabteilung — Super meK"
+    }
+  },
+  "fr": {
+    "torre-spagnola": {
+      "alt": "Tour espagnole de Portoscuso en tuf et trachyte au-dessus de la côte"
+    },
+    "tonnara-su-pranu": {
+      "alt": "Ancienne thonaire Tonnara Su Pranu à Portoscuso"
+    },
+    "portopaglietto": {
+      "alt": "Plage de Portopaglietto, eau claire et rochers de trachyte"
+    },
+    "tramonto-portopaglietto": {
+      "alt": "Coucher de soleil sur la mer à Portopaglietto, face à l’île de San Pietro"
+    },
+    "la-caletta": {
+      "alt": "Crique de La Caletta à Portoscuso, eau claire et rochers"
+    },
+    "capo-altano": {
+      "alt": "Sentier côtier vers Capo Altano avec vue sur la mer du Sulcis"
+    },
+    "comune-portopaglietto": {
+      "alt": "Plage de Porto Paglietto (Portopaleddu), eau turquoise face à l’île de San Pietro"
+    },
+    "comune-la-caletta": {
+      "alt": "Plage de La Caletta sous les maisons blanches du centre ancien"
+    },
+    "is-canneddas": {
+      "alt": "Plage d’Is Canneddas à Portovesme, mer claire et arbres au bord de l’eau"
+    },
+    "sa-punta-de-saliga": {
+      "alt": "Langue de sable blanc et eau turquoise à la plage de Sa Punta de S’Aliga, près de Paringianu"
+    },
+    "isola-dei-meli": {
+      "alt": "Îlot rocheux Su Scogliu Mannu – Isola dei Meli au large de Portoscuso"
+    },
+    "scoglio-la-ghinghetta": {
+      "alt": "Rocher Su Scoglieddu / La Ghinghetta et son feu rouge et noir devant Portoscuso"
+    },
+    "punta-de-sa-furungonara": {
+      "alt": "Littoral de Punta de Sa Furungonara, près du port et de la promenade"
+    },
+    "laguna-boi-cerbus": {
+      "alt": "Eau calme et roseaux dans la lagune de Boi Cerbus, au sud de Portoscuso"
+    },
+    "costa-pescatore-bruncu-teula": {
+      "alt": "Barques de pêche traditionnelles et ponton en bois, Costa del Pescatore – Bruncu Teula"
+    },
+    "chiesa-santa-maria-ditria": {
+      "alt": "Église Santa Maria d’Itria et son clocher de trachyte au coucher du soleil"
+    },
+    "su-pranu-cappella": {
+      "alt": "Arche de trachyte et cour de la Tonnara Su Pranu avec la chapelle Saint-Antoine"
+    },
+    "villa-su-marchesu": {
+      "alt": "Portail en pierre de la Villa Su Marchesu (Poggio Maureddu) et son jardin tropical"
+    },
+    "capo-giordano": {
+      "alt": "Bancs de pierre au belvédère de Capo Giordano, face à la mer et aux falaises"
+    },
+    "grotta-punta-niedda": {
+      "alt": "Entrée rocheuse de la grotte de Punta Niedda, sur la côte nord de Portoscuso"
+    },
+    "nuraghe-punta-maiorchina": {
+      "alt": "Ancienne chambre de basalte du nuraghe Punta Maiorchina"
+    },
+    "cover-programma-natalizio": {
+      "alt": "Crèche traditionnelle de Portoscuso installée par la Pro Loco au Museo del Mare"
+    },
+    "cover-carnevale": {
+      "alt": "Visuel officiel du carnaval de Portoscuso — Apixedda Dance Parade (sans date)"
+    },
+    "cover-sincontru": {
+      "alt": "Procession pascale S’Incontru dans le centre ancien de Portoscuso"
+    },
+    "cover-santa-maria-ditria": {
+      "alt": "Visuel officiel de la fête patronale de Santa Maria d’Itria (sans date)"
+    },
+    "cover-sagra-del-tonno": {
+      "alt": "Visuel officiel de la fête du thon de Portoscuso (sans date)"
+    },
+    "cover-mare-e-miniere": {
+      "alt": "Logo officiel du festival Mare e Miniere (sans date)"
+    },
+    "cover-calici-in-tonnara": {
+      "alt": "Visuel officiel de la fête du vin Calici in Tonnara (sans date)"
+    },
+    "cover-fritto-misto": {
+      "alt": "Visuel officiel de la fête du poisson « Il Mare Dorato » (sans date)"
+    },
+    "cover-liberevento": {
+      "alt": "Illustration officielle du festival culturel Liberevento (sans date)"
+    },
+    "cover-portoscuso-festa-art": {
+      "alt": "Illustration officielle de l’été à Portoscuso, entre tour espagnole et Tonnara Su Pranu"
+    },
+    "cover-sa-cena-piscarori": {
+      "alt": "Visuel officiel du dîner des pêcheurs « Sa Cena de su Piscarori » (sans date)"
+    },
+    "cover-arrusteddara": {
+      "alt": "Visuel officiel de la fête du poisson grillé S’Arrusteddara (sans date)"
+    },
+    "cover-fiera-sud-ovest": {
+      "alt": "Visuel officiel de la Fiera del Sud Ovest avec la tour espagnole (sans date)"
+    },
+    "cover-halloween-tonnara": {
+      "alt": "Visuel officiel d’Halloween in Tonnara (sans date)"
+    },
+    "cover-sant-antoni-tonnaria": {
+      "alt": "Visuel officiel de Sa Festa de Sant’Antoni de Tonnaria (sans date)"
+    },
+    "cover-san-giovanni-battista": {
+      "alt": "Visuel officiel de la fête de la Saint-Jean à Portoscuso (sans date)"
+    },
+    "calendario-differenziata-domestiche": {
+      "alt": "Calendrier officiel de collecte des déchets ménagers à Portoscuso (COSIR)"
+    },
+    "2337672651": {
+      "alt": "Relais et restaurant La Ghinghetta à Portoscuso"
+    },
+    "2337672657": {
+      "alt": "Entrée de l’hôtel-restaurant Don Pedro, sur le port de Portoscuso"
+    },
+    "2337672645": {
+      "alt": "Logo de l’hôtel Lido degli Spagnoli à Portoscuso"
+    },
+    "2431849732": {
+      "alt": "Coucher de soleil sur la côte de Portoscuso — B&B I Ginepri"
+    },
+    "2440099073": {
+      "alt": "Plats de poisson et de thon au Sa Musciara à Portoscuso"
+    },
+    "2337672659": {
+      "alt": "Restaurant-pizzeria Ciccittu à Portoscuso"
+    },
+    "4695885452": {
+      "alt": "Port de plaisance de Portoscuso"
+    },
+    "752725989": {
+      "alt": "Ferry Delcomar Nando Murrau sur la ligne Portovesme – Carloforte"
+    },
+    "13923184262": {
+      "alt": "Bâtiment de la bibliothèque municipale de Portoscuso"
+    },
+    "2440726186": {
+      "alt": "Via Torre et tour espagnole, près de l’office de tourisme Pro Loco et du Museo del Mare"
+    },
+    "2434907409": {
+      "alt": "Logo Conad — supermarché, Via delle Regioni"
+    },
+    "294651669": {
+      "alt": "Logo EuroSpin — supermarché, Via Dante 99"
+    },
+    "12050808526": {
+      "alt": "Logo Sigma — supermarché, Via Tempio 13"
+    },
+    "2431398337": {
+      "alt": "Logo Banco di Sardegna — distributeur de billets à Portoscuso"
+    },
+    "2434907395": {
+      "alt": "Logo Tamoil — station-service, Via Dante 74"
+    },
+    "-101": {
+      "alt": "Snorkeling et plongée dans les eaux claires du Sulcis avec Ajòò dive!"
+    },
+    "-104": {
+      "alt": "Bateaux pneumatiques de location sous les falaises de Porto Flavia — Isola Nera"
+    },
+    "-109": {
+      "alt": "Logo du restaurant CRVDO à Portoscuso"
+    },
+    "-105": {
+      "alt": "Voilier en Méditerranée — Sud Sardegna a Gonfie Vele"
+    },
+    "-106": {
+      "alt": "Voilier au large de la côte méditerranéenne — Zanzibar"
+    },
+    "-102": {
+      "alt": "Bateau d’excursion le long de la côte — Boat Lucky Adventurer"
+    },
+    "-103": {
+      "alt": "Bateau charter en navigation — Captain Nemo Charter"
+    },
+    "7148636885": {
+      "alt": "Spaghetti aux palourdes — restaurant L’Ancora"
+    },
+    "-110": {
+      "alt": "Pâtes aux fruits de mer — restaurant Giro di Boa"
+    },
+    "-114": {
+      "alt": "Friture de poisson — traiteur et restaurant Nettuno"
+    },
+    "-112": {
+      "alt": "Poisson grillé — Il Chiosco La Pineta"
+    },
+    "-108": {
+      "alt": "Poisson et plats italiens — Coco Loco’s"
+    },
+    "-118": {
+      "alt": "Pâtes aux fruits de mer — La Vecchia Tonnara"
+    },
+    "-119": {
+      "alt": "Pizza au feu de bois — Su Strintu"
+    },
+    "9212806226": {
+      "alt": "Pâtes aux fruits de mer — Nautilus"
+    },
+    "2440099033": {
+      "alt": "Pizza au feu de bois — Pizzeria da Guzzo"
+    },
+    "-111": {
+      "alt": "Pizza artisanale et cuisine sarde — Il Barbaccio"
+    },
+    "2440099054": {
+      "alt": "Pizza à emporter — La Rosa dei Venti"
+    },
+    "-116": {
+      "alt": "Pizza sortie du four — Pizzeria Il Molo"
+    },
+    "-115": {
+      "alt": "Pizza et traiteur — Il Galeone"
+    },
+    "-117": {
+      "alt": "Traiteur italien à emporter — Da Iole & Daniele"
+    },
+    "-113": {
+      "alt": "Piadina italienne — N’attimo"
+    },
+    "-122": {
+      "alt": "Cocktail au coucher du soleil — Raìs Café"
+    },
+    "2438678591": {
+      "alt": "Bière pression sur la promenade — New Byron Bay"
+    },
+    "2438678640": {
+      "alt": "Apéritif au bord de la mer — L’Ammiraglio"
+    },
+    "2438678610": {
+      "alt": "Feu maritime de Portoscuso face à la promenade — Café Il Faro"
+    },
+    "2337672663": {
+      "alt": "Glace artisanale — Gelateria Del Porto"
+    },
+    "2440099041": {
+      "alt": "Glace artisanale — F/lli Sanna"
+    },
+    "-107": {
+      "alt": "Apéritif sur le port — Bar Del Porto"
+    },
+    "-120": {
+      "alt": "Espresso italien — Bar Su Pranu"
+    },
+    "-121": {
+      "alt": "Cocktail en soirée — Lunarossa Lounge Bar"
+    },
+    "2431398335": {
+      "alt": "Chambre d’hôtel lumineuse — Panorama Hotel"
+    },
+    "-123": {
+      "alt": "Chambre d’hôtel — Hotel Mistral"
+    },
+    "12279353664": {
+      "alt": "Produits de santé — Parafarmacia Biggio"
+    },
+    "14085923625": {
+      "alt": "Rayon fruits et légumes — Super meK"
+    }
+  }
+}

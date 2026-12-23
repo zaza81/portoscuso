@@ -1,0 +1,26 @@
+{
+  "entities": [
+    {
+      "id": "pro-loco-portoscuso",
+      "name": "Pro Loco Portoscuso",
+      "tier": "top_account",
+      "phone": "+39 0781 509504",
+      "address": "Via Torre — Museo del Mare, 09010 Portoscuso (SU)",
+      "icalUrl": "",
+      "status": "onboarding"
+    },
+    {
+      "id": "comune-portoscuso",
+      "name": "Comune di Portoscuso",
+      "tier": "top_account",
+      "phone": "+39 0781 51111",
+      "website": "https://www.comune.portoscuso.ci.it/it/vivere-portoscuso",
+      "socialEvents": [
+        "https://www.facebook.com/portoscusoinfesta",
+        "https://www.instagram.com/portoscusoinfesta/"
+      ],
+      "icalUrl": "",
+      "status": "onboarding"
+    }
+  ]
+}

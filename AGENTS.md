@@ -1,0 +1,25 @@
+# AGENTS.md — Portoscuso Civic & Tourism Portal
+
+Non-profit static web portal for Portoscuso (Sulcis, Sardinia), built with Astro, TypeScript, pure CSS design tokens, and zero runtime backend.
+
+## Commands
+
+- `npm run dev` — start local dev server (`http://localhost:4321`)
+- `npm test` — run Vitest unit tests (`freshness`, `ical`, `osm`)
+- `npm run build` — run `astro check`, static `astro build`, and `_build-reports/health-report.json`
+- `npm run sync:events` — fetch configured Top Account iCal feeds (`src/data/entities.json`) with last-known-good protection
+- `npm run sync:osm` — fetch Portoscuso POIs from OpenStreetMap Overpass API with last-known-good protection
+
+## Non-Negotiable Product & Architecture Rules
+
+1. **Section priority order:** `Eventi` → `Attività` → `Guida e Storia` → `Informazioni` (waste sorting lives inside `Informazioni`).
+2. **Automatic expiration (`INV-1`):** every `EventRecord` must have `endDate`; never render expired events in active listings. Always route events through `src/lib/content/index.ts`.
+3. **Zero server / zero cookies / zero ads (`INV-2`, `INV-4`):** never add a runtime DB, third-party font CDN, ads, affiliate links, or Google Maps iframe. Use plain external links for maps and preserve the non-profit, zero-advertising civic mission. **Only exception (owner's request, 2026-12-23):** Google Analytics 4 in `src/components/Analytics.astro`, off until an id is set in `src/data/site.json` and never loaded before the visitor accepts; keep ad features disabled.
+4. **Impartial OSM directory (`INV-5`, `INV-7`):** never add paid/featured flags or commercial sorting to `BusinessListing`; always keep OpenStreetMap ODbL attribution and edit links.
+5. **Freshness metadata (`INV-6`):** every `PracticalGuide` requires `updatedAt`, `sourceEntity`, and `reviewBy` (`rivedere_entro`) validated by Zod in `src/content/config.ts`.
+6. **Extensible i18n (`INV-8`):** add new languages via `src/i18n/locales.json` + dictionary + `src/content/*/<locale>/` without changing layout/routing code.
+7. **Design System (`DESIGN.md`):** follow `_bmad-output/initiative-portale-turistico-portoscuso/ux-system-portale-turistico-portoscuso/DESIGN.md` (*Pietra, Mare e Orizzonte* — warm Portoscuso stone `#F5F1E8`, deep sea `#0F2537`, trachyte `#8F6A48`, editorial serif display, fine SVG icons, zero UI emojis, WCAG 2.1 AA contrast).
+
+## Planning & Specs
+
+Active BMad v7 initiative lives under `_bmad-output/initiative-portale-turistico-portoscuso/` (PRD, `DESIGN.md`, `EXPERIENCE.md`, Architecture Spine, territorial field data, and `tickets/tickets.toml`). These planning folders stay on the owner's computer and are git-ignored; the public repository does not contain them.

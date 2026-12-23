@@ -1,0 +1,5 @@
+{
+  "_nota": "url: indirizzo pubblico completo, anche con sottocartella (es. https://www.example.it oppure https://utente.github.io/progetto/). gaMeasurementId: ID di Google Analytics 4 (G-XXXXXXXXXX). Vuoti = funzioni disattivate. La variabile SITE_URL, se presente, ha la precedenza su url.",
+  "url": "https://zaza81.github.io/portoscuso/",
+  "gaMeasurementId": "G-4PKGTS6SPS"
+}

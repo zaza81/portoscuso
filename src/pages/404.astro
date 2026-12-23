@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { homePath, sectionPath } from '../i18n';
+---
+
+<BaseLayout locale="it" currentSection="none" title="Pagina non trovata — Portoscuso">
+  <main id="main" class="page-main wrap">
+    <div class="sec-header">
+      <div>
+        <span class="kicker kicker-dark">404</span>
+        <h1 class="page-title">Pagina non trovata · Page not found · Seite nicht gefunden · Page introuvable</h1>
+      </div>
+    </div>
+    <div class="prose">
+      <p>
+        La pagina richiesta potrebbe essere stata spostata oppure l'evento cercato si è già concluso ed è stato archiviato automaticamente.
+      </p>
+      <p class="muted" style="margin-top: 8px;">
+        The requested page could not be found, or the event has ended and was automatically archived.
+      </p>
+      <p class="muted" lang="de" style="margin-top: 8px;">
+        Die Seite wurde nicht gefunden, oder die Veranstaltung ist vorbei und wurde automatisch archiviert.
+      </p>
+      <p class="muted" lang="fr" style="margin-top: 8px;">
+        La page est introuvable, ou l’événement est terminé et a été archivé automatiquement.
+      </p>
+      <div class="actions" style="margin-top: 24px;">
+        <a class="btn btn-primary" href={homePath('it')}>Home (IT)</a>
+        <a class="btn btn-secondary" href={homePath('en')}>Home (EN)</a>
+        <a class="btn btn-secondary" href={homePath('de')}>Start (DE)</a>
+        <a class="btn btn-secondary" href={homePath('fr')}>Accueil (FR)</a>
+        <a class="btn btn-secondary" href={sectionPath('it', 'events')}>Eventi</a>
+        <a class="btn btn-secondary" href={sectionPath('it', 'activities')}>Attività</a>
+      </div>
+    </div>
+  </main>
+</BaseLayout>

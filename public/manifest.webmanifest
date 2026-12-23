@@ -1,0 +1,26 @@
+{
+  "name": "Portoscuso — Guida Civica e Turistica",
+  "short_name": "Portoscuso",
+  "description": "Eventi, attività, guida e storia e informazioni utili di Portoscuso. Progetto civico no-profit, zero pubblicità.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F1E8",
+  "theme_color": "#0F2537",
+  "lang": "it",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

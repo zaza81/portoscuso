@@ -1,0 +1,624 @@
+{
+  "de": {
+    "programma-natalizio-proloco-2026-2027": {
+      "title": "Weihnachtsprogramm: Tombola und Krippe",
+      "category": "Weihnachtszeit",
+      "summary": "Weihnachten mit der Pro Loco Portoscuso (8. Dezember bis 6. Januar): Tombola-Nachmittage am 8. und 27. Dezember sowie am Dreikönigstag in der Sala Corpus, dazu die traditionelle Krippe im Museo del Mare.",
+      "details": [
+        "Vom 8. Dezember 2026 bis 6. Januar 2027 lädt die Pro Loco Portoscuso gemeinsam mit der Gemeinde Familien, Einheimische und Wintergäste zum Weihnachtsprogramm ein.",
+        "Alle Termine finden nur zwei Gehminuten voneinander entfernt statt: in der Sala Corpus der Tonnara Su Pranu und im Museo del Mare in der Via Torre."
+      ],
+      "cost": "Offen für Groß und Klein",
+      "visitorTips": [
+        "Sala Corpus und Museo del Mare liegen 100 Meter auseinander. Die Tombola um 16:00 Uhr lässt sich gut mit der Krippe (17:00–19:30 Uhr) verbinden.",
+        "Die Tombola ist das italienische Weihnachts-Bingo: Die Zahlen werden auf Italienisch ausgerufen, mitspielen kann jeder.",
+        "Auskunft gibt die Pro Loco Portoscuso: +39 0781 509504."
+      ],
+      "schedule": [
+        {
+          "day": "Dienstag, 8. Dezember 2026",
+          "title": "Tombola zu Mariä Empfängnis für Groß und Klein",
+          "description": "Preise und Unterhaltung in der Sala Corpus (Tonnara Su Pranu)."
+        },
+        {
+          "day": "Sonntag, 27. Dezember 2026",
+          "title": "Weihnachtstombola für Groß und Klein",
+          "description": "Zweiter Spielenachmittag mit Preisen in der Sala Corpus."
+        },
+        {
+          "day": "Mittwoch, 6. Januar 2027",
+          "title": "Dreikönigstombola mit der Befana",
+          "description": "Abschluss der Festtage mit der Befana, der italienischen Dreikönigshexe, in der Sala Corpus."
+        },
+        {
+          "day": "Samstags, sonntags und an Feiertagen (8. Dez. – 6. Jan.)",
+          "title": "Traditionelle Krippe von Portoscuso",
+          "description": "Zu sehen im Museo del Mare, Via Torre (Sitz der Pro Loco; GPS 39.20429° N, 8.37780° O)."
+        }
+      ]
+    },
+    "carnevale-portoscuso-2027": {
+      "title": "Karneval mit Apixedda-Umzug und Is Mustayonis",
+      "category": "Karneval & Brauchtum",
+      "summary": "Umzüge durch Portoscuso und Paringianu, die Apixedda Dance Parade des Jugendrats mit geschmückten Ape-Dreirädern, Schulkarneval und die Ausstellung traditioneller Masken „Is Mustayonis“.",
+      "details": [
+        "Jeden Februar feiert Portoscuso Karneval mit Umzügen für Familien und Jugendliche, begleitet von einer Ausstellung über „Su Mustayoni“ und die traditionellen Masken Sardiniens.",
+        "Die genauen Termine 2027 werden im Winter bekannt gegeben."
+      ],
+      "cost": "Eintritt frei · traditionelles Schmalzgebäck (Zeppole)",
+      "expectedPeriod": "Februar 2027",
+      "recurringNote": "Jedes Jahr im Februar · Gemeinde, Jugendrat und Pro Loco"
+    },
+    "sincontru-pasqua-2027": {
+      "title": "S’Incontru: Osterprozession",
+      "category": "Osterbrauch",
+      "summary": "Bewegender Brauch am Morgen des Ostersonntags: Zwei Prozessionen mit den Figuren des auferstandenen Christus und der Muttergottes treffen sich in der Altstadt, verneigen sich voreinander, und die Glocken läuten.",
+      "details": [
+        "Ein alter, spanisch geprägter Osterbrauch, der in der Altstadt von Portoscuso seit Jahrhunderten gepflegt wird.",
+        "Die Uhrzeit am Vormittag gibt die Pfarrei in der Karwoche bekannt."
+      ],
+      "cost": "Frei zugänglich",
+      "expectedPeriod": "28. März 2027 (Ostersonntag)",
+      "recurringNote": "Jahrhundertealter Brauch spanischen Ursprungs"
+    },
+    "santa-maria-itria-2027": {
+      "title": "Patronatsfest Santa Maria d’Itria",
+      "category": "Tradition & Patronatsfest",
+      "summary": "Das wichtigste Fest des Ortes zu Ehren der Schutzpatronin der Thunfischfänger: Bootsprozessionen zur Tonnara Su Pranu und nach Portovesme, mehr als 15 sardische Trachtengruppen, Konzerte und Feuerwerk am Meer.",
+      "details": [
+        "Gefeiert wird jedes Jahr 50 Tage nach Ostern über vier Tage. Höhepunkt ist der Dienstag mit Sa Festa Manna, der Bootsprozession und dem Feuerwerk am Meer.",
+        "Die genauen Tage und Uhrzeiten 2027 sind noch nicht offiziell bestätigt."
+      ],
+      "cost": "Eintritt frei",
+      "expectedPeriod": "Mitte Mai 2027 (Pfingsten: 16. Mai)",
+      "recurringNote": "Jahrhundertealte Tradition · zu Pfingsten",
+      "visitorTips": [
+        "Für die Bootsprozession und das Feuerwerk sollten Sie 30 Minuten vorher am Lungomare C. Colombo oder am Spanischen Turm sein.",
+        "Während der Prozessionen werden Straßen im Zentrum kurz gesperrt. Parken Sie an der Piazza Nettuno oder bei Portopaglietto."
+      ],
+      "externalLabel": "Hintergrund auf SardegnaTurismo ↗"
+    },
+    "sagra-del-tonno-2027": {
+      "title": "Thunfischfest (Sagra del Tonno)",
+      "category": "Kulinarik · Ausgezeichnetes Volksfest",
+      "summary": "Traditionsreiches Fest mit mehr als 54 Ausgaben und der nationalen UNPLI-Auszeichnung „Sagra di Qualità“: Thunfischgerichte, Ausstellungen in der Tonnara, historische Vorführungen und Livemusik an der Promenade.",
+      "details": [
+        "Die Pro Loco Portoscuso veranstaltet das Fest jeden Juni unter der Schirmherrschaft der Gemeinde. An der Promenade und in der Tonnara Su Pranu geht es um die jahrhundertealte Geschichte des Thunfischfangs.",
+        "Die genauen Termine 2027 gibt die Pro Loco im Frühjahr bekannt."
+      ],
+      "cost": "Eintritt und Vorführungen frei · Degustationsmenü vor Ort",
+      "expectedPeriod": "Juni 2027",
+      "recurringNote": "Mehr als 54 Ausgaben · nationale Auszeichnung „Sagra di Qualità“ (UNPLI)",
+      "visitorTips": [
+        "Die Stände an der Promenade öffnen meist gegen 18:00 Uhr, das Essen wird ab etwa 20:00 Uhr ausgegeben. Wer früh kommt, vermeidet lange Schlangen.",
+        "Sehenswert sind auch die begleitenden historischen Ausstellungen in der Sala Corpus und bei der Pro Loco."
+      ]
+    },
+    "sant-antoni-tonnaria-2027": {
+      "title": "Fest des heiligen Antonius der Thunfischfänger",
+      "category": "Tradition & Brauchtum",
+      "summary": "Fest zu Ehren des heiligen Antonius von Padua, Mitpatron von Portoscuso und Beschützer der Thunfischfänger: Rosenkranz auf Sardisch, Messe in der Tonnara Su Pranu, Prozession mit dem Rais und Brotsegnung.",
+      "details": [
+        "Das Fest ist im Archiv „Vivere Portoscuso“ der Gemeinde beschrieben. Es findet in der Antoniuskapelle aus dem 17. Jahrhundert in der Tonnara Su Pranu statt, mit den Sängern von „Sa Turri“, der historischen Fahne, die der Rais (Leiter des Thunfischfangs) und die Fischer tragen, und der traditionellen Brotsegnung.",
+        "Die Uhrzeiten 2027 werden über die Kanäle der Gemeinde und von Portoscuso in Festa bekannt gegeben."
+      ],
+      "cost": "Eintritt frei",
+      "expectedPeriod": "13. Juni 2027",
+      "recurringNote": "Jedes Jahr am 13. Juni",
+      "externalLabel": "Vivere Portoscuso (Gemeinde) ↗"
+    },
+    "sagra-del-granchio-2027": {
+      "title": "Krabbenfest (Sagra del Granchio)",
+      "category": "Regionale Küche",
+      "summary": "Traditionelles Fest im Juni rund um die Küstenküche von Portoscuso.",
+      "details": [
+        "SardegnaTurismo führt das Fest unter den typischen kulinarischen Traditionen von Portoscuso.",
+        "Der genaue Termin 2027 wird noch bekannt gegeben."
+      ],
+      "cost": "Verkostung vor Ort",
+      "expectedPeriod": "Juni 2027",
+      "recurringNote": "Traditionelles Fest im Juni"
+    },
+    "mare-e-miniere-2027": {
+      "title": "Mare e Miniere: Volksmusik-Workshops und Konzerte",
+      "category": "Musik & Kultur",
+      "summary": "Internationale Workshops für traditionellen Gesang, Musik und Tanz, dazu kostenlose Konzerte bei Sonnenuntergang in der Tonnara Su Pranu und am Spanischen Turm.",
+      "details": [
+        "Eines der wichtigsten Kulturfestivals des Sulcis, das jedes Jahr auch auf SardegnaTurismo vorgestellt wird.",
+        "Termine und Programm 2027 sind noch nicht offiziell bestätigt."
+      ],
+      "cost": "Konzerte kostenlos · Workshops mit Anmeldung",
+      "expectedPeriod": "Juni 2027",
+      "recurringNote": "Jährliches Festival (mehr als 19 Ausgaben)",
+      "visitorTips": [
+        "Die Abendkonzerte finden im Freien am Meer statt. Nehmen Sie eine leichte Jacke mit."
+      ],
+      "externalLabel": "Portoscuso auf SardegnaTurismo ↗"
+    },
+    "festa-san-giovanni-battista-2027": {
+      "title": "Johannisfest (San Giovanni Battista)",
+      "category": "Kirchen- und Nachbarschaftsfest",
+      "summary": "Fest rund um die Kirche San Giovanni Battista Ende Juni: Sportturniere, Thunfischessen auf dem Platz, Johannisfeuer, Prozession und Livemusik.",
+      "details": [
+        "Das Fest wird von der Gemeinde unterstützt und verbindet die feierliche Messe und Prozession am 24. Juni mit Boccia- und Jugendbasketballturnieren, dem Johannisfeuer und Livemusik am Abend.",
+        "Termine und Programm 2027 sind noch nicht offiziell bestätigt."
+      ],
+      "cost": "Eintritt frei",
+      "expectedPeriod": "Um den 24. Juni 2027",
+      "recurringNote": "Jedes Jahr Ende Juni · Comitato San Giovanni Battista",
+      "externalLabel": "Portoscuso in Festa (Facebook) ↗"
+    },
+    "calici-in-tonnara-2027": {
+      "title": "Calici in Tonnara: Weinfest",
+      "category": "Wein, Essen & Musik",
+      "summary": "Drei Abende Anfang Juli mit bekannten sardischen Weingütern, Gastköchen, Kunsthandwerk und Livemusik zwischen Tonnara Su Pranu und Spanischem Turm.",
+      "details": [
+        "Traditionell eröffnet das Fest den Sommerkalender im Juli, mit Dutzenden sardischer Weingüter, Streetfood von Köchen und Livemusik bei Sonnenuntergang.",
+        "Termine 2027 und Vorverkauf der Verkostungssets geben die Veranstalter bekannt."
+      ],
+      "cost": "Eintritt frei · Verkostungsset kostenpflichtig",
+      "expectedPeriod": "Juli 2027",
+      "recurringNote": "Jedes Jahr im Sommer · Kulturverein CREW",
+      "visitorTips": [
+        "In den letzten Jahren gab es Parkplätze am Campo Bianco (10 Gehminuten von der Tonnara, oft mit Shuttle).",
+        "Der Eintritt ist frei. Verkostungssets gibt es vor Ort oder vorab über caliciintonnara.it."
+      ]
+    },
+    "sagra-mare-dorato-2027": {
+      "title": "Il Mare Dorato: Fest des frittierten Fischs",
+      "category": "Regionale Küche",
+      "summary": "Abendliches Fischfest der Pro Loco Mitte Juli am Lungomare C. Colombo mit Livemusik.",
+      "details": [
+        "Das Fest gehört zum Sommerprogramm Portoscuso in Festa: Freiwillige der Pro Loco bereiten frittierten Fisch zu, die Livemusik ist kostenlos.",
+        "Der genaue Termin 2027 wird noch bekannt gegeben."
+      ],
+      "cost": "Verkostung vor Ort · Musik kostenlos",
+      "expectedPeriod": "Juli 2027",
+      "recurringNote": "Mehr als 32 Ausgaben · Pro Loco Portoscuso"
+    },
+    "festival-liberevento-2027": {
+      "title": "Kultur- und Literaturfestival Liberevento",
+      "category": "Bücher & Kultur",
+      "summary": "Abendliche Gespräche unter freiem Himmel mit italienischen und sardischen Autorinnen und Autoren in der Tonnara Su Pranu (auf Italienisch).",
+      "details": [
+        "Das Festival gibt es seit mehr als 15 Ausgaben. Zwischen Ende Juli und Anfang August macht es regelmäßig in Portoscuso Station.",
+        "Gäste und Termine 2027 werden im Frühsommer auf liberevento.it veröffentlicht."
+      ],
+      "cost": "Eintritt frei (bei einigen Abenden mit Reservierung)",
+      "expectedPeriod": "Juli – August 2027",
+      "recurringNote": "Mehr als 15 Ausgaben im Sulcis · Verein Contramilonga ETS",
+      "externalLabel": "Offizielle Website von Liberevento ↗"
+    },
+    "voci-e-suoni-destate-2027": {
+      "title": "Voci e Suoni d’Estate: Musik und Theater im Sommer",
+      "category": "Musik & Theater",
+      "summary": "Konzerte, Theater und akustische Abende unter freiem Himmel in der Tonnara Su Pranu und an der Promenade.",
+      "details": [
+        "Die Reihe läuft im Juli und August im Rahmen von Portoscuso in Festa, neben Kulturabenden wie Chiavi di Volta und Artango.",
+        "Der genaue Termin 2027 wird noch bekannt gegeben."
+      ],
+      "cost": "Eintritt frei",
+      "expectedPeriod": "Juli – August 2027",
+      "recurringNote": "Sommerreihe mit mehreren Abenden"
+    },
+    "sa-cena-de-su-piscarori-2027": {
+      "title": "Sa Cena de su Piscarori: Abendessen der Fischer",
+      "category": "Fischküche",
+      "summary": "Traditionelles Fischeressen Anfang August am Lungomare C. Colombo, ausgerichtet vom Comitato Vergine d’Itria, mit Livemusik am Abend.",
+      "details": [
+        "Mit typischen Gerichten der örtlichen Fischer beginnt an der Promenade der August.",
+        "Der genaue Termin 2027 wird noch bekannt gegeben."
+      ],
+      "cost": "Essen vor Ort · Unterhaltung kostenlos",
+      "expectedPeriod": "August 2027",
+      "recurringNote": "Mehr als 8 Ausgaben · Comitato Vergine d’Itria"
+    },
+    "big-blue-festival-2027": {
+      "title": "Big Blue Festival und Karneval des Meeres",
+      "category": "Meer, Kunst & Familie",
+      "summary": "Vier Sommertage rund um das Meer und die Tonnara Su Pranu: Workshops für Kinder, Ausstellungen in der Sala Corpus, Vorträge, Kunst, Natur und der bunte Karneval des Meeres.",
+      "details": [
+        "Eines der ältesten und beliebtesten Sommerfestivals in Portoscuso (mehr als 11 Ausgaben) mit Meeresökologie, Kunst und Workshops in der Tonnara Su Pranu und der Sala Corpus.",
+        "Die genauen Termine 2027 werden mit dem offiziellen Sommerkalender bekannt gegeben."
+      ],
+      "cost": "Eintritt frei",
+      "expectedPeriod": "August 2027",
+      "recurringNote": "Mehr als 11 Ausgaben",
+      "visitorTips": [
+        "Ideal für Familien mit Kindern. Das Nachmittagsprogramm beginnt meist gegen 18:30 Uhr.",
+        "Verpassen Sie nicht den Umzug zum Karneval des Meeres und die Ausstellungen in der Sala Corpus."
+      ]
+    },
+    "beer-fest-portoscuso-2027": {
+      "title": "Portoscuso Beer Fest",
+      "category": "Craft-Bier & Musik",
+      "summary": "Sommerabend mit Craft-Bier, Streetfood und Livemusik am Lungomare C. Colombo, organisiert vom Jugendverein.",
+      "details": [
+        "Ein beliebter Augustabend an der Promenade, organisiert vom Jugendverein von Portoscuso.",
+        "Der genaue Termin 2027 wird noch bekannt gegeben."
+      ],
+      "cost": "Eintritt frei · Getränke und Streetfood vor Ort",
+      "expectedPeriod": "August 2027",
+      "recurringNote": "Jedes Jahr im August · Jugendverein",
+      "externalLabel": "Portoscuso in Festa (Facebook) ↗"
+    },
+    "festival-artango-jazz-2027": {
+      "title": "Artango & Jazz Festival",
+      "category": "Musik & Konzerte",
+      "summary": "Abendkonzerte mit zeitgenössischem Tango, Jazz und Kammermusik im historischen Innenhof der Tonnara Su Pranu.",
+      "details": [
+        "Fester Bestandteil des Sommerprogramms mit internationalen Tango- und Jazzensembles im Innenhof der Tonnara Su Pranu.",
+        "Termine und Programm 2027 werden über Portoscuso in Festa veröffentlicht."
+      ],
+      "cost": "Eintritt frei oder Beitrag vor Ort",
+      "expectedPeriod": "August 2027",
+      "recurringNote": "Mehrjährige Konzertreihe · Kulturverein Anton Stadler",
+      "externalLabel": "Portoscuso in Festa (Facebook) ↗"
+    },
+    "arrusteddara-ferragosto-2027": {
+      "title": "S’Arrusteddara: Grillfischfest und Ferragosto-Feuerwerk",
+      "category": "Kulinarik & Ferragosto",
+      "summary": "Das bekannte Fest mit frisch gegrilltem Fisch an der Promenade Mitte August, danach DJ-Musik und das Feuerwerk zu Ferragosto (Mariä Himmelfahrt) über dem Meer.",
+      "details": [
+        "SardegnaTurismo führt das Fest unter den typischen Traditionen von Portoscuso. Die Pro Loco grillt um den 14. August frischen Fisch, dazu gibt es Musik und das Ferragosto-Feuerwerk.",
+        "Das Programm 2027 ist noch nicht offiziell bestätigt."
+      ],
+      "cost": "Unterhaltung kostenlos · Grillfisch vor Ort",
+      "expectedPeriod": "14.–15. August 2027 (Ferragosto)",
+      "recurringNote": "Mehr als 44 Ausgaben · Pro Loco Portoscuso",
+      "visitorTips": [
+        "Einer der vollsten Abende des Sommers. Parken Sie an der Piazza Nettuno oder Piazza Mercato und gehen Sie bis 19:15 Uhr zu Fuß an die Promenade."
+      ]
+    },
+    "fiera-del-sud-ovest-2027": {
+      "title": "Südwestmesse (Fiera del Sud Ovest) & Sardexpo",
+      "category": "Messe, Kunsthandwerk & Konzerte",
+      "summary": "Große Spätsommermesse an der Promenade (mehr als 19 Ausgaben): sardisches Kunsthandwerk, Essensstände, Fahrgeschäfte für Kinder, Führungen durch die Tonnara und bei der Küstenwache, kostenlose Konzerte und Feuerwerk.",
+      "details": [
+        "Die Messe findet zusammen mit der Kunsthandwerksausstellung Sardexpo statt, mit bekannten italienischen Künstlern auf der Bühne am Meer und regionalen Essensständen.",
+        "Termine und Gäste 2027 gibt die Gemeinde bekannt."
+      ],
+      "cost": "Eintritt und Konzerte frei",
+      "expectedPeriod": "August – September 2027",
+      "recurringNote": "Mehr als 19 Ausgaben",
+      "visitorTips": [
+        "Sehr familienfreundlich, mit Spielbereich für Kinder und Führungen durch die Tonnara Su Pranu am Tag."
+      ]
+    },
+    "festa-san-giuseppe-paringianu-2027": {
+      "title": "Josefsfest in Paringianu",
+      "category": "Traditionelles Dorffest",
+      "summary": "Drei Tage mit Gottesdiensten, Comedy, Livemusik und örtlicher Gastfreundschaft in Paringianu, einem Ortsteil von Portoscuso.",
+      "details": [
+        "Traditionell am ersten Septemberwochenende auf der Piazza San Giuseppe in Paringianu.",
+        "Der genaue Termin 2027 wird noch bekannt gegeben."
+      ],
+      "cost": "Eintritt frei",
+      "expectedPeriod": "September 2027",
+      "recurringNote": "Jedes Jahr im Ortsteil Paringianu"
+    },
+    "halloween-in-tonnara-2027": {
+      "title": "Halloween in der Tonnara",
+      "category": "Musik, Streetfood & Drinks",
+      "summary": "Herbstlicher Themenabend in der Sala Corpus der Tonnara Su Pranu mit Live-Cooking, Streetfood, Craft-Bier aus dem Sulcis, Weingütern, Cocktails und DJ-Sets.",
+      "details": [
+        "Der Kulturverein CREW bringt um den 31. Oktober Köche, Weingüter, Brauereien und DJs in der Sala Corpus zusammen.",
+        "Bestätigung und Programm 2027 werden im Herbst erwartet."
+      ],
+      "cost": "Essen und Getränke vor Ort",
+      "expectedPeriod": "31. Oktober 2027",
+      "recurringNote": "Herbstabend · Kulturverein CREW"
+    }
+  },
+  "fr": {
+    "programma-natalizio-proloco-2026-2027": {
+      "title": "Programme de Noël : loto et crèche traditionnelle",
+      "category": "Fêtes de Noël",
+      "summary": "Noël avec la Pro Loco de Portoscuso (8 décembre – 6 janvier) : après-midis de loto les 8 et 27 décembre et à l’Épiphanie dans la Sala Corpus, et crèche traditionnelle au Museo del Mare.",
+      "details": [
+        "Du 8 décembre 2026 au 6 janvier 2027, la Pro Loco et la commune invitent familles, habitants et visiteurs d’hiver à un programme de fête.",
+        "Tout se passe à deux minutes de marche, entre la Sala Corpus de la Tonnara Su Pranu et le Museo del Mare, Via Torre."
+      ],
+      "cost": "Ouvert aux petits et aux grands",
+      "visitorTips": [
+        "La Sala Corpus et le Museo del Mare sont à 100 mètres l’un de l’autre : le loto de 16h00 se combine facilement avec la crèche (17h00–19h30).",
+        "La tombola est le loto de Noël italien : les numéros sont annoncés en italien, mais tout le monde peut jouer.",
+        "Renseignements auprès de la Pro Loco : +39 0781 509504."
+      ],
+      "schedule": [
+        {
+          "day": "Mardi 8 décembre 2026",
+          "title": "Loto de l’Immaculée Conception pour petits et grands",
+          "description": "Lots et animation dans la Sala Corpus (Tonnara Su Pranu)."
+        },
+        {
+          "day": "Dimanche 27 décembre 2026",
+          "title": "Loto de Noël pour petits et grands",
+          "description": "Deuxième après-midi de jeu avec des lots dans la Sala Corpus."
+        },
+        {
+          "day": "Mercredi 6 janvier 2027",
+          "title": "Loto de l’Épiphanie avec la Befana",
+          "description": "Clôture des fêtes avec la Befana, la sorcière italienne de l’Épiphanie, dans la Sala Corpus."
+        },
+        {
+          "day": "Samedis, dimanches et jours fériés (8 déc. – 6 janv.)",
+          "title": "Crèche traditionnelle de Portoscuso",
+          "description": "À voir au Museo del Mare, Via Torre (siège de la Pro Loco ; GPS 39.20429° N, 8.37780° E)."
+        }
+      ]
+    },
+    "carnevale-portoscuso-2027": {
+      "title": "Carnaval, défilé des Apixedda et Is Mustayonis",
+      "category": "Carnaval & traditions",
+      "summary": "Défilés à Portoscuso et Paringianu, Apixedda Dance Parade du Conseil des jeunes avec ses triporteurs décorés, carnaval des écoles et exposition de masques traditionnels « Is Mustayonis ».",
+      "details": [
+        "Chaque février, Portoscuso fête le carnaval avec des défilés pour les familles et les jeunes, et une exposition sur « Su Mustayoni » et les masques traditionnels sardes.",
+        "Les dates exactes de 2027 seront annoncées pendant l’hiver."
+      ],
+      "cost": "Entrée libre · beignets traditionnels (zeppole)",
+      "expectedPeriod": "Février 2027",
+      "recurringNote": "Chaque année en février · commune, Conseil des jeunes et Pro Loco"
+    },
+    "sincontru-pasqua-2027": {
+      "title": "S’Incontru : procession de Pâques",
+      "category": "Tradition pascale",
+      "summary": "Rite émouvant du matin de Pâques : les processions du Christ ressuscité et de la Vierge se rencontrent dans le centre ancien, se saluent, et les cloches sonnent.",
+      "details": [
+        "Une ancienne tradition d’influence espagnole, préservée depuis des siècles dans le centre de Portoscuso.",
+        "L’horaire du matin est confirmé par la paroisse pendant la Semaine sainte."
+      ],
+      "cost": "Accès libre",
+      "expectedPeriod": "28 mars 2027 (dimanche de Pâques)",
+      "recurringNote": "Rite séculaire d’origine espagnole"
+    },
+    "santa-maria-itria-2027": {
+      "title": "Fête patronale de Santa Maria d’Itria",
+      "category": "Tradition & fête patronale",
+      "summary": "La plus grande fête du village, en l’honneur de la patronne des pêcheurs de thon : processions en mer vers la Tonnara Su Pranu et Portovesme, plus de 15 groupes folkloriques sardes, concerts et feu d’artifice.",
+      "details": [
+        "Elle a lieu chaque année 50 jours après Pâques, sur quatre jours. Le point fort est le mardi, avec Sa Festa Manna, la procession en bateau et le feu d’artifice.",
+        "Les dates et horaires de 2027 ne sont pas encore confirmés officiellement."
+      ],
+      "cost": "Entrée libre",
+      "expectedPeriod": "Mi-mai 2027 (Pentecôte : 16 mai)",
+      "recurringNote": "Tradition séculaire · à la Pentecôte",
+      "visitorTips": [
+        "Pour la procession en mer et le feu d’artifice, arrivez 30 minutes à l’avance sur le Lungomare C. Colombo ou à la tour espagnole.",
+        "Les rues du centre ferment brièvement pendant les processions : garez-vous près de Piazza Nettuno ou de Portopaglietto."
+      ],
+      "externalLabel": "En savoir plus sur SardegnaTurismo ↗"
+    },
+    "sagra-del-tonno-2027": {
+      "title": "Fête du thon (Sagra del Tonno)",
+      "category": "Gastronomie · Fête labellisée",
+      "summary": "Fête historique avec plus de 54 éditions et le label national UNPLI « Sagra di Qualità » : dégustation de thon rouge, expositions à la Tonnara, reconstitutions et musique en bord de mer.",
+      "details": [
+        "Organisée chaque année en juin par la Pro Loco sous le patronage de la commune, elle célèbre des siècles de pêche au thon.",
+        "La Pro Loco confirmera les dates de 2027 au printemps."
+      ],
+      "cost": "Entrée et spectacles gratuits · menu dégustation sur place",
+      "expectedPeriod": "Juin 2027",
+      "recurringNote": "Plus de 54 éditions · label national « Sagra di Qualità » (UNPLI)",
+      "visitorTips": [
+        "Les stands ouvrent en général vers 18h00 et le service commence vers 20h00. Venez tôt pour éviter l’attente.",
+        "Ne manquez pas les expositions historiques de la Sala Corpus et de la Pro Loco."
+      ]
+    },
+    "sant-antoni-tonnaria-2027": {
+      "title": "Fête de saint Antoine des pêcheurs de thon",
+      "category": "Tradition & patrimoine",
+      "summary": "Fête de saint Antoine de Padoue, copatron de Portoscuso et protecteur des pêcheurs de thon : rosaire chanté en sarde, messe à la Tonnara Su Pranu, procession menée par le Rais et bénédiction du pain.",
+      "details": [
+        "La fête se tient dans la chapelle Saint-Antoine du XVIIe siècle, à la Tonnara Su Pranu, avec les chanteurs « Sa Turri », la bannière historique portée par le Rais (chef de la pêche au thon) et les pêcheurs, et la bénédiction du pain.",
+        "Les horaires de 2027 seront publiés par la commune et Portoscuso in Festa."
+      ],
+      "cost": "Entrée libre",
+      "expectedPeriod": "13 juin 2027",
+      "recurringNote": "Chaque année le 13 juin",
+      "externalLabel": "Vivere Portoscuso (commune) ↗"
+    },
+    "sagra-del-granchio-2027": {
+      "title": "Fête du crabe (Sagra del Granchio)",
+      "category": "Gastronomie locale",
+      "summary": "Fête traditionnelle de juin autour de la cuisine côtière de Portoscuso.",
+      "details": [
+        "SardegnaTurismo la cite parmi les traditions culinaires typiques de Portoscuso.",
+        "Les dates exactes de 2027 seront communiquées ultérieurement."
+      ],
+      "cost": "Dégustations sur place",
+      "expectedPeriod": "Juin 2027",
+      "recurringNote": "Fête traditionnelle de juin"
+    },
+    "mare-e-miniere-2027": {
+      "title": "Mare e Miniere : stages et concerts de musique traditionnelle",
+      "category": "Musique & culture",
+      "summary": "Stages internationaux de chant, musique et danse traditionnels, et concerts gratuits au coucher du soleil à la Tonnara Su Pranu et à la tour espagnole.",
+      "details": [
+        "L’un des grands festivals culturels du Sulcis, présenté chaque année sur SardegnaTurismo.",
+        "Les dates et le programme de 2027 ne sont pas encore confirmés."
+      ],
+      "cost": "Concerts gratuits · stages sur inscription",
+      "expectedPeriod": "Juin 2027",
+      "recurringNote": "Festival annuel (plus de 19 éditions)",
+      "visitorTips": [
+        "Les concerts du soir ont lieu en plein air, au bord de la mer. Prévoyez une veste légère."
+      ],
+      "externalLabel": "Portoscuso sur SardegnaTurismo ↗"
+    },
+    "festa-san-giovanni-battista-2027": {
+      "title": "Fête de la Saint-Jean (San Giovanni Battista)",
+      "category": "Fête paroissiale & de quartier",
+      "summary": "Fête de fin juin autour de l’église San Giovanni Battista : tournois sportifs, repas de thon sur la place, feu de la Saint-Jean, procession et musique.",
+      "details": [
+        "Soutenue par la commune, elle réunit la messe solennelle et la procession du 24 juin, des tournois de boules et de basket pour les jeunes, le feu de la Saint-Jean et des concerts.",
+        "Les dates et le programme de 2027 ne sont pas encore confirmés."
+      ],
+      "cost": "Entrée libre",
+      "expectedPeriod": "Vers le 24 juin 2027",
+      "recurringNote": "Chaque année fin juin · Comitato San Giovanni Battista",
+      "externalLabel": "Portoscuso in Festa (Facebook) ↗"
+    },
+    "calici-in-tonnara-2027": {
+      "title": "Calici in Tonnara : fête du vin",
+      "category": "Vin, cuisine & musique",
+      "summary": "Trois soirées début juillet avec de grands domaines viticoles sardes, des chefs invités, de l’artisanat et des concerts entre la Tonnara Su Pranu et la tour espagnole.",
+      "details": [
+        "Elle ouvre traditionnellement l’été en juillet, avec des dizaines de vignerons sardes, la cuisine de rue des chefs et de la musique au coucher du soleil.",
+        "Les organisateurs annonceront les dates de 2027 et la prévente des kits de dégustation."
+      ],
+      "cost": "Entrée libre · kit de dégustation payant",
+      "expectedPeriod": "Juillet 2027",
+      "recurringNote": "Chaque été · association culturelle CREW",
+      "visitorTips": [
+        "Les dernières éditions proposaient un parking au Campo Bianco (à 10 minutes à pied de la Tonnara, souvent avec navette).",
+        "L’entrée est libre ; le kit de dégustation s’achète sur place ou à l’avance sur caliciintonnara.it."
+      ]
+    },
+    "sagra-mare-dorato-2027": {
+      "title": "Il Mare Dorato : fête de la friture de poisson",
+      "category": "Gastronomie locale",
+      "summary": "Fête du poisson en soirée, à la mi-juillet, organisée par la Pro Loco sur le Lungomare C. Colombo avec concerts.",
+      "details": [
+        "Elle fait partie du programme d’été Portoscuso in Festa : les bénévoles de la Pro Loco préparent la friture et la musique est gratuite.",
+        "Les dates exactes de 2027 seront communiquées ultérieurement."
+      ],
+      "cost": "Dégustation sur place · musique gratuite",
+      "expectedPeriod": "Juillet 2027",
+      "recurringNote": "Plus de 32 éditions · Pro Loco Portoscuso"
+    },
+    "festival-liberevento-2027": {
+      "title": "Festival culturel et littéraire Liberevento",
+      "category": "Livres & culture",
+      "summary": "Rencontres du soir en plein air avec des auteurs italiens et sardes à la Tonnara Su Pranu (en italien).",
+      "details": [
+        "Après plus de 15 éditions, le festival fait régulièrement étape à Portoscuso entre fin juillet et début août.",
+        "Les invités et les dates de 2027 seront publiés sur liberevento.it au début de l’été."
+      ],
+      "cost": "Entrée libre (sur réservation pour certaines soirées)",
+      "expectedPeriod": "Juillet – août 2027",
+      "recurringNote": "Plus de 15 éditions dans le Sulcis · association Contramilonga ETS",
+      "externalLabel": "Site officiel de Liberevento ↗"
+    },
+    "voci-e-suoni-destate-2027": {
+      "title": "Voci e Suoni d’Estate : musique et théâtre d’été",
+      "category": "Musique & théâtre",
+      "summary": "Concerts, théâtre et soirées acoustiques en plein air à la Tonnara Su Pranu et sur le front de mer.",
+      "details": [
+        "La série se déroule en juillet et août dans le cadre de Portoscuso in Festa, avec des soirées comme Chiavi di Volta et Artango.",
+        "Les dates exactes de 2027 seront communiquées ultérieurement."
+      ],
+      "cost": "Entrée libre",
+      "expectedPeriod": "Juillet – août 2027",
+      "recurringNote": "Série estivale de plusieurs soirées"
+    },
+    "sa-cena-de-su-piscarori-2027": {
+      "title": "Sa Cena de su Piscarori : le dîner des pêcheurs",
+      "category": "Cuisine de la mer",
+      "summary": "Dîner traditionnel des pêcheurs début août sur le Lungomare C. Colombo, organisé par le Comitato Vergine d’Itria, avec musique en soirée.",
+      "details": [
+        "Les plats typiques des pêcheurs locaux ouvrent le mois d’août sur la promenade.",
+        "Les dates exactes de 2027 seront communiquées ultérieurement."
+      ],
+      "cost": "Dîner sur place · animations gratuites",
+      "expectedPeriod": "Août 2027",
+      "recurringNote": "Plus de 8 éditions · Comitato Vergine d’Itria"
+    },
+    "big-blue-festival-2027": {
+      "title": "Big Blue Festival et carnaval de la mer",
+      "category": "Mer, art & familles",
+      "summary": "Quatre jours d’été autour de la mer et de la Tonnara Su Pranu : ateliers pour enfants, expositions à la Sala Corpus, conférences, art, nature et carnaval de la mer.",
+      "details": [
+        "L’un des festivals d’été les plus anciens et les plus appréciés de Portoscuso (plus de 11 éditions), entre écologie marine, art et ateliers.",
+        "Les dates de 2027 seront annoncées avec le calendrier officiel de l’été."
+      ],
+      "cost": "Entrée libre",
+      "expectedPeriod": "Août 2027",
+      "recurringNote": "Plus de 11 éditions",
+      "visitorTips": [
+        "Idéal en famille : le programme de l’après-midi commence en général vers 18h30.",
+        "Ne manquez pas le défilé du carnaval de la mer et les expositions de la Sala Corpus."
+      ]
+    },
+    "beer-fest-portoscuso-2027": {
+      "title": "Portoscuso Beer Fest",
+      "category": "Bière artisanale & musique",
+      "summary": "Soirée d’été avec bières artisanales, cuisine de rue et concerts sur le Lungomare C. Colombo, organisée par l’association des jeunes.",
+      "details": [
+        "Un rendez-vous d’août apprécié sur le front de mer, organisé par l’association des jeunes de Portoscuso.",
+        "Les dates exactes de 2027 seront communiquées ultérieurement."
+      ],
+      "cost": "Entrée libre · boissons et restauration sur place",
+      "expectedPeriod": "Août 2027",
+      "recurringNote": "Chaque année en août · association des jeunes",
+      "externalLabel": "Portoscuso in Festa (Facebook) ↗"
+    },
+    "festival-artango-jazz-2027": {
+      "title": "Festival Artango & Jazz",
+      "category": "Musique & concerts",
+      "summary": "Concerts du soir de tango contemporain, de jazz et de musique de chambre dans la cour historique de la Tonnara Su Pranu.",
+      "details": [
+        "Un rendez-vous régulier de l’été, avec des ensembles internationaux de tango et de jazz.",
+        "Les dates et le programme de 2027 seront publiés par Portoscuso in Festa."
+      ],
+      "cost": "Entrée libre ou participation sur place",
+      "expectedPeriod": "Août 2027",
+      "recurringNote": "Série de concerts pluriannuelle · association culturelle Anton Stadler",
+      "externalLabel": "Portoscuso in Festa (Facebook) ↗"
+    },
+    "arrusteddara-ferragosto-2027": {
+      "title": "S’Arrusteddara : poisson grillé et feu d’artifice du 15 août",
+      "category": "Gastronomie & 15 août",
+      "summary": "La célèbre fête du poisson grillé sur le front de mer à la mi-août, suivie de DJ sets et du feu d’artifice de Ferragosto (15 août) au-dessus de l’eau.",
+      "details": [
+        "SardegnaTurismo la cite parmi les traditions typiques de Portoscuso : vers le 14 août, la Pro Loco grille du poisson frais, avec musique et feu d’artifice.",
+        "Le programme de 2027 n’est pas encore confirmé."
+      ],
+      "cost": "Spectacles gratuits · poisson grillé sur place",
+      "expectedPeriod": "14–15 août 2027 (Ferragosto)",
+      "recurringNote": "Plus de 44 éditions · Pro Loco Portoscuso",
+      "visitorTips": [
+        "C’est l’une des soirées les plus fréquentées de l’été. Garez-vous vers Piazza Nettuno ou Piazza Mercato et rejoignez le front de mer à pied avant 19h15."
+      ]
+    },
+    "fiera-del-sud-ovest-2027": {
+      "title": "Foire du Sud-Ouest (Fiera del Sud Ovest) & Sardexpo",
+      "category": "Foire, artisanat & concerts",
+      "summary": "Grande foire de fin d’été sur le front de mer (plus de 19 éditions) : artisanat sarde, stands du Sulcis, manèges, visites de la Tonnara et des garde-côtes, concerts gratuits et feu d’artifice.",
+      "details": [
+        "Elle se tient avec le salon d’artisanat Sardexpo et accueille des artistes italiens connus sur la scène du front de mer.",
+        "La commune annoncera les dates et les invités de 2027."
+      ],
+      "cost": "Entrée et concerts gratuits",
+      "expectedPeriod": "Août – septembre 2027",
+      "recurringNote": "Plus de 19 éditions",
+      "visitorTips": [
+        "Très adaptée aux familles, avec un espace de jeux et des visites guidées de la Tonnara Su Pranu en journée."
+      ]
+    },
+    "festa-san-giuseppe-paringianu-2027": {
+      "title": "Fête de saint Joseph à Paringianu",
+      "category": "Fête de village",
+      "summary": "Trois jours de célébrations religieuses, d’humour, de musique et d’accueil à Paringianu, hameau de Portoscuso.",
+      "details": [
+        "Traditionnellement le premier week-end de septembre, Piazza San Giuseppe à Paringianu.",
+        "Les dates exactes de 2027 seront communiquées ultérieurement."
+      ],
+      "cost": "Entrée libre",
+      "expectedPeriod": "Septembre 2027",
+      "recurringNote": "Chaque année au hameau de Paringianu"
+    },
+    "halloween-in-tonnara-2027": {
+      "title": "Halloween à la Tonnara",
+      "category": "Musique, cuisine de rue & cocktails",
+      "summary": "Soirée d’automne à thème dans la Sala Corpus de la Tonnara Su Pranu : cuisine en direct, cuisine de rue, bière artisanale du Sulcis, vignerons, cocktails et DJ sets.",
+      "details": [
+        "L’association culturelle CREW y réunit vers le 31 octobre des chefs, des vignerons, des brasseurs et des DJ.",
+        "La confirmation et le programme de 2027 sont attendus à l’automne."
+      ],
+      "cost": "Restauration et boissons sur place",
+      "expectedPeriod": "31 octobre 2027",
+      "recurringNote": "Soirée d’automne · association culturelle CREW"
+    }
+  }
+}

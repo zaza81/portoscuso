@@ -1,0 +1,866 @@
+[
+  {
+    "id": "programma-natalizio-proloco-2026-2027",
+    "slug": "programma-natalizio-pro-loco",
+    "title": "Programma Natalizio — Tombolate e Presepe Tradizionale",
+    "titleEn": "Christmas Programme — Community Bingo & Traditional Nativity",
+    "categoryIt": "Rassegna Natalizia",
+    "categoryEn": "Christmas Season",
+    "dateStatus": "confirmed",
+    "startDate": "2026-12-08",
+    "endDate": "2027-01-06",
+    "startTime": "16:00",
+    "endTime": "19:30",
+    "location": "Sala Corpus (Tonnara Su Pranu) & Museo del Mare (Via Torre)",
+    "address": "Piazza Santa Maria d'Itria / Via Torre, 09010 Portoscuso (SU)",
+    "lat": 39.2037395,
+    "lon": 8.3777939,
+    "imageKey": "cover-programma-natalizio",
+    "sourceEntity": "Pro Loco Portoscuso · Comune di Portoscuso",
+    "organizerContact": "Pro Loco Portoscuso · +39 0781 509504",
+    "costIt": "Aperto a grandi e piccoli",
+    "costEn": "Open to families & visitors",
+    "summaryIt": "Rassegna natalizia della Pro Loco di Portoscuso (8 dicembre – 6 gennaio): Tombolate con ricchi premi l'8 dicembre, il 27 dicembre e il 6 gennaio con la Befana alla Sala Corpus, più il Presepe tradizionale al Museo del Mare.",
+    "summaryEn": "Pro Loco Portoscuso Christmas season (8 Dec – 6 Jan): festive Tombola afternoons on 8 Dec, 27 Dec and Epiphany 6 Jan at Sala Corpus, plus the traditional Portoscuso Nativity at the Sea Museum.",
+    "detailsIt": [
+      "Dall'8 dicembre 2026 al 6 gennaio 2027 la Pro Loco di Portoscuso (UNPLI) con il patrocinio del Comune anima le festività con un'unica rassegna pensata per famiglie, residenti e visitatori.",
+      "Tutti gli appuntamenti si svolgono a pochi passi l'uno dall'altro tra la Sala Corpus dell'Antica Tonnara Su Pranu e il Museo del Mare in Via Torre."
+    ],
+    "detailsEn": [
+      "From 8 December 2026 to 6 January 2027, Pro Loco Portoscuso with the Municipality hosts a festive programme for families, residents and winter guests.",
+      "All events take place within a two-minute walk between Sala Corpus inside Tonnara Su Pranu and Museo del Mare on Via Torre."
+    ],
+    "schedule": [
+      {
+        "dayIt": "Martedì 8 Dicembre 2026",
+        "dayEn": "Tuesday 8 December 2026",
+        "time": "16:00",
+        "titleIt": "Tombolata — Ricchi premi e intrattenimento per grandi e piccoli",
+        "titleEn": "Immaculate Conception Tombola for all ages",
+        "descriptionIt": "Pomeriggio di festa e gioco presso la Sala Corpus (Antica Tonnara Su Pranu).",
+        "descriptionEn": "Prizes and family entertainment at Sala Corpus (Tonnara Su Pranu).",
+        "date": "2026-12-08"
+      },
+      {
+        "dayIt": "Domenica 27 Dicembre 2026",
+        "dayEn": "Sunday 27 December 2026",
+        "time": "16:00",
+        "titleIt": "Tombolata — Ricchi premi e intrattenimento per grandi e piccoli",
+        "titleEn": "Christmas Tombola for all ages",
+        "descriptionIt": "Secondo appuntamento natalizio con premi e intrattenimento presso la Sala Corpus.",
+        "descriptionEn": "Second festive afternoon session with prizes at Sala Corpus.",
+        "date": "2026-12-27"
+      },
+      {
+        "dayIt": "Mercoledì 6 Gennaio 2027",
+        "dayEn": "Wednesday 6 January 2027",
+        "time": "16:00",
+        "titleIt": "Tombolata con la Befana",
+        "titleEn": "Epiphany Tombola with La Befana",
+        "descriptionIt": "Pomeriggio conclusivo delle festività con la Befana presso la Sala Corpus.",
+        "descriptionEn": "Closing Epiphany afternoon with La Befana at Sala Corpus.",
+        "date": "2027-01-06"
+      },
+      {
+        "dayIt": "Tutti i sabati, domeniche e festivi (8 Dic – 6 Gen)",
+        "dayEn": "Every Saturday, Sunday & public holiday (8 Dec – 6 Jan)",
+        "time": "17:00 – 19:30",
+        "titleIt": "Il Presepe della tradizione popolare di Portoscuso",
+        "titleEn": "Traditional Folk Nativity of Portoscuso",
+        "descriptionIt": "Visitabile presso il Museo del Mare, Via Torre (sede Pro Loco Portoscuso — GPS 39.20429° N, 8.37780° E).",
+        "descriptionEn": "Open to visitors at Museo del Mare, Via Torre (Pro Loco Portoscuso — GPS 39.20429° N, 8.37780° E)."
+      }
+    ],
+    "visitorTipsIt": [
+      "Sala Corpus (Tonnara Su Pranu) e Museo del Mare (Via Torre) distano circa 100 metri: puoi abbinare la Tombolata delle 16:00 alla visita del Presepe aperto dalle 17:00 alle 19:30.",
+      "Per informazioni dirette: Pro Loco Portoscuso 0781 509504."
+    ],
+    "visitorTipsEn": [
+      "Sala Corpus and Museo del Mare are 100 metres apart — easy to combine the 16:00 Tombola with the Nativity exhibition (17:00–19:30).",
+      "For information call Pro Loco Portoscuso: +39 0781 509504."
+    ],
+    "recurring": true
+  },
+  {
+    "id": "carnevale-portoscuso-2027",
+    "slug": "carnevale-di-portoscuso-2027",
+    "title": "Carnevale di Portoscuso, Apixedda Dance Parade & Is Mustayonis",
+    "titleEn": "Portoscuso Carnival, Apixedda Parade & Is Mustayonis",
+    "categoryIt": "Carnevale e Tradizione",
+    "categoryEn": "Carnival & Heritage",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Febbraio 2027",
+    "expectedPeriodEn": "February 2027",
+    "recurringNoteIt": "Rassegna annuale · Comune, Consulta Giovanile, Pro Loco e scuole",
+    "recurringNoteEn": "Annual February carnival · Municipality, Youth Council & Pro Loco",
+    "startDate": "2027-02-01",
+    "endDate": "2027-02-28",
+    "location": "Piazza Giovanni XXIII, Antica Tonnara Su Pranu & Paringianu",
+    "address": "Piazza Giovanni XXIII, 09010 Portoscuso (SU)",
+    "lat": 39.2041,
+    "lon": 8.379,
+    "imageKey": "cover-carnevale",
+    "sourceEntity": "Comune di Portoscuso · Consulta Giovanile · Pro Loco",
+    "organizerContact": "Pro Loco +39 0781 509504",
+    "costIt": "Ingresso libero · zeppole tradizionali",
+    "costEn": "Free entry · traditional carnival zeppole",
+    "summaryIt": "Sfilate in maschera per le vie del paese e di Paringianu, l'Apixedda Dance Parade della Consulta Giovanile, la sfilata delle scuole e la mostra fotografica «Is Mustayonis» sulle maschere tradizionali.",
+    "summaryEn": "Street parades through Portoscuso and Paringianu, the Youth Council's Apixedda Dance Parade, school carnival and the 'Is Mustayonis' traditional masks exhibition.",
+    "detailsIt": [
+      "Ogni febbraio il Carnevale coinvolge tutto il paese — dalle scuole e famiglie fino alla festa serale di piazza — affiancato dalla mostra culturale dedicada a «Su Mustayoni» e ai Carnevali di Sardegna a cura di Pro Loco e Sardinian Events.",
+      "Le date esatte dell'edizione 2027 saranno pubblicate in inverno."
+    ],
+    "detailsEn": [
+      "Every February Portoscuso celebrates Carnival with parades for families and youth alongside the cultural exhibition on 'Su Mustayoni' and Sardinian traditional masks.",
+      "Exact 2027 dates will be announced in winter."
+    ],
+    "recurring": true
+  },
+  {
+    "id": "sincontru-pasqua-2027",
+    "slug": "sincontru-pasqua-portoscuso-2027",
+    "title": "S'Incontru — Rito della Domenica di Pasqua",
+    "titleEn": "S'Incontru — Traditional Easter Sunday Procession",
+    "categoryIt": "Tradizione Religiosa e Storia",
+    "categoryEn": "Easter Heritage",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "28 marzo 2027 (domenica di Pasqua)",
+    "expectedPeriodEn": "28 March 2027 (Easter Sunday)",
+    "recurringNoteIt": "Secolare rito pasquale di origine spagnola (XV sec.)",
+    "recurringNoteEn": "Centuries-old Easter ritual of Spanish origin",
+    "startDate": "2027-03-20",
+    "endDate": "2027-03-31",
+    "location": "Centro storico & Chiesa Vergine d'Itria",
+    "address": "Piazza Giovanni XXIII / Via Roma, 09010 Portoscuso (SU)",
+    "lat": 39.2041,
+    "lon": 8.379,
+    "imageKey": "cover-sincontru",
+    "sourceEntity": "Parrocchia Vergine d'Itria · Comunità di Portoscuso",
+    "organizerContact": "Comune +39 0781 51111",
+    "costIt": "Accesso libero",
+    "costEn": "Free public tradition",
+    "summaryIt": "Suggestivo rito mattutino della Domenica di Pasqua: le processioni del Cristo Risorto e della Vergine Maria si incontrano nel cuore storico di Portoscuso tra inchini rituali e campane a festa.",
+    "summaryEn": "Portoscuso's moving Easter Sunday morning ritual: processions carrying the Risen Christ and Virgin Mary meet in the historic centre with ceremonial bows and ringing bells.",
+    "detailsIt": [
+      "Antica tradizione pasquale di origine spagnola tramandata da secoli nel borgo marinaro di Portoscuso.",
+      "Orario esatto della processione pasquale 2027 confermato dalla Parrocchia nella Settimana Santa."
+    ],
+    "detailsEn": [
+      "An ancient Spanish-influenced Easter tradition preserved for centuries in Portoscuso's historic centre.",
+      "Exact 2027 morning timings are confirmed by the Parish during Holy Week."
+    ],
+    "recurring": true
+  },
+  {
+    "id": "santa-maria-itria-2027",
+    "slug": "festa-santa-maria-ditria-2027",
+    "title": "Festa Patronale di Santa Maria d'Itria",
+    "titleEn": "Feast of Santa Maria d'Itria (Patron Saint)",
+    "categoryIt": "Tradizione e Festa Patronale",
+    "categoryEn": "Tradition & Patron Feast",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Metà maggio 2027 (Pentecoste: 16 maggio)",
+    "expectedPeriodEn": "Mid-May 2027 (Pentecost: 16 May)",
+    "recurringNoteIt": "Tradizione secolare · Pentecoste",
+    "recurringNoteEn": "Centuries-old annual tradition · Pentecost",
+    "startDate": "2027-05-01",
+    "endDate": "2027-05-31",
+    "location": "Lungomare C. Colombo, Chiesa Vergine d'Itria & Tonnara Su Pranu",
+    "address": "Piazza Santa Maria d'Itria / Lungomare C. Colombo, 09010 Portoscuso (SU)",
+    "lat": 39.2037395,
+    "lon": 8.3777939,
+    "imageKey": "cover-santa-maria-ditria",
+    "sourceEntity": "Comitato Vergine d'Itria · Comune · SardegnaTurismo",
+    "organizerContact": "Pro Loco +39 0781 509504",
+    "costIt": "Ingresso libero",
+    "costEn": "Free admission",
+    "summaryIt": "La festa patronale più sentita di Portoscuso, dedicata alla protettrice dei tonnarotti: processioni a mare verso la Tonnara e Portovesme, oltre 15 gruppi folk sardi, concerti e fuochi d'artificio.",
+    "summaryEn": "Portoscuso's flagship patron celebration dedicated to tuna fishermen: sea processions to Tonnara Su Pranu and Portovesme, 15+ Sardinian folk groups, concerts and seafront fireworks.",
+    "detailsIt": [
+      "Ricorre ogni anno a 50 giorni dalla Pasqua (weekend di Pentecoste) culminando il martedì con Sa Festa Manna, la suggestiva processione a mare verso il porto turistico e lo spettacolo pirotecnico sul Lungomare Cristoforo Colombo.",
+      "Le date esatte e gli orari dell'edizione 2027 sono ancora da confermare ufficialmente."
+    ],
+    "detailsEn": [
+      "Celebrated every year 50 days after Easter across four days, culminating on Tuesday with Sa Festa Manna, the boat procession and seafront fireworks.",
+      "Exact 2027 dates and daily times await official confirmation."
+    ],
+    "visitorTipsIt": [
+      "Per la processione a mare serale e i fuochi d'artificio raggiungi il Lungomare C. Colombo o la Torre Spagnola con 30 minuti di anticipo.",
+      "Durante le processioni alcune vie centrali chiudono al traffico: parcheggia vicino a Piazza Nettuno o Portopaglietto."
+    ],
+    "visitorTipsEn": [
+      "Arrive at Lungomare C. Colombo or the Spanish Tower 30 minutes early for the sea procession and fireworks.",
+      "Central streets close briefly during processions — park near Piazza Nettuno or Portopaglietto."
+    ],
+    "externalUrl": "https://www.sardegnaturismo.it/it/eventi/festa-di-santa-maria-ditria",
+    "externalLabel": "Scheda storica su SardegnaTurismo ↗",
+    "recurring": true,
+    "externalLabelEn": "Background on SardegnaTurismo ↗"
+  },
+  {
+    "id": "sagra-del-tonno-2027",
+    "slug": "sagra-del-tonno-portoscuso-2027",
+    "title": "Sagra del Tonno di Portoscuso",
+    "titleEn": "Portoscuso Bluefin Tuna Festival (Sagra del Tonno)",
+    "categoryIt": "Enogastronomia · Sagra di Qualità",
+    "categoryEn": "Gastronomy · Certified Quality Festival",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Giugno 2027",
+    "expectedPeriodEn": "June 2027",
+    "recurringNoteIt": "Oltre 54 edizioni · Titolo nazionale «Sagra di Qualità» UNPLI",
+    "recurringNoteEn": "54+ editions · National 'Sagra di Qualità' UNPLI award",
+    "startDate": "2027-06-05",
+    "endDate": "2027-06-30",
+    "location": "Lungomare Cristoforo Colombo & Antica Tonnara Su Pranu",
+    "address": "Lungomare Cristoforo Colombo, 09010 Portoscuso (SU)",
+    "lat": 39.203,
+    "lon": 8.3812,
+    "imageKey": "cover-sagra-del-tonno",
+    "sourceEntity": "Pro Loco Portoscuso · Comune di Portoscuso",
+    "organizerContact": "Pro Loco +39 0781 509504",
+    "costIt": "Ingresso e spettacoli gratuiti · menù degustazione in loco",
+    "costEn": "Free entry & shows · tasting menu on site",
+    "summaryIt": "Storica sagra giunta oltre la 54ª edizione e insignita del riconoscimento nazionale UNPLI «Sagra di Qualità»: degustazioni di tonno rosso, mostre storiche in Tonnara, rievocazioni e spettacoli sul Lungomare.",
+    "summaryEn": "Historic culinary festival with 54+ editions and the national UNPLI 'Sagra di Qualità' distinction: traditional bluefin tuna tasting, Tonnara exhibitions, re-enactments and live seafront music.",
+    "detailsIt": [
+      "Organizzata dalla Pro Loco di Portoscuso con il patrocinio del Comune nel mese di giugno, celebra la secolare cultura della pesca del tonno rosso tra il Lungomare C. Colombo, la Sala Corpus e l'Antica Tonnara Su Pranu.",
+      "Le date esatte dell'edizione 2027 verranno pubblicate appena confermate dalla Pro Loco."
+    ],
+    "detailsEn": [
+      "Organized every June by Pro Loco Portoscuso with municipal patronage, celebrating centuries of tuna fishery heritage across the seafront and Tonnara Su Pranu.",
+      "Exact 2027 dates will be confirmed by Pro Loco in spring."
+    ],
+    "visitorTipsIt": [
+      "Gli stand sul Lungomare aprono abitualmente intorno alle 18:00 e la distribuzione del menù tipico inizia verso le 20:00: consigliato arrivare in anticipo.",
+      "Approfitta del weekend per visitare le mostre storiche alla Sala Corpus e in sede Pro Loco."
+    ],
+    "visitorTipsEn": [
+      "Seafront stands usually open around 18:00 with tuna tasting starting around 20:00 — arrive early to avoid peak queues.",
+      "Visit the accompanying historical exhibitions at Sala Corpus and Pro Loco headquarters."
+    ],
+    "recurring": true
+  },
+  {
+    "id": "sant-antoni-tonnaria-2027",
+    "slug": "sa-festa-de-santantoni-tonnaria-2027",
+    "title": "Sa Festa de Sant'Antoni de Tonnaria",
+    "titleEn": "Feast of Saint Anthony of the Tuna Fishery (Sant'Antoni de Tonnaria)",
+    "categoryIt": "Tradizione e Fede",
+    "categoryEn": "Tradition & Heritage",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "13 giugno 2027",
+    "expectedPeriodEn": "13 June 2027",
+    "recurringNoteIt": "Festa annuale del Compatrono di Portoscuso (13 giugno) · Vivere Portoscuso",
+    "recurringNoteEn": "Annual Co-Patron celebration of Portoscuso (13 June)",
+    "startDate": "2027-06-13",
+    "endDate": "2027-06-13",
+    "location": "Chiesa di Sant'Antonio · Antica Tonnara Su Pranu",
+    "address": "Piazza Santa Maria d'Itria, 09010 Portoscuso (SU)",
+    "lat": 39.2037395,
+    "lon": 8.3777939,
+    "imageKey": "cover-sant-antoni-tonnaria",
+    "sourceEntity": "Comune di Portoscuso · Tonnare Sulcitane",
+    "organizerContact": "Comune +39 0781 51111 · facebook.com/portoscusoinfesta",
+    "costIt": "Ingresso libero",
+    "costEn": "Free admission",
+    "summaryIt": "Celebrazione storica dedicata a Sant'Antonio da Padova, compatrono di Portoscuso e protettore dei tonnarotti: Rosario cantato in lingua sarda, Messa nella cappella de Su Pranu, processione con il Rais e benedizione del pane.",
+    "summaryEn": "Historic celebration of Saint Anthony of Padua, co-patron of Portoscuso and protector of tuna fishermen: Rosary sung in Sardinian, Mass at Tonnara Su Pranu, procession led by the Rais and blessing of the bread.",
+    "detailsIt": [
+      "Documentata nella sezione ufficiale Vivere Portoscuso del Comune: si svolge nella cappella seicentesca di Sant'Antonio all'interno della Tonnara Su Pranu con il Gruppo Folk «Sa Turri», lo storico stendardo portato dal Rais e dai tonnarotti delle Tonnare Sulcitane e l'Ass. Naz. Marinai d'Italia.",
+      "Orari e programma dettagliato dell'edizione 2027 saranno confermati sui canali ufficiali del Comune e su Portoscuso in Festa."
+    ],
+    "detailsEn": [
+      "Featured in the official Municipality Vivere Portoscuso archive: held inside the 17th-century Saint Anthony chapel at Tonnara Su Pranu with folk singers 'Sa Turri', the historic banner carried by the Rais and local tuna fishermen, and the traditional blessing of the bread.",
+      "Exact 2027 times will be confirmed via the Municipality and Portoscuso in Festa official channels."
+    ],
+    "externalUrl": "https://www.comune.portoscuso.ci.it/it/vivere-portoscuso",
+    "externalLabel": "Vivere Portoscuso (Comune) ↗",
+    "recurring": true,
+    "externalLabelEn": "Vivere Portoscuso (Municipality) ↗"
+  },
+  {
+    "id": "sagra-del-granchio-2027",
+    "slug": "sagra-del-granchio-portoscuso-2027",
+    "title": "Sagra del Granchio",
+    "titleEn": "Portoscuso Crab Festival (Sagra del Granchio)",
+    "categoryIt": "Enogastronomia",
+    "categoryEn": "Local Gastronomy",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Giugno 2027",
+    "expectedPeriodEn": "June 2027",
+    "recurringNoteIt": "Storica sagra gastronomica citata su SardegnaTurismo",
+    "recurringNoteEn": "Traditional June coastal food festival",
+    "startDate": "2027-06-15",
+    "endDate": "2027-06-30",
+    "location": "Lungomare Cristoforo Colombo",
+    "address": "Lungomare Cristoforo Colombo, 09010 Portoscuso (SU)",
+    "lat": 39.203,
+    "lon": 8.3812,
+    "imageKey": "la-caletta",
+    "sourceEntity": "Pro Loco Portoscuso · SardegnaTurismo",
+    "organizerContact": "Pro Loco +39 0781 509504",
+    "costIt": "Degustazioni in loco",
+    "costEn": "On-site tastings",
+    "summaryIt": "Appuntamento gastronomico tradizionale di giugno dedicato ai sapori di mare e alla cucina marinara portoscusese.",
+    "summaryEn": "Traditional June seafood festival celebrating Portoscuso's coastal culinary heritage.",
+    "detailsIt": [
+      "Citata stabilmente su SardegnaTurismo tra le principali sagre gastronomiche di Portoscuso insieme alla Sagra del Tonno e a S'Arrusteddara.",
+      "Le date esatte dell'edizione 2027 sono ancora da confermare."
+    ],
+    "detailsEn": [
+      "Listed on SardegnaTurismo among Portoscuso's signature maritime culinary traditions.",
+      "Exact 2027 dates are still to be confirmed."
+    ],
+    "recurring": true
+  },
+  {
+    "id": "mare-e-miniere-2027",
+    "slug": "mare-e-miniere-portoscuso-2027",
+    "title": "Mare e Miniere — Seminari e Concerti",
+    "titleEn": "Mare e Miniere — Folk Music Seminars & Concerts",
+    "categoryIt": "Musica e Cultura",
+    "categoryEn": "Music & Culture",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Giugno 2027",
+    "expectedPeriodEn": "June 2027",
+    "recurringNoteIt": "Rassegna annuale pluriennale (oltre 19 edizioni)",
+    "recurringNoteEn": "Established annual festival (19+ editions)",
+    "startDate": "2027-06-20",
+    "endDate": "2027-06-30",
+    "location": "Antica Tonnara Su Pranu & Torre Spagnola",
+    "address": "Piazza Santa Maria d'Itria, 09010 Portoscuso (SU)",
+    "lat": 39.2037395,
+    "lon": 8.3777939,
+    "imageKey": "cover-mare-e-miniere",
+    "sourceEntity": "SardegnaTurismo · Comune di Portoscuso",
+    "organizerContact": "Pro Loco +39 0781 509504",
+    "costIt": "Concerti gratuiti · seminari su iscrizione",
+    "costEn": "Free concerts · workshops by registration",
+    "summaryIt": "Seminari internazionali di canto, musica e danze popolari affiancati da concerti serali al tramonto nella cornice della Tonnara Su Pranu e della Torre Spagnola.",
+    "summaryEn": "International workshops in folk singing, music and dance paired with free sunset concerts at Tonnara Su Pranu and the Spanish Tower.",
+    "detailsIt": [
+      "Uno dei festival musicali più riconosciuti del Sulcis-Iglesiente, pubblicato ogni anno in 7 lingue anche su SardegnaTurismo.",
+      "Le date esatte e il programma 2027 sono in attesa di conferma ufficiale."
+    ],
+    "detailsEn": [
+      "One of the Sulcis region's flagship cultural festivals, featured annually in 7 languages on SardegnaTurismo.",
+      "Exact 2027 dates and programme await official confirmation."
+    ],
+    "visitorTipsIt": [
+      "I concerti serali sono all'aperto sul mare: porta una giacca leggera per la brezza serale."
+    ],
+    "visitorTipsEn": [
+      "Evening concerts take place outdoors by the sea — bring a light jacket for the evening breeze."
+    ],
+    "externalUrl": "https://www.sardegnaturismo.it/it/esplora/portoscuso",
+    "externalLabel": "Portoscuso su SardegnaTurismo ↗",
+    "recurring": true,
+    "externalLabelEn": "Portoscuso on SardegnaTurismo ↗"
+  },
+  {
+    "id": "festa-san-giovanni-battista-2027",
+    "slug": "festa-san-giovanni-battista-2027",
+    "title": "Festa Patronale di San Giovanni Battista",
+    "titleEn": "Feast of Saint John the Baptist (San Giovanni Battista)",
+    "categoryIt": "Festa Patronale e Comunità",
+    "categoryEn": "Patronal Feast & Community",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Intorno al 24 giugno 2027",
+    "expectedPeriodEn": "Around 24 June 2027",
+    "recurringNoteIt": "Festa annuale di fine giugno · Comitato San Giovanni Battista & Comune",
+    "recurringNoteEn": "Annual late-June celebration · Comitato San Giovanni Battista",
+    "startDate": "2027-06-21",
+    "endDate": "2027-06-25",
+    "location": "Piazzale Chiesa di San Giovanni Battista (Via Tempio)",
+    "address": "Via Tempio, 09010 Portoscuso (SU)",
+    "lat": 39.2054275,
+    "lon": 8.3830719,
+    "imageKey": "cover-san-giovanni-battista",
+    "sourceEntity": "Comitato San Giovanni Battista · Comune di Portoscuso",
+    "organizerContact": "Comune +39 0781 51111 · facebook.com/portoscusoinfesta",
+    "costIt": "Ingresso libero",
+    "costEn": "Free admission",
+    "summaryIt": "Tradizionali festeggiamenti religiosi e civili di fine giugno attorno alla Chiesa di San Giovanni Battista: tornei sportivi, cena in piazza a base di tonno, Falò di San Giovanni, processione e serate musicali.",
+    "summaryEn": "Traditional late-June parish and community festivities around San Giovanni Battista Church: sports tournaments, tuna supper in the square, Saint John's bonfire, procession and live music.",
+    "detailsIt": [
+      "Evento annuale sostenuto dal Comune di Portoscuso (archivio Vivere Portoscuso): unisce il triduo e la processione del 24 giugno a tornei di bocce e minibasket, giochi per bambini, spettacoli musicali e commedia dialettale.",
+      "Date esatte e programma 2027 in attesa di conferma ufficiale."
+    ],
+    "detailsEn": [
+      "Annual community festival supported by the Municipality of Portoscuso: combines the 24 June solemn Mass and procession with bocce and youth basketball tournaments, Saint John's bonfire and live evening music.",
+      "Exact 2027 dates and schedule await official confirmation."
+    ],
+    "externalUrl": "https://www.facebook.com/portoscusoinfesta",
+    "externalLabel": "Portoscuso in Festa (Facebook) ↗",
+    "recurring": true,
+    "externalLabelEn": "Portoscuso in Festa (Facebook) ↗"
+  },
+  {
+    "id": "calici-in-tonnara-2027",
+    "slug": "calici-in-tonnara-2027",
+    "title": "Calici in Tonnara",
+    "titleEn": "Calici in Tonnara — Wine & Food Festival",
+    "categoryIt": "Vino, Food e Musica",
+    "categoryEn": "Wine, Food & Music",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Luglio 2027",
+    "expectedPeriodEn": "July 2027",
+    "recurringNoteIt": "Rassegna annuale pluriennale · Ass. culturale CREW",
+    "recurringNoteEn": "Annual summer festival · Ass. culturale CREW",
+    "startDate": "2027-07-01",
+    "endDate": "2027-07-31",
+    "location": "Antica Tonnara Su Pranu & Torre Spagnola",
+    "address": "Piazza Santa Maria d'Itria, 09010 Portoscuso (SU)",
+    "lat": 39.2037395,
+    "lon": 8.3777939,
+    "imageKey": "cover-calici-in-tonnara",
+    "sourceEntity": "Ass. culturale CREW · Comune di Portoscuso",
+    "organizerContact": "caliciintonnara.it · @portoscusoinfesta",
+    "costIt": "Ingresso gratuito · kit degustazione a pagamento",
+    "costEn": "Free entry · tasting kits available on site / online",
+    "summaryIt": "Tre serate di inizio luglio dedicate alle migliori cantine sarde, chef ospiti, antichi mestieri e musica dal vivo tra l'Antica Tonnara Su Pranu e la Torre Spagnola.",
+    "summaryEn": "Three early-July evenings showcasing top Sardinian wineries, guest chefs, traditional crafts and live music between Tonnara Su Pranu and the Spanish Tower.",
+    "detailsIt": [
+      "Apre tradizionalmente l'estate portoscusese nel primo weekend di luglio con decine di cantine da tutta la Sardegna, area street food d'autore e DJ set al tramonto.",
+      "Le date esatte dell'edizione 2027 e le prevendite kit degustazione verranno annunciate dagli organizzatori."
+    ],
+    "detailsEn": [
+      "Traditionally opens Portoscuso's July summer calendar with dozens of Sardinian wineries, chef-led street food and sunset live sets.",
+      "Exact 2027 dates and tasting kit pre-sales will be confirmed by the organisers."
+    ],
+    "visitorTipsIt": [
+      "Nelle edizioni recenti è stata attivata un'ampia area parcheggio in località Campo Bianco (10 minuti a piedi dalla Tonnara, spesso collegata con navetta).",
+      "L'ingresso all'area è gratuito; i kit degustazione si acquistano alle casse o in prevendita su caliciintonnara.it."
+    ],
+    "visitorTipsEn": [
+      "Recent editions offered dedicated parking at Campo Bianco (a 10-minute walk from the Tonnara, often with shuttle transfers).",
+      "General admission is free; tasting kits can be bought on site or in advance via caliciintonnara.it."
+    ],
+    "recurring": true
+  },
+  {
+    "id": "sagra-mare-dorato-2027",
+    "slug": "sagra-il-mare-dorato-2027",
+    "title": "Sagra del Fritto Misto «Il Mare Dorato»",
+    "titleEn": "Fried Seafood Festival 'Il Mare Dorato'",
+    "categoryIt": "Enogastronomia",
+    "categoryEn": "Local Gastronomy",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Luglio 2027",
+    "expectedPeriodEn": "July 2027",
+    "recurringNoteIt": "Oltre 32 edizioni · Pro Loco Portoscuso",
+    "recurringNoteEn": "32+ annual editions · Pro Loco Portoscuso",
+    "startDate": "2027-07-10",
+    "endDate": "2027-07-31",
+    "location": "Lungomare Cristoforo Colombo",
+    "address": "Lungomare Cristoforo Colombo, 09010 Portoscuso (SU)",
+    "lat": 39.203,
+    "lon": 8.3812,
+    "imageKey": "cover-fritto-misto",
+    "sourceEntity": "Pro Loco Portoscuso · Comune di Portoscuso",
+    "organizerContact": "Pro Loco +39 0781 509504",
+    "costIt": "Degustazioni in loco · musica gratuita",
+    "costEn": "Food tasting on site · free evening music",
+    "summaryIt": "Serata gastronomica di metà luglio curata dalla Pro Loco sul Lungomare Cristoforo Colombo con pescato locale e musica dal vivo.",
+    "summaryEn": "Mid-July evening seafood festival hosted by Pro Loco along Lungomare C. Colombo with live music.",
+    "detailsIt": [
+      "Parte integrante del cartellone estivo Portoscuso in Festa, unisce la cucina marinara preparata dai volontari della Pro Loco agli spettacoli serali sul mare.",
+      "Date esatte 2027 da confermare ufficialmente."
+    ],
+    "detailsEn": [
+      "Part of the summer Portoscuso in Festa calendar, combining local seafood cooked by Pro Loco volunteers with free live music.",
+      "Exact 2027 dates to be confirmed."
+    ],
+    "recurring": true
+  },
+  {
+    "id": "festival-liberevento-2027",
+    "slug": "festival-culturale-liberevento-2027",
+    "title": "Festival Culturale Liberevento — Tappe di Portoscuso",
+    "titleEn": "Liberevento Cultural & Literary Festival (Portoscuso)",
+    "categoryIt": "Libri e Cultura",
+    "categoryEn": "Books & Culture",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Luglio – Agosto 2027",
+    "expectedPeriodEn": "July – August 2027",
+    "recurringNoteIt": "Oltre 15 edizioni nel Sulcis · Ass. Contramilonga ETS",
+    "recurringNoteEn": "15+ editions across Sulcis · Ass. Contramilonga ETS",
+    "startDate": "2027-07-15",
+    "endDate": "2027-08-31",
+    "location": "Antica Tonnara Su Pranu",
+    "address": "Piazza Santa Maria d'Itria, 09010 Portoscuso (SU)",
+    "lat": 39.2037395,
+    "lon": 8.3777939,
+    "imageKey": "cover-liberevento",
+    "sourceEntity": "Ass. Culturale Contramilonga ETS · Comune di Portoscuso",
+    "organizerContact": "liberevento@gmail.com",
+    "costIt": "Ingresso libero (su prenotazione per alcuni incontri)",
+    "costEn": "Free entry (booking recommended for major authors)",
+    "summaryIt": "Incontri serali con autori di rilievo nazionale e regionale ospitati nello spazio storico dell'Antica Tonnara Su Pranu nell'ambito del celebre festival letterario del Sulcis.",
+    "summaryEn": "Open-air evening talks with Italian and Sardinian authors hosted inside Tonnara Su Pranu as part of the acclaimed Sulcis literary festival.",
+    "detailsIt": [
+      "Giunto oltre la XV edizione, il Festival Culturale Liberevento fa tappa fissa ogni estate a Portoscuso con più serate tra fine luglio e inizio agosto.",
+      "Il calendario degli ospiti e le date esatte 2027 saranno pubblicati su liberevento.it all'inizio dell'estate."
+    ],
+    "detailsEn": [
+      "Now past its 15th edition, Liberevento makes regular summer stops in Portoscuso between late July and early August.",
+      "The 2027 guest lineup and dates will be published on liberevento.it in early summer."
+    ],
+    "externalUrl": "https://liberevento.it/",
+    "externalLabel": "Sito ufficiale Liberevento ↗",
+    "recurring": true,
+    "externalLabelEn": "Official Liberevento site ↗"
+  },
+  {
+    "id": "voci-e-suoni-destate-2027",
+    "slug": "rassegna-voci-e-suoni-destate-2027",
+    "title": "Rassegna Voci e Suoni d'Estate",
+    "titleEn": "'Voci e Suoni d'Estate' — Summer Music & Theatre",
+    "categoryIt": "Musica e Teatro",
+    "categoryEn": "Music & Theatre",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Luglio – Agosto 2027",
+    "expectedPeriodEn": "July – August 2027",
+    "recurringNoteIt": "Rassegna estiva multi-serata",
+    "recurringNoteEn": "Multi-evening summer series",
+    "startDate": "2027-07-18",
+    "endDate": "2027-08-31",
+    "location": "Antica Tonnara Su Pranu & Lungomare C. Colombo",
+    "address": "Piazza Santa Maria d'Itria, 09010 Portoscuso (SU)",
+    "lat": 39.2037395,
+    "lon": 8.3777939,
+    "imageKey": "cover-portoscuso-festa-art",
+    "sourceEntity": "Comune di Portoscuso",
+    "organizerContact": "@portoscusoinfesta",
+    "costIt": "Ingresso libero",
+    "costEn": "Free admission",
+    "summaryIt": "Ciclo di concerti dal vivo, spettacoli teatrali e serate d'ascolto sotto le stelle tra l'Antica Tonnara Su Pranu e il Lungomare.",
+    "summaryEn": "Open-air series of concerts, theatre performances and acoustic evenings across Tonnara Su Pranu and the seafront.",
+    "detailsIt": [
+      "Accompagna i mesi di luglio e agosto all'interno del cartellone estivo Portoscuso in Festa, insieme a rassegne culturali come Chiavi di Volta e Artango.",
+      "Le date e il programma 2027 sono ancora da confermare."
+    ],
+    "detailsEn": [
+      "Runs throughout July and August as part of Portoscuso in Festa alongside cultural nights such as Chiavi di Volta and Artango.",
+      "Exact 2027 dates await confirmation."
+    ],
+    "recurring": true
+  },
+  {
+    "id": "sa-cena-de-su-piscarori-2027",
+    "slug": "sagra-sa-cena-de-su-piscarori-2027",
+    "title": "Sagra «Sa Cena de su Piscarori»",
+    "titleEn": "'Sa Cena de su Piscarori' — Fisherman's Dinner Festival",
+    "categoryIt": "Enogastronomia e Tradizione",
+    "categoryEn": "Maritime Gastronomy",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Agosto 2027",
+    "expectedPeriodEn": "August 2027",
+    "recurringNoteIt": "Oltre 8 edizioni annuali · Comitato Vergine d'Itria",
+    "recurringNoteEn": "8+ annual editions · Comitato Vergine d'Itria",
+    "startDate": "2027-08-01",
+    "endDate": "2027-08-15",
+    "location": "Lungomare Cristoforo Colombo",
+    "address": "Lungomare Cristoforo Colombo, 09010 Portoscuso (SU)",
+    "lat": 39.203,
+    "lon": 8.3812,
+    "imageKey": "cover-sa-cena-piscarori",
+    "sourceEntity": "Comitato Vergine d'Itria · Comune di Portoscuso",
+    "organizerContact": "@portoscusoinfesta",
+    "costIt": "Degustazioni in loco · intrattenimento gratuito",
+    "costEn": "On-site dinner · free entertainment",
+    "summaryIt": "Tradizionale cena marinara di inizio agosto sul Lungomare Cristoforo Colombo organizzata dal Comitato Vergine d'Itria, seguita da musica dal vivo.",
+    "summaryEn": "Traditional early-August fisherman's dinner along Lungomare C. Colombo hosted by Comitato Vergine d'Itria with live evening music.",
+    "detailsIt": [
+      "Apre il calendario di agosto sul Lungomare con i piatti tipici della tavola dei pescatori portoscusesi.",
+      "Le date esatte dell'edizione 2027 saranno pubblicate appena ufficializzate."
+    ],
+    "detailsEn": [
+      "Kicks off August on the promenade with traditional local fishermen's dishes.",
+      "Exact 2027 dates to be confirmed officially."
+    ],
+    "recurring": true
+  },
+  {
+    "id": "big-blue-festival-2027",
+    "slug": "big-blue-festival-2027",
+    "title": "Big Blue Festival & Carnevale del Mare",
+    "titleEn": "Big Blue Festival & Sea Carnival",
+    "categoryIt": "Cultura del Mare, Arte e Famiglie",
+    "categoryEn": "Sea Culture, Art & Families",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Agosto 2027",
+    "expectedPeriodEn": "August 2027",
+    "recurringNoteIt": "Oltre 11 edizioni annuali (X nel 2025 · XI nel 2026)",
+    "recurringNoteEn": "11+ annual editions (confirmed 2025 & 2026)",
+    "startDate": "2027-08-05",
+    "endDate": "2027-08-20",
+    "location": "Antica Tonnara Su Pranu & Sala Corpus",
+    "address": "Piazza Santa Maria d'Itria, 09010 Portoscuso (SU)",
+    "lat": 39.2037395,
+    "lon": 8.3777939,
+    "imageKey": "portopaglietto",
+    "sourceEntity": "Assessorato Cultura Portoscuso · Associazioni locali",
+    "organizerContact": "@portoscusoinfesta",
+    "costIt": "Ingresso libero",
+    "costEn": "Free admission",
+    "summaryIt": "Quattro giorni dedicati al mare, alla creatività e alla bellezza della Tonnara Su Pranu: laboratori per bambini, mostre alla Sala Corpus, incontri con esperti, arte, natura e il grande Carnevale del Mare.",
+    "summaryEn": "Four summer days celebrating the sea, creativity and Tonnara Su Pranu: hands-on workshops for children, exhibitions at Sala Corpus, expert talks, art, nature and the colourful Sea Carnival.",
+    "detailsIt": [
+      "Uno degli eventi più amati e longevi di Portoscuso (giunto oltre l'undicesima edizione): trasforma la Tonnara Su Pranu e la Sala Corpus in un laboratorio aperto di cultura marina, ambiente, arte e creatività per famiglie e bambini.",
+      "Le date esatte dell'edizione 2027 verranno confermate all'uscita del calendario estivo."
+    ],
+    "detailsEn": [
+      "One of Portoscuso's longest-running and best-loved summer festivals (11+ editions), turning Tonnara Su Pranu and Sala Corpus into a hub of marine ecology, art, kids workshops and the Sea Carnival.",
+      "Exact 2027 dates will be confirmed with the official summer calendar."
+    ],
+    "visitorTipsIt": [
+      "Ideale per famiglie e bambini: le attività pomeridiane aprono solitamente verso le 18:30.",
+      "Non perdere il Carnevale del Mare e le mostre fotografiche/artistiche allestite nella Sala Corpus."
+    ],
+    "visitorTipsEn": [
+      "Ideal for families and kids — afternoon sessions typically start around 18:30.",
+      "Don't miss the Sea Carnival parade and art exhibitions inside Sala Corpus."
+    ],
+    "recurring": true
+  },
+  {
+    "id": "beer-fest-portoscuso-2027",
+    "slug": "beer-fest-portoscuso-2027",
+    "title": "Beer Fest Portoscuso",
+    "titleEn": "Portoscuso Beer Fest",
+    "categoryIt": "Birra Artigianale e Musica",
+    "categoryEn": "Craft Beer & Music",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Agosto 2027",
+    "expectedPeriodEn": "August 2027",
+    "recurringNoteIt": "Rassegna estiva consolidata (≥ 2 edizioni) · Consulta Giovanile",
+    "recurringNoteEn": "Recurring August festival (2+ editions) · Youth Council",
+    "startDate": "2027-08-08",
+    "endDate": "2027-08-20",
+    "location": "Lungomare Cristoforo Colombo",
+    "address": "Lungomare Cristoforo Colombo, 09010 Portoscuso (SU)",
+    "lat": 39.203,
+    "lon": 8.3812,
+    "imageKey": "tramonto-portopaglietto",
+    "sourceEntity": "Associazione Consulta Giovanile · Comune di Portoscuso",
+    "organizerContact": "@portoscusoinfesta",
+    "costIt": "Ingresso libero · consumazioni in loco",
+    "costEn": "Free entry · drinks & street food on site",
+    "summaryIt": "Serata estiva dedicata alle birre artigianali, street food e musica sul Lungomare Cristoforo Colombo a cura dell'Associazione Consulta Giovanile.",
+    "summaryEn": "Summer evening dedicated to craft beers, street food and live music along Lungomare C. Colombo hosted by Portoscuso's Youth Association.",
+    "detailsIt": [
+      "Appuntamento di agosto molto partecipato dai giovani e dai visitatori sul Lungomare, giunto stabilmente oltre la seconda edizione.",
+      "Le date esatte del 2027 sono ancora da confermare."
+    ],
+    "detailsEn": [
+      "Popular August seafront gathering organized by Portoscuso's Youth Association.",
+      "Exact 2027 dates await confirmation."
+    ],
+    "externalUrl": "https://www.facebook.com/portoscusoinfesta",
+    "externalLabel": "Portoscuso in Festa (Facebook) ↗",
+    "recurring": true,
+    "externalLabelEn": "Portoscuso in Festa (Facebook) ↗"
+  },
+  {
+    "id": "festival-artango-jazz-2027",
+    "slug": "festival-artango-jazz-portoscuso-2027",
+    "title": "Festival Artango & Jazz",
+    "titleEn": "Artango & Jazz Festival",
+    "categoryIt": "Musica e Concerti",
+    "categoryEn": "Music & Concerts",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Agosto 2027",
+    "expectedPeriodEn": "August 2027",
+    "recurringNoteIt": "Rassegna estiva pluriennale · Ass. Culturale Anton Stadler & Comune",
+    "recurringNoteEn": "Multi-year summer concert series · Anton Stadler Cultural Association",
+    "startDate": "2027-08-10",
+    "endDate": "2027-08-22",
+    "location": "Antica Tonnara Su Pranu",
+    "address": "Piazza Santa Maria d'Itria, 09010 Portoscuso (SU)",
+    "lat": 39.2037395,
+    "lon": 8.3777939,
+    "imageKey": "tonnara-su-pranu",
+    "sourceEntity": "Ass. Culturale Anton Stadler · Comune di Portoscuso",
+    "organizerContact": "facebook.com/portoscusoinfesta",
+    "costIt": "Ingresso libero o contributo in loco",
+    "costEn": "Free or on-site admission",
+    "summaryIt": "Serate di tango contemporaneo, jazz e musica da camera nella corte storica della Tonnara Su Pranu nell'ambito del cartellone estivo Portoscuso in Festa.",
+    "summaryEn": "Evening concerts of contemporary tango, jazz and chamber music inside the historic Tonnara Su Pranu courtyard as part of the Portoscuso in Festa summer programme.",
+    "detailsIt": [
+      "Presente stabilmente nei cartelloni estivi ufficiali del Comune di Portoscuso (Vivere Portoscuso — Estate Portoscusese), con ensemble internazionali e concerti acustici sotto le stelle.",
+      "Date esatte e artisti dell'edizione 2027 saranno pubblicati su Portoscuso in Festa."
+    ],
+    "detailsEn": [
+      "A recurring fixture of the official Portoscuso summer programme, bringing international tango and jazz ensembles to the seafront courtyard of Tonnara Su Pranu.",
+      "Exact 2027 dates and line-up will be published via Portoscuso in Festa."
+    ],
+    "externalUrl": "https://www.facebook.com/portoscusoinfesta",
+    "externalLabel": "Portoscuso in Festa (Facebook) ↗",
+    "recurring": true,
+    "externalLabelEn": "Portoscuso in Festa (Facebook) ↗"
+  },
+  {
+    "id": "arrusteddara-ferragosto-2027",
+    "slug": "arrusteddara-e-ferragosto-2027",
+    "title": "Sagra de S'Arrusteddara & Fuochi di Ferragosto",
+    "titleEn": "S'Arrusteddara Fish Grill & Ferragosto Fireworks",
+    "categoryIt": "Enogastronomia e Ferragosto",
+    "categoryEn": "Gastronomy & Ferragosto",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "14–15 agosto 2027 (Ferragosto)",
+    "expectedPeriodEn": "14–15 August 2027 (Ferragosto)",
+    "recurringNoteIt": "Oltre 44 edizioni · Pro Loco Portoscuso",
+    "recurringNoteEn": "44+ annual editions · Pro Loco Portoscuso",
+    "startDate": "2027-08-14",
+    "endDate": "2027-08-16",
+    "location": "Lungomare Cristoforo Colombo",
+    "address": "Lungomare Cristoforo Colombo, 09010 Portoscuso (SU)",
+    "lat": 39.203,
+    "lon": 8.3812,
+    "imageKey": "cover-arrusteddara",
+    "sourceEntity": "Pro Loco Portoscuso · Comune di Portoscuso",
+    "organizerContact": "Pro Loco +39 0781 509504 · @portoscusoinfesta",
+    "costIt": "Spettacoli gratuiti · degustazione pesce in loco",
+    "costEn": "Free shows · grilled fish tasting on site",
+    "summaryIt": "La storica grigliata di pesce freschissimo di metà agosto sul Lungomare di Portoscuso, seguita dal DJ Summer Festival e dallo spettacolo pirotecnico di Ferragosto.",
+    "summaryEn": "Portoscuso's iconic mid-August fresh grilled fish festival on the seafront, followed by live DJ sets and Ferragosto fireworks over the water.",
+    "detailsIt": [
+      "Tra le manifestazioni gastronomiche simbolo di Portoscuso (citata anche su SardegnaTurismo): la Pro Loco accende le griglie sul Lungomare attorno al 14 agosto, seguita dalle serate musicali e dai fuochi d'artificio di Ferragosto.",
+      "Date e orari esatti 2027 da confermare ufficialmente."
+    ],
+    "detailsEn": [
+      "Featured on SardegnaTurismo among Portoscuso's signature maritime food traditions: Pro Loco grills fresh local fish around 14 August alongside Ferragosto music and fireworks.",
+      "Exact 2027 schedule awaits official confirmation."
+    ],
+    "visitorTipsIt": [
+      "Momento di massima affluenza estiva: parcheggia in zona Piazza Nettuno o Piazza Mercato e raggiungi il Lungomare a piedi entro le 19:15."
+    ],
+    "visitorTipsEn": [
+      "One of summer's busiest nights — park around Piazza Nettuno or Piazza Mercato and walk to the seafront by 19:15."
+    ],
+    "recurring": true
+  },
+  {
+    "id": "fiera-del-sud-ovest-2027",
+    "slug": "fiera-del-sud-ovest-e-sardexpo-2027",
+    "title": "Fiera del Sud Ovest & Sardexpo",
+    "titleEn": "South-West Fair (Fiera del Sud Ovest) & Sardexpo",
+    "categoryIt": "Fiere, Artigianato e Spettacoli",
+    "categoryEn": "Fairs, Crafts & Concerts",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Agosto – Settembre 2027",
+    "expectedPeriodEn": "August – September 2027",
+    "recurringNoteIt": "Oltre 19 edizioni (18ª nel 2025 · 19ª nel 2026)",
+    "recurringNoteEn": "19+ annual editions (2025 & 2026 confirmed)",
+    "startDate": "2027-08-22",
+    "endDate": "2027-09-20",
+    "location": "Lungomare Cristoforo Colombo",
+    "address": "Lungomare Cristoforo Colombo, 09010 Portoscuso (SU)",
+    "lat": 39.203,
+    "lon": 8.3812,
+    "imageKey": "cover-fiera-sud-ovest",
+    "sourceEntity": "Comune di Portoscuso · Regione Sardegna",
+    "organizerContact": "Comune +39 0781 51111 · @portoscusoinfesta",
+    "costIt": "Ingresso e concerti gratuiti",
+    "costEn": "Free entry & concerts",
+    "summaryIt": "La grande fiera di fine estate sul Lungomare (oltre 19 edizioni): stand di artigianato e produzioni del Sulcis, area giochi per bambini, visite guidate alla Tonnara e alla Motovedetta della Guardia Costiera, grandi concerti gratuiti e fuochi.",
+    "summaryEn": "Portoscuso's major late-summer seafront fair (19+ editions): Sardinian crafts, Sulcis food stands, children's funfair, guided Tonnara & Coast Guard visits, free headline concerts and fireworks.",
+    "detailsIt": [
+      "Appuntamento storico tra fine agosto e metà settembre (insieme alla fiera artigianale Sardexpo), con concerti di artisti nazionali sul palco centrale del Lungomare e punti ristoro aperti fino a tarda sera.",
+      "Le date esatte e gli ospiti dell'edizione 2027 verranno comunicati dal Comune."
+    ],
+    "detailsEn": [
+      "Long-running late-summer showcase (alongside artisan fair Sardexpo) featuring national headline concerts on the central seafront stage and local food stalls.",
+      "Exact 2027 dates and guest artists will be announced by the Municipality."
+    ],
+    "visitorTipsIt": [
+      "Molto adatta alle famiglie: include area giochi per bambini e visite guidate diurne alla Tonnara Su Pranu."
+    ],
+    "visitorTipsEn": [
+      "Very family-friendly, with a dedicated kids play zone and daytime guided tours of Tonnara Su Pranu."
+    ],
+    "recurring": true
+  },
+  {
+    "id": "festa-san-giuseppe-paringianu-2027",
+    "slug": "festa-san-giuseppe-paringianu-2027",
+    "title": "Festeggiamenti in onore di San Giuseppe (Paringianu)",
+    "titleEn": "Feast of Saint Joseph (Paringianu)",
+    "categoryIt": "Festa Tradizionale",
+    "categoryEn": "Traditional Village Feast",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "Settembre 2027",
+    "expectedPeriodEn": "September 2027",
+    "recurringNoteIt": "Festa annuale della frazione di Paringianu",
+    "recurringNoteEn": "Annual traditional feast in Paringianu hamlet",
+    "startDate": "2027-09-01",
+    "endDate": "2027-09-15",
+    "location": "Piazza San Giuseppe, Paringianu (Portoscuso)",
+    "address": "Piazza San Giuseppe, Frazione Paringianu, 09010 Portoscuso (SU)",
+    "lat": 39.1885,
+    "lon": 8.414,
+    "imageKey": "capo-altano",
+    "sourceEntity": "Comitato San Giuseppe · Comune di Portoscuso",
+    "organizerContact": "Comune +39 0781 51111",
+    "costIt": "Ingresso libero",
+    "costEn": "Free entry",
+    "summaryIt": "Tre giornate di celebrazioni religiose, cabaret, musica dal vivo e tradizioni comunitarie nella frazione portoscusese di Paringianu.",
+    "summaryEn": "Three days of religious celebrations, comedy shows, live music and local hospitality in Portoscuso's hamlet of Paringianu.",
+    "detailsIt": [
+      "Si tiene tradizionalmente nel primo weekend di settembre in Piazza San Giuseppe a Paringianu.",
+      "Date e programma 2027 ancora da confermare."
+    ],
+    "detailsEn": [
+      "Traditionally held on the first weekend of September in Piazza San Giuseppe, Paringianu.",
+      "Exact 2027 dates and programme to be confirmed."
+    ],
+    "recurring": true
+  },
+  {
+    "id": "halloween-in-tonnara-2027",
+    "slug": "halloween-in-tonnara-2027",
+    "title": "Halloween in Tonnara",
+    "titleEn": "Halloween at the Tonnara",
+    "categoryIt": "Musica, Street Food e Drink",
+    "categoryEn": "Music, Street Food & Drinks",
+    "dateStatus": "tbd",
+    "expectedPeriodIt": "31 ottobre 2027",
+    "expectedPeriodEn": "31 October 2027",
+    "recurringNoteIt": "Appuntamento autunnale · Ass. culturale CREW",
+    "recurringNoteEn": "Autumn night event · Ass. culturale CREW",
+    "startDate": "2027-10-31",
+    "endDate": "2027-10-31",
+    "location": "Sala Corpus · Antica Tonnara Su Pranu",
+    "address": "Piazza Santa Maria d'Itria, 09010 Portoscuso (SU)",
+    "lat": 39.2037395,
+    "lon": 8.3777939,
+    "imageKey": "cover-halloween-tonnara",
+    "sourceEntity": "Ass. culturale CREW · Comune di Portoscuso",
+    "organizerContact": "@portoscusoinfesta",
+    "costIt": "Consumazioni in loco",
+    "costEn": "Food & drinks on site",
+    "summaryIt": "Serata autunnale a tema nella Sala Corpus dell'Antica Tonnara Su Pranu con live cooking, street food locale, birrifici artigianali del Sulcis, cantine, cocktail e DJ set.",
+    "summaryEn": "Themed autumn evening inside Tonnara Su Pranu's Sala Corpus featuring live cooking, local street food, Sulcis craft beer, wineries, cocktails and DJ sets.",
+    "detailsIt": [
+      "Organizzata dall'Associazione Culturale CREW con il patrocinio del Comune di Portoscuso intorno al 31 ottobre, coinvolgendo chef, cantine e locali del territorio (tra cui birrificio Rubiu, cantina Nerominiera e Rais Cafè nelle edizioni recenti).",
+      "Conferma e programma dell'edizione 2027 attesi in autunno."
+    ],
+    "detailsEn": [
+      "Hosted by Associazione Culturale CREW around 31 October inside Sala Corpus, bringing together local chefs, wineries, craft brewers and DJs.",
+      "2027 confirmation and lineup expected in autumn."
+    ],
+    "recurring": true
+  },
+  {
+    "id": "evento-scaduto-test-inv1",
+    "slug": "evento-scaduto-test-inv1",
+    "title": "Evento passato di verifica INV-1 (non deve mai apparire)",
+    "dateStatus": "confirmed",
+    "startDate": "2024-07-01",
+    "endDate": "2024-07-02",
+    "location": "Portoscuso",
+    "sourceEntity": "Archivio",
+    "summaryIt": "Voce scaduta inclusa per verificare automaticamente INV-1 in build."
+  }
+]

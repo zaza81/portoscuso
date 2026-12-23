@@ -1,0 +1,57 @@
+/* 1:1 token mapping from DESIGN.md — Pietra, Mare e Orizzonte (Premium Editorial) */
+:root {
+  /* Colors */
+  --color-canvas-stone: #F5F1E8;
+  --color-surface-ivory: #FCFBF8;
+  --color-surface-sand: #ECE5D8;
+  --color-surface-sea-deep: #0F2537;
+  --color-surface-sea-mid: #17374F;
+  --color-ink-sea: #0F2537;
+  --color-ink-muted: #4C5A66;
+  --color-ink-stone-dark: #75593E;
+  --color-ink-inverse: #FAF7F2;
+  --color-ink-inverse-muted: #C8D3DC;
+  --color-border-stone: #DDD4C3;
+  --color-border-stone-strong: #B9A78E;
+  --color-primary: #0F2537;
+  --color-primary-hover: #1B4662;
+  --color-accent-sea: #1B4D66;
+  --color-sea-soft: #E7EEF3;
+  --color-accent-stone-warm: #8F6A48;
+  --color-accent-stone-soft: #EFE7DB;
+  --color-stone-light: #D4BCA2;
+  --color-stone-pill: #C7B299;
+  --color-stone-pill-hover: #D8C7B2;
+  --color-status-fresh-bg: #E9F1EC;
+  --color-status-fresh-fg: #1E513B;
+  --color-status-review-bg: #FBF1DC;
+  --color-status-review-fg: #7A4B0E;
+  --color-status-review-border: #D4AA5A;
+  --color-status-alert-bg: #F9E7E5;
+  --color-status-alert-fg: #8E2420;
+  --color-focus-ring: #1B4D66;
+  --color-focus-ring-inverse: #D4BCA2;
+
+  /* Typography — zero external font downloads */
+  --font-serif: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Radii — architectural sharpness */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --radius-full: 9999px;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --max-width: 1120px;
+}

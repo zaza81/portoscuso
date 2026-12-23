@@ -1,0 +1,28 @@
+---
+import { DEFAULT_LOCALE, homePath, LOCALES } from '../i18n';
+const homes = Object.fromEntries(LOCALES.map((loc) => [loc.code, homePath(loc.code)]));
+---
+
+<!doctype html>
+<html lang={DEFAULT_LOCALE}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portoscuso</title>
+    {/* First supported browser language wins; anyone else gets English. Nothing is stored. */}
+    <script is:inline define:vars={{ homes }}>
+      const wanted = (navigator.languages || [navigator.language || '']).map((l) => l.slice(0, 2).toLowerCase());
+      window.location.replace(homes[wanted.find((l) => homes[l]) || 'en']);
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content={`0;url=${homePath(DEFAULT_LOCALE)}`} />
+    </noscript>
+  </head>
+  <body>
+    <p>
+      {LOCALES.map((loc) => (
+        <a href={homePath(loc.code)} lang={loc.code} style="display: inline-block; padding: 12px;">{loc.nativeName}</a>
+      ))}
+    </p>
+  </body>
+</html>

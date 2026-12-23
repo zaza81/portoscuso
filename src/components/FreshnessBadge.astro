@@ -1,0 +1,48 @@
+---
+import { t } from '../i18n';
+import { computeFreshness, formatDisplayDate } from '../lib/freshness';
+
+interface Props {
+  locale: string;
+  updatedAt: string;
+  sourceEntity: string;
+  reviewBy?: string;
+  officialUrl?: string;
+  showBanner?: boolean;
+}
+
+const {
+  locale,
+  updatedAt,
+  sourceEntity,
+  reviewBy,
+  officialUrl,
+  showBanner = false,
+} = Astro.props;
+
+const state = computeFreshness(reviewBy);
+const formattedDate = formatDisplayDate(updatedAt, locale);
+const isOverdue = state === 'stale';
+---
+
+<div class="meta-line">
+  <span class={`tag ${isOverdue ? 't-review' : 't-fresh'}`}>
+    <span class={`meta-dot ${isOverdue ? 'review' : ''}`} aria-hidden="true"></span>
+    {t(locale, 'freshness.updated')} {formattedDate}
+  </span>
+  <span>{t(locale, 'freshness.source')}: {sourceEntity}</span>
+</div>
+
+{showBanner && isOverdue && (
+  <div class="banner-review" role="status">
+    <strong>{t(locale, 'freshness.reviewDue')}</strong>
+    {officialUrl && (
+      <>
+        {' '}
+        <a href={officialUrl} target="_blank" rel="noopener">
+          {t(locale, 'freshness.officialLink')}
+        </a>
+      </>
+    )}
+  </div>
+)}

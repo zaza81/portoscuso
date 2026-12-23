@@ -1,0 +1,61 @@
+---
+import { Image } from 'astro:assets';
+import EventLocation from './EventLocation.astro';
+import { sectionPath, t } from '../i18n';
+import { getLocalizedEvent } from '../lib/content';
+import { formatDateRange, type EventRecord } from '../lib/freshness';
+import { getCuratedImage } from '../lib/images';
+
+interface Props {
+  event: EventRecord;
+  locale: string;
+}
+
+const { event, locale } = Astro.props;
+const content = getLocalizedEvent(event, locale);
+const isTbd = event.dateStatus === 'tbd';
+const dateLabel = isTbd
+  ? (content.expectedPeriod ?? '2027')
+  : formatDateRange(event.startDate, event.endDate, locale);
+const img = getCuratedImage(event.imageKey, locale);
+const href = `${sectionPath(locale, 'events')}${event.slug}/`;
+---
+
+<article class="card">
+  <div class="card-top">
+    {img && (
+      <div class={`card-media${img.kind === 'graphic' ? ' card-media--graphic' : ''}`}>
+        <a class="card-media-link" href={href} tabindex="-1">
+          <Image
+            src={img.src}
+            alt={img.alt}
+            widths={[480, 720]}
+            sizes="(max-width: 768px) 100vw, 360px"
+            format="webp"
+          />
+        </a>
+      </div>
+    )}
+    <div class="meta-line">
+      <span class={`tag ${isTbd ? 't-stone' : 't-fresh'}`}>
+        {!isTbd && <span class="meta-dot" aria-hidden="true"></span>}
+        {dateLabel}
+      </span>
+      {!isTbd && content.schedule.length > 1 && (
+        <span class="tag t-sea">
+          {t(locale, 'events.count').replace('{count}', String(content.schedule.length))}
+        </span>
+      )}
+      {isTbd && <span>· {t(locale, 'events.status.tbd')}</span>}
+      {content.italianOnly && <span class="tag t-sea">{t(locale, 'events.itOnly')}</span>}
+    </div>
+    <h3>
+      <a class="card-title-link" href={href}>{content.title}</a>
+    </h3>
+    <EventLocation location={event.location} />
+    <p class="muted">{content.summary}</p>
+  </div>
+  <a class="link-arrow" href={href}>
+    {t(locale, 'events.readMore')}
+  </a>
+</article>

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.astro/
+_build-reports/
+.DS_Store
+*.log
+_backup/
+# Working material that stays on the owner's computer, never in the public repository
+_bmad/
+_bmad-output/
+.claude/
+.agents/
+skills-lock.json
+.env*
