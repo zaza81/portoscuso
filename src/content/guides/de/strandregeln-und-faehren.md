@@ -32,7 +32,7 @@ Die Fähren von **Delcomar** fahren täglich vom **Hafen Portovesme**, wenige Mi
 | Kinder 4–11 Jahre | 4,20 / 4,30 | 8,00 / 8,40 |
 | Auto bis 4 m | 12,80 / 13,20 | 25,50 / 26,20 |
 | Auto über 4 m | 14,80 / 15,30 | 29,50 / 30,50 |
-| Motorrad bis 250 cc | — | 11,40 |
+| Motorrad bis 250 cc | 5,80 | 11,40 |
 | Motorrad über 250 cc | 7,50 | 14,90 |
 | Fahrrad | 2,20 | 4,00 |
 
@@ -40,7 +40,7 @@ Die Fähren von **Delcomar** fahren täglich vom **Hafen Portovesme**, wenige Mi
 - **Wochenendtarif, hin und zurück:** Erwachsene 8,70 €, Kinder 7,50 €, Auto bis 4 m 23,00 €, Auto über 4 m 26,00 €. Gültig von Freitag 14:00 bis Sonntag 23:59 Uhr, außer im Juli und August.
 - **Anlandegebühr in Carloforte, pro Person:** 1,50 € von November bis März; 2,50 € im April, Mai und Oktober; 4,00 € im Juni, Juli und September; 5,00 € im August. Befreit sind unter anderem Kinder bis 6 Jahre ([vollständige Liste, italienisch](https://www.comune.carloforte.su.it/it/page/contributo-di-sbarco)).
 
-*Delcomar-Preisliste, gültig seit 1. Januar 2024, die neueste, die wir am 23. Dezember 2026 gefunden haben. Bitte vor der Abfahrt die [offiziellen Preise](https://delcomar.it/tariffe-carloforte-portovesme/) prüfen.*
+*Delcomar-Preisliste, Ausgabe November 2026, mit Preisen gültig seit 1. Juli 2025, geprüft am 23. Dezember 2026. Bitte vor der Abfahrt die [offiziellen Preise](https://delcomar.it/tariffe-carloforte-portovesme/) prüfen.*
 
 - **Aktuelle Zeiten:** [offizielle Seite von Delcomar](https://delcomar.it/carloforte-portovesme/). Sehen Sie am Reisetag immer noch einmal nach: Bei starkem Seegang können Fahrten ausfallen oder nach Calasetta umgeleitet werden.
 - **Tickets:** [online](https://booking.delcomar.it/) oder am Schalter im Hafen Portovesme.
