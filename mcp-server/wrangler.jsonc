@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "portoscuso-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  // Questions are never logged; `npx wrangler tail` shows errors live when needed.
+  "observability": { "enabled": false },
+  "vars": { "DATA_URL": "https://portoscuso.info/bot-data.json" }
+}
