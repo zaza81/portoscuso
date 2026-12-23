@@ -8,9 +8,10 @@ import { getCuratedImage } from '../lib/images';
 interface Props {
   event: EventRecord;
   locale: string;
+  priority?: boolean;
 }
 
-const { event, locale } = Astro.props;
+const { event, locale, priority } = Astro.props;
 const content = getLocalizedEvent(event, locale);
 const isTbd = event.dateStatus === 'tbd';
 const dateLabel = isTbd
@@ -29,6 +30,7 @@ const href = `${sectionPath(locale, 'events')}${event.slug}/`;
   href={href}
   image={img}
   icon="calendar"
+  priority={priority}
 >
   <div class="meta-line" slot="details">
     {isTbd && <span>{t(locale, 'events.status.tbd')}</span>}

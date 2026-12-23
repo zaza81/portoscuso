@@ -57,9 +57,11 @@ const quickLinks = [
         <Image
           src={heroImg.src}
           alt={heroImg.alt}
-          widths={[640, 960]}
-          sizes="(max-width: 820px) 100vw, 440px"
+          widths={[320, 440, 560, 640, 820, 960]}
+          sizes="(max-width: 820px) calc(100vw - 70px), 404px"
           format="webp"
+          quality={60}
+          fetchpriority="high"
           class="hero-photo"
           loading="eager"
         />

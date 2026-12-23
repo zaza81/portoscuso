@@ -1,5 +1,5 @@
 /* Portoscuso Civic Portal — Lightweight Offline-First Service Worker (zero cookies, zero tracking) */
-const CACHE_NAME = 'portoscuso-pwa-v5';
+const CACHE_NAME = 'portoscuso-pwa-v6';
 const IS_LOCALHOST =
   self.location.hostname === 'localhost' || self.location.hostname === '127.0.0.1';
 // Subfolder the site is published in ('' at the root of a domain)

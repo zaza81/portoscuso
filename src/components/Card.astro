@@ -21,10 +21,12 @@ interface Props {
   image?: LocalizedImage | null;
   icon: CardIcon;
   logo?: boolean;
+  /** First picture of a page: loaded at once instead of when scrolled to. */
+  priority?: boolean;
   [attribute: `data-${string}`]: string | undefined;
 }
 
-const { title, tag, tagStyle = 't-stone', place, text, href, imageHref, image, icon, logo = false, ...data } = Astro.props;
+const { title, tag, tagStyle = 't-stone', place, text, href, imageHref, image, icon, logo = false, priority = false, ...data } = Astro.props;
 const target = href ?? imageHref;
 const external = !href && Boolean(imageHref);
 ---
@@ -49,9 +51,12 @@ const external = !href && Boolean(imageHref);
           <Image
             src={image.src}
             alt={image.alt}
-            widths={[480, 720]}
-            sizes="(max-width: 768px) 100vw, 360px"
+            widths={[340, 480, 660, 760]}
+            sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1023px) 50vw, 340px"
             format="webp"
+            quality={60}
+            loading={priority ? 'eager' : 'lazy'}
+            fetchpriority={priority ? 'high' : 'auto'}
           />
         </a>
         <p class="photo-credit">

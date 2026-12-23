@@ -116,7 +116,7 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
           </div>
         ) : (
           <div class="grid-3">
-            {events.map((event) => <EventCard event={event} locale={locale} />)}
+            {events.map((event, i) => <EventCard event={event} locale={locale} priority={i === 0} />)}
           </div>
         )}
 
@@ -204,7 +204,7 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
             <section class="activity-section" id="spiagge" data-activity-section="beaches">
               <h2 class="activity-section-title">{t(locale, 'activities.section.beaches')}</h2>
               <div class="grid-3">
-                {beachPlaces.map((entry) => {
+                {beachPlaces.map((entry, i) => {
                   const slug = leafSlug(entry.id);
                   const placeImg = getCuratedImage(entry.data.imageKey, locale);
                   const placeHref = `${sectionPath(locale, 'guide')}${slug}/`;
@@ -217,6 +217,7 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
                       title={entry.data.title}
                       tag={entry.data.category}
                       tagStyle="t-sea"
+                      priority={i === 0}
                       place={shortPlace(entry.data.address)}
                       text={entry.data.summary}
                       href={placeHref}
@@ -410,7 +411,7 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
         <p class="lead">{t(locale, 'guide.intro')}</p>
 
         <div class="grid-3">
-          {heritagePlaces.map((entry) => {
+          {heritagePlaces.map((entry, i) => {
             const slug = leafSlug(entry.id);
             const placeImg = getCuratedImage(entry.data.imageKey, locale);
             const placeHref = `${sectionPath(locale, 'guide')}${slug}/`;
@@ -421,6 +422,7 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
                 place={shortPlace(entry.data.address)}
                 text={entry.data.summary}
                 href={placeHref}
+                priority={i === 0}
                 image={placeImg}
                 icon="place"
               >

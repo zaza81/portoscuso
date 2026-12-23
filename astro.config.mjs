@@ -48,6 +48,8 @@ export default defineConfig({
   trailingSlash: 'always',
   build: {
     format: 'directory',
+    // The stylesheet is small: inside the page it saves a request that would delay the first paint
+    inlineStylesheets: 'always',
   },
   markdown: {
     rehypePlugins: [rehypePhoneLinks, rehypeBaseLinks],

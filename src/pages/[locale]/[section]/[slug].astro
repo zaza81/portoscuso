@@ -269,9 +269,12 @@ const guideAttachments =
             <Image
               src={evImg.src}
               alt={evImg.alt}
-              widths={[720, 1120]}
-              sizes="(max-width: 768px) 100vw, 1056px"
+              widths={[480, 720, 1120]}
+              sizes="(max-width: 768px) calc(100vw - 40px), 1056px"
               format="webp"
+              quality={60}
+              loading="eager"
+              fetchpriority="high"
             />
             <figcaption class="dateless-poster-overlay">
               <div>
@@ -295,9 +298,12 @@ const guideAttachments =
             <Image
               src={evImg.src}
               alt={evImg.alt}
-              widths={[720, 1120]}
-              sizes="(max-width: 768px) 100vw, 1056px"
+              widths={[480, 720, 1120]}
+              sizes="(max-width: 768px) calc(100vw - 40px), 1056px"
               format="webp"
+              quality={60}
+              loading="eager"
+              fetchpriority="high"
             />
             <figcaption>
               {evImg.credit} ·{' '}
@@ -437,9 +443,12 @@ const guideAttachments =
             <Image
               src={placeImg.src}
               alt={placeImg.alt}
-              widths={[720, 1120]}
-              sizes="(max-width: 768px) 100vw, 1056px"
+              widths={[480, 720, 1120]}
+              sizes="(max-width: 768px) calc(100vw - 40px), 1056px"
               format="webp"
+              quality={60}
+              loading="eager"
+              fetchpriority="high"
             />
             <figcaption>
               {placeImg.credit} ·{' '}
