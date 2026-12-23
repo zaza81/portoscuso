@@ -31,9 +31,11 @@ Il server risponde su `http://localhost:8787/mcp`. Per esempio: `claude mcp add 
 
 1. Pubblica il sito con `bot-data.json`: senza quel file gli strumenti rispondono con un errore.
 2. Con un account Cloudflare gratuito, da questa cartella: `npx wrangler login`, poi `npm run deploy`. Non servono chiavi.
-3. L'indirizzo da dare agli assistenti è `https://portoscuso-mcp.<account>.workers.dev/mcp`.
+3. L'indirizzo da dare agli assistenti è `https://portoscuso-mcp.portoscuso-mcp-server.workers.dev/mcp`.
 
 ## Collegarlo
 
 - **Claude:** Connettori > Aggiungi > connettore personalizzato, incolla l'indirizzo, accesso "No sign-in". Funziona anche con il piano gratuito, che ammette un solo connettore personalizzato. [Guida](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)
+- **Meta, assistente Muse:** secondo guide di terzi (settembre 2026) accetta un server MCP personalizzato, ma è disponibile solo in Stati Uniti e forse Canada. Non provato. [Guida](https://anythingmcp.com/guides/clients/muse)
+- **Meta Model API:** non ha uno strumento MCP: l'applicazione deve chiamare il server e passare gli strumenti come funzioni. Il bot WhatsApp non ne ha bisogno, perché legge già gli stessi dati. [Documentazione](https://dev.meta.ai/docs/tool-calling)
 - **ChatGPT:** secondo la guida di OpenAI (dicembre 2026) i server personalizzati sono per i piani Business, Enterprise ed Edu. [Guida](https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta)
