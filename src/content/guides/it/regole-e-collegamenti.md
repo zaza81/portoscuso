@@ -37,7 +37,7 @@ Dal **porto di Portovesme**, a pochi minuti da Portoscuso, i traghetti **Delcoma
 | Bicicletta | 2,20 | 4,00 |
 
 - **Persone e veicolo si pagano separatamente:** due adulti con un'auto fino a 4 metri spendono 22,80 € a tratta in inverno.
-- **Tariffa weekend, andata e ritorno:** adulto 8,70 €, bambino 7,50 €, auto fino a 4 m 23,00 €, auto oltre 4 m 26,00 €. Vale da venerdì alle 14:00 a domenica alle 23:59, esclusi luglio e agosto.
+- **Tariffa weekend, andata e ritorno:** adulto 8,70 €, bambino 7,50 €, auto fino a 4 m 23,00 €, auto oltre 4 m 26,00 €, moto fino a 250 cc 10,50 €, moto oltre 250 cc 13,00 €, bicicletta 3,50 €. Vale da venerdì alle 14:00 a domenica alle 23:59, esclusi luglio e agosto.
 - **Contributo di sbarco a Carloforte, a persona:** 1,50 € da novembre a marzo; 2,50 € ad aprile, maggio e ottobre; 4,00 € a giugno, luglio e settembre; 5,00 € ad agosto. Sono esenti, tra gli altri, i bambini fino a 6 anni e i residenti di Portoscuso ([elenco del Comune di Carloforte](https://www.comune.carloforte.su.it/it/page/contributo-di-sbarco)).
 
 *Listino Delcomar edizione novembre 2026, con tariffe in vigore dal 1 luglio 2025, controllato il 23 dicembre 2026. Prima di partire controlla le [tariffe ufficiali](https://delcomar.it/tariffe-carloforte-portovesme/).*

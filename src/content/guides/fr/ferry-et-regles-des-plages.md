@@ -37,7 +37,7 @@ Les ferries **Delcomar** relient chaque jour le **port de Portovesme**, à quelq
 | Vélo | 2,20 | 4,00 |
 
 - **Passagers et véhicule se paient séparément :** deux adultes avec une voiture jusqu’à 4 mètres paient 22,80 € par trajet en hiver.
-- **Tarif week-end, aller-retour :** adulte 8,70 €, enfant 7,50 €, voiture jusqu’à 4 m 23,00 €, plus de 4 m 26,00 €. Valable du vendredi 14h00 au dimanche 23h59, sauf en juillet et août.
+- **Tarif week-end, aller-retour :** adulte 8,70 €, enfant 7,50 €, voiture jusqu’à 4 m 23,00 €, plus de 4 m 26,00 €, moto jusqu’à 250 cc 10,50 €, moto de plus de 250 cc 13,00 €, vélo 3,50 €. Valable du vendredi 14h00 au dimanche 23h59, sauf en juillet et août.
 - **Taxe de débarquement à Carloforte, par personne :** 1,50 € de novembre à mars ; 2,50 € en avril, mai et octobre ; 4,00 € en juin, juillet et septembre ; 5,00 € en août. Les enfants jusqu’à 6 ans en sont notamment exemptés ([liste complète, en italien](https://www.comune.carloforte.su.it/it/page/contributo-di-sbarco)).
 
 *Tarifs Delcomar, édition de novembre 2026, en vigueur depuis le 1er juillet 2025, vérifiés le 23 décembre 2026. Vérifiez les [tarifs officiels](https://delcomar.it/tariffe-carloforte-portovesme/) avant de partir.*
