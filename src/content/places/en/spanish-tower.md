@@ -8,7 +8,7 @@ imageKey: "torre-spagnola"
 address: "Via Torre, 09010 Portoscuso (SU)"
 lat: 39.2044829
 lon: 8.376361
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 sourceEntity: "Municipality of Portoscuso (PUC) · SardegnaTurismo"
 reviewBy: "2027-10-31"
 officialUrl: "https://www.comune.portoscuso.ci.it/it/vivere-portoscuso/storia-e-tradizioni"
@@ -19,7 +19,7 @@ Standing on a rocky promontory 13 metres above sea level and rising 16 metres hi
 
 Rebuilt after major attacks in 1636 and 1760 in its current truncated-cone shape, the tower is reached via an external 18-step fan staircase leading to an arched vaulted chamber and an internal 40-step climb to the roof terrace.
 
-> **Before you go inside:** opening hours change with the season and some sources report the interior closed for restoration. Call **Pro Loco** on [+39 0781 509504](tel:+390781509504) to check whether the tower can be visited. The outside and the headland are always free to enjoy.
+> **Before you go inside:** the tower was recently renovated and the interior opens only on special occasions, such as the guided visit on 27 December 2026. Call **Pro Loco** on [+39 0781 509504](tel:+390781509504) to check whether the tower can be visited. The outside and the headland are always free to enjoy.
 
 ### Highlights
 - **360° coastal view:** already from the headland, sweeping views over the San Pietro Channel, San Pietro Island (Carloforte), Portopaglietto Bay and the cliffs toward Capo Altano.

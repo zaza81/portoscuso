@@ -8,7 +8,7 @@ imageKey: "torre-spagnola"
 address: "Via Torre, 09010 Portoscuso (SU)"
 lat: 39.2044829
 lon: 8.376361
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 sourceEntity: "Gemeinde Portoscuso (PUC) · SardegnaTurismo"
 reviewBy: "2027-10-31"
 officialUrl: "https://www.comune.portoscuso.ci.it/it/vivere-portoscuso/storia-e-tradizioni"
@@ -19,7 +19,7 @@ Der **Spanische Turm** steht auf einem Felsvorsprung 13 Meter über dem Meer und
 
 Nach den Angriffen von 1636 und 1760 wurde er in der heutigen Form eines Kegelstumpfs wieder aufgebaut. Eine fächerförmige Außentreppe mit 18 Stufen führt in einen Gewölberaum, innen geht es über 40 Stufen auf die Dachterrasse.
 
-> **Vor dem Besuch:** Die Öffnungszeiten wechseln je nach Saison, und einige Quellen melden, dass das Innere wegen Restaurierung geschlossen ist. Ob der Turm gerade zugänglich ist, erfahren Sie bei der **Pro Loco** unter [+39 0781 509504](tel:+390781509504). Von außen und vom Felsvorsprung aus ist er jederzeit frei zu sehen.
+> **Vor dem Besuch:** Der Turm wurde kürzlich renoviert, und das Innere öffnet nur zu besonderen Anlässen, etwa zur Führung am 27. Dezember 2026. Ob der Turm gerade zugänglich ist, erfahren Sie bei der **Pro Loco** unter [+39 0781 509504](tel:+390781509504). Von außen und vom Felsvorsprung aus ist er jederzeit frei zu sehen.
 
 ### Höhepunkte
 - **Weiter Blick:** Schon vom Felsvorsprung sehen Sie den Kanal und die Insel San Pietro (Carloforte), die Bucht Portopaglietto und die Klippen bis zum Capo Altano.
