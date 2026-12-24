@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
+import { createMarkdownProcessor } from '@astrojs/markdown-remark';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import EventLocation from '../../../components/EventLocation.astro';
 import FreshnessBadge from '../../../components/FreshnessBadge.astro';
@@ -9,6 +10,7 @@ import { getLocaleDef, LOCALES, sectionPath, t, withBase, type SectionKey } from
 import {
   getActiveEvents,
   getAlternateSlugs,
+  getGuideText,
   getGuidesByLocale,
   getLocalizedEvent,
   getPlacesByLocale,
@@ -18,6 +20,7 @@ import {
 import { buildEventIcs, formatDateRange, type EventRecord } from '../../../lib/freshness';
 import { getCuratedImage } from '../../../lib/images';
 import { localizedField, telHref } from '../../../lib/localize';
+import { guideRehypePlugins } from '../../../lib/rehype-links.mjs';
 import { eventJsonLd, faqJsonLd, guideJsonLd, placeJsonLd } from '../../../lib/structured-data';
 
 type DetailProps =
@@ -108,6 +111,13 @@ const evText = evData ? getLocalizedEvent(evData, locale) : null;
 const pageTitle = `${props.sectionKey === 'events' ? evText!.title : props.entry.data.title} — ${t(locale, 'brand.name')}`;
 const pageDescription = props.sectionKey === 'events' ? evText!.summary : props.entry.data.summary;
 
+// The questions carry live answers (events of the day, businesses), so their Markdown is filled in and rendered here
+const isFaq = props.sectionKey === 'info' && alternateSlugs.it === 'domande-frequenti';
+const faqText = isFaq && props.sectionKey === 'info' ? getGuideText(props.entry) : null;
+const faqPage = faqText
+  ? await (await createMarkdownProcessor({ rehypePlugins: guideRehypePlugins(import.meta.env.BASE_URL.replace(/\/?$/, '/')) })).render(faqText)
+  : null;
+const faqTopics = faqPage?.metadata.headings.filter((heading) => heading.depth === 2) ?? [];
 const rendered = props.sectionKey !== 'events' ? await props.entry.render() : null;
 const Content = rendered?.Content;
 
@@ -155,8 +165,8 @@ const structuredData = [
     : props.sectionKey === 'guide'
       ? placeJsonLd(props.entry.data, alternateSlugs.it, urls)
       : guideJsonLd(props.entry.data, locale, urls),
-  props.sectionKey === 'info' && alternateSlugs.it === 'domande-frequenti'
-    ? faqJsonLd(props.entry.body, locale, urls.url)
+  isFaq
+    ? faqJsonLd(faqText!, locale, urls.url)
     : null,
 ];
 const guideAttachments =
@@ -492,8 +502,14 @@ const guideAttachments =
           </figure>
         )}
 
+        {faqTopics.length > 0 && (
+          <nav class="faq-topics" aria-label={t(locale, 'faq.contents')}>
+            {faqTopics.map((topic) => <a href={`#${topic.slug}`}>{topic.text}</a>)}
+          </nav>
+        )}
+
         <article class="prose">
-          <Content />
+          {faqPage ? <Fragment set:html={faqPage.code} /> : <Content />}
         </article>
 
         {(guidePoster || guideAttachments.length > 0) && (

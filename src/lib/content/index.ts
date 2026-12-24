@@ -9,7 +9,8 @@ import marketStalls from '../../data/market-stalls.json';
 import eventTranslations from '../../data/translations/events.json';
 import businessTranslations from '../../data/translations/businesses.json';
 import { LOCALES, sectionPath, t } from '../../i18n';
-import { filterActiveEvents, localizeEvent, type EventRecord, type LocalizedEvent } from '../freshness';
+import { fillAnswers } from '../faq';
+import { filterActiveEvents, localizeEvent, toRomeIsoDate, type EventRecord, type LocalizedEvent } from '../freshness';
 import { localizedField, type Overlay } from '../localize';
 import { applyCorrections, sortBusinessesImpartially, type BusinessCorrection, type BusinessListing } from '../osm';
 
@@ -87,6 +88,26 @@ export function getBusinesses(): {
     source: rawOsm.source,
     items: sortBusinessesImpartially(merged),
   };
+}
+
+const CIVIC_MARKET_ID = 2438678617;
+
+/** Markdown of a guide with its live answers (events, businesses, waste of the day) filled in. */
+export function getGuideText(entry: CollectionEntry<'guides'>, today: string = toRomeIsoDate()): string {
+  const { locale } = entry.data;
+  return fillAnswers(entry.body, locale, () => {
+    const { items } = getBusinesses();
+    const market = items.find((item) => item.osmId === CIVIC_MARKET_ID);
+    return {
+      today,
+      events: getActiveEvents(today).map((event) => ({
+        event,
+        text: localizeEvent(event, locale, eventOverlays[locale]?.[event.id], today),
+      })),
+      businesses: items.map((item) => ({ item, category: getLocalizedBusiness(item, locale).category })),
+      marketStalls: market ? getMarketStalls(market, locale) : [],
+    };
+  });
 }
 
 export function isBeachPlace(entry: CollectionEntry<'places'>): boolean {

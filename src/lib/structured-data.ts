@@ -140,12 +140,15 @@ export function guideJsonLd(
   };
 }
 
-/** Questions and answers of a guide written as "### Question?" followed by the answer. */
+/** Questions and answers of a guide written as "### Question?" followed by the answer, grouped under "## Topic". */
 export function faqJsonLd(markdown: string, locale: string, url?: string): JsonLd {
   const plain = (text: string) =>
     text
+      .replace(/([.:»”]) \[[^\]]+\]\([^)]*\)\.?\s*$/, '$1') // the closing "read more" link means nothing without its address
       .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
-      .replace(/\*\*/g, '')
+      .replace(/\*\*|`/g, '')
+      .replace(/^- (.*?)[.;]?$/gm, '$1;')
+      .replace(/;(\n\n|\s*$)/g, '.$1')
       .replace(/\s+/g, ' ')
       .trim();
   return {
@@ -153,6 +156,7 @@ export function faqJsonLd(markdown: string, locale: string, url?: string): JsonL
     inLanguage: locale,
     url,
     mainEntity: markdown
+      .replace(/^## .*$/gm, '')
       .split(/^### /m)
       .slice(1)
       .map((block) => {

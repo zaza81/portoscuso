@@ -44,7 +44,7 @@ describe('structured data', () => {
   it('reads questions and plain-text answers from a guide', () => {
     const faq = faqJsonLd('Intro\n\n### When?\nAt **06:10**. [More](/en/x/).\n\n### Where?\nHere.\n', 'en');
     expect(faq.mainEntity).toEqual([
-      { '@type': 'Question', name: 'When?', acceptedAnswer: { '@type': 'Answer', text: 'At 06:10. More.' } },
+      { '@type': 'Question', name: 'When?', acceptedAnswer: { '@type': 'Answer', text: 'At 06:10.' } },
       { '@type': 'Question', name: 'Where?', acceptedAnswer: { '@type': 'Answer', text: 'Here.' } },
     ]);
   });
