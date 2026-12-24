@@ -13,8 +13,8 @@
     "address": "Piazza Santa Maria d'Itria, 09010 Portoscuso (SU)",
     "lat": 39.2037395,
     "lon": 8.3777939,
-    "imageKey": "tonnara-su-pranu",
-    "sourceEntity": "Portoscuso in Festa · Comune di Portoscuso",
+    "imageKey": "cover-programma-natalizio",
+    "sourceEntity": "Portoscuso in Festa · Comune di Portoscuso · Pro Loco Portoscuso",
     "organizerContact": "Portoscuso in Festa · +39 0781 5111415",
     "summaryIt": "Il cartellone natalizio del Comune: concerti, gospel, tango, teatro, tombolate e visite guidate fino al 9 gennaio 2027.",
     "summaryEn": "The Municipality's Christmas programme: concerts, gospel, tango, theatre, tombola afternoons and guided visits until 9 January 2027.",
@@ -130,14 +130,22 @@
         "date": "2027-01-09"
       },
       {
-        "dayIt": "Sabati, domeniche e festivi",
-        "dayEn": "Saturdays, Sundays and public holidays",
+        "dayIt": "Sabati, domeniche e festivi fino al 6 gennaio",
+        "dayEn": "Saturdays, Sundays and public holidays until 6 January",
         "time": "17:00 – 19:00",
         "titleIt": "Presepe della tradizione popolare",
         "titleEn": "Traditional Folk Nativity",
-        "descriptionIt": "Museo del Mare, Via Torre.",
-        "descriptionEn": "Museo del Mare, Via Torre."
+        "descriptionIt": "A cura della Pro Loco, Museo del Mare, Via Torre.",
+        "descriptionEn": "Hosted by Pro Loco at Museo del Mare, Via Torre."
       }
+    ],
+    "visitorTipsIt": [
+      "Sala Corpus e Museo del Mare distano circa 100 metri: puoi abbinare la Tombolata delle 16:00 alla visita del Presepe, aperto dalle 17:00 alle 19:00.",
+      "Per Tombolate e Presepe: Pro Loco Portoscuso, +39 0781 509504."
+    ],
+    "visitorTipsEn": [
+      "Sala Corpus and Museo del Mare are about 100 metres apart, so the 16:00 Tombola is easy to combine with the Nativity scene (17:00–19:00).",
+      "For the Tombola and the Nativity scene: Pro Loco Portoscuso, +39 0781 509504."
     ],
     "externalUrl": "https://www.facebook.com/portoscusoinfesta",
     "externalLabel": "Aggiornamenti su Facebook ↗",
@@ -259,88 +267,6 @@
     ],
     "externalLabel": "Prenota su Ticket Tailor ↗",
     "externalLabelEn": "Book on Ticket Tailor ↗"
-  },
-  {
-    "id": "programma-natalizio-proloco-2026-2027",
-    "slug": "programma-natalizio-pro-loco",
-    "title": "Programma Natalizio — Tombolate e Presepe Tradizionale",
-    "titleEn": "Christmas Programme — Community Bingo & Traditional Nativity",
-    "categoryIt": "Rassegna Natalizia",
-    "categoryEn": "Christmas Season",
-    "dateStatus": "confirmed",
-    "startDate": "2026-12-08",
-    "endDate": "2027-01-06",
-    "startTime": "16:00",
-    "endTime": "19:00",
-    "location": "Sala Corpus (Tonnara Su Pranu) & Museo del Mare (Via Torre)",
-    "address": "Piazza Santa Maria d'Itria / Via Torre, 09010 Portoscuso (SU)",
-    "lat": 39.2037395,
-    "lon": 8.3777939,
-    "imageKey": "cover-programma-natalizio",
-    "sourceEntity": "Pro Loco Portoscuso · Comune di Portoscuso",
-    "organizerContact": "Pro Loco Portoscuso · +39 0781 509504",
-    "costIt": "Aperto a grandi e piccoli",
-    "costEn": "Open to families & visitors",
-    "summaryIt": "Rassegna natalizia della Pro Loco di Portoscuso (8 dicembre – 6 gennaio): Tombolate con ricchi premi l'8 dicembre, il 27 dicembre e il 6 gennaio con la Befana alla Sala Corpus, più il Presepe tradizionale al Museo del Mare.",
-    "summaryEn": "Pro Loco Portoscuso Christmas season (8 Dec – 6 Jan): festive Tombola afternoons on 8 Dec, 27 Dec and Epiphany 6 Jan at Sala Corpus, plus the traditional Portoscuso Nativity at the Sea Museum.",
-    "detailsIt": [
-      "Dall'8 dicembre 2026 al 6 gennaio 2027 la Pro Loco di Portoscuso (UNPLI) con il patrocinio del Comune anima le festività con un'unica rassegna pensata per famiglie, residenti e visitatori.",
-      "Tutti gli appuntamenti si svolgono a pochi passi l'uno dall'altro tra la Sala Corpus dell'Antica Tonnara Su Pranu e il Museo del Mare in Via Torre."
-    ],
-    "detailsEn": [
-      "From 8 December 2026 to 6 January 2027, Pro Loco Portoscuso with the Municipality hosts a festive programme for families, residents and winter guests.",
-      "All events take place within a two-minute walk between Sala Corpus inside Tonnara Su Pranu and Museo del Mare on Via Torre."
-    ],
-    "schedule": [
-      {
-        "dayIt": "Martedì 8 Dicembre 2026",
-        "dayEn": "Tuesday 8 December 2026",
-        "time": "16:00",
-        "titleIt": "Tombolata — Ricchi premi e intrattenimento per grandi e piccoli",
-        "titleEn": "Immaculate Conception Tombola for all ages",
-        "descriptionIt": "Pomeriggio di festa e gioco presso la Sala Corpus (Antica Tonnara Su Pranu).",
-        "descriptionEn": "Prizes and family entertainment at Sala Corpus (Tonnara Su Pranu).",
-        "date": "2026-12-08"
-      },
-      {
-        "dayIt": "Domenica 27 Dicembre 2026",
-        "dayEn": "Sunday 27 December 2026",
-        "time": "16:00",
-        "titleIt": "Tombolata — Ricchi premi e intrattenimento per grandi e piccoli",
-        "titleEn": "Christmas Tombola for all ages",
-        "descriptionIt": "Secondo appuntamento natalizio con premi e intrattenimento presso la Sala Corpus.",
-        "descriptionEn": "Second festive afternoon session with prizes at Sala Corpus.",
-        "date": "2026-12-27"
-      },
-      {
-        "dayIt": "Mercoledì 6 Gennaio 2027",
-        "dayEn": "Wednesday 6 January 2027",
-        "time": "16:00",
-        "titleIt": "Tombolata con la Befana",
-        "titleEn": "Epiphany Tombola with La Befana",
-        "descriptionIt": "Pomeriggio conclusivo delle festività con la Befana presso la Sala Corpus.",
-        "descriptionEn": "Closing Epiphany afternoon with La Befana at Sala Corpus.",
-        "date": "2027-01-06"
-      },
-      {
-        "dayIt": "Tutti i sabati, domeniche e festivi (8 Dic – 6 Gen)",
-        "dayEn": "Every Saturday, Sunday & public holiday (8 Dec – 6 Jan)",
-        "time": "17:00 – 19:00",
-        "titleIt": "Il Presepe della tradizione popolare di Portoscuso",
-        "titleEn": "Traditional Folk Nativity of Portoscuso",
-        "descriptionIt": "Visitabile presso il Museo del Mare, Via Torre (sede Pro Loco Portoscuso — GPS 39.20429° N, 8.37780° E).",
-        "descriptionEn": "Open to visitors at Museo del Mare, Via Torre (Pro Loco Portoscuso — GPS 39.20429° N, 8.37780° E)."
-      }
-    ],
-    "visitorTipsIt": [
-      "Sala Corpus (Tonnara Su Pranu) e Museo del Mare (Via Torre) distano circa 100 metri: puoi abbinare la Tombolata delle 16:00 alla visita del Presepe aperto dalle 17:00 alle 19:00.",
-      "Per informazioni dirette: Pro Loco Portoscuso 0781 509504."
-    ],
-    "visitorTipsEn": [
-      "Sala Corpus and Museo del Mare are 100 metres apart — easy to combine the 16:00 Tombola with the Nativity exhibition (17:00–19:00).",
-      "For information call Pro Loco Portoscuso: +39 0781 509504."
-    ],
-    "recurring": true
   },
   {
     "id": "carnevale-portoscuso-2027",

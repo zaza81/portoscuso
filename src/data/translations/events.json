@@ -1,42 +1,5 @@
 {
   "de": {
-    "programma-natalizio-proloco-2026-2027": {
-      "title": "Weihnachtsprogramm: Tombola und Krippe",
-      "category": "Weihnachtszeit",
-      "summary": "Weihnachten mit der Pro Loco Portoscuso (8. Dezember bis 6. Januar): Tombola-Nachmittage am 8. und 27. Dezember sowie am Dreikönigstag in der Sala Corpus, dazu die traditionelle Krippe im Museo del Mare.",
-      "details": [
-        "Vom 8. Dezember 2026 bis 6. Januar 2027 lädt die Pro Loco Portoscuso gemeinsam mit der Gemeinde Familien, Einheimische und Wintergäste zum Weihnachtsprogramm ein.",
-        "Alle Termine finden nur zwei Gehminuten voneinander entfernt statt: in der Sala Corpus der Tonnara Su Pranu und im Museo del Mare in der Via Torre."
-      ],
-      "cost": "Offen für Groß und Klein",
-      "visitorTips": [
-        "Sala Corpus und Museo del Mare liegen 100 Meter auseinander. Die Tombola um 16:00 Uhr lässt sich gut mit der Krippe (17:00–19:00 Uhr) verbinden.",
-        "Die Tombola ist das italienische Weihnachts-Bingo: Die Zahlen werden auf Italienisch ausgerufen, mitspielen kann jeder.",
-        "Auskunft gibt die Pro Loco Portoscuso: +39 0781 509504."
-      ],
-      "schedule": [
-        {
-          "day": "Dienstag, 8. Dezember 2026",
-          "title": "Tombola zu Mariä Empfängnis für Groß und Klein",
-          "description": "Preise und Unterhaltung in der Sala Corpus (Tonnara Su Pranu)."
-        },
-        {
-          "day": "Sonntag, 27. Dezember 2026",
-          "title": "Weihnachtstombola für Groß und Klein",
-          "description": "Zweiter Spielenachmittag mit Preisen in der Sala Corpus."
-        },
-        {
-          "day": "Mittwoch, 6. Januar 2027",
-          "title": "Dreikönigstombola mit der Befana",
-          "description": "Abschluss der Festtage mit der Befana, der italienischen Dreikönigshexe, in der Sala Corpus."
-        },
-        {
-          "day": "Samstags, sonntags und an Feiertagen (8. Dez. – 6. Jan.)",
-          "title": "Traditionelle Krippe von Portoscuso",
-          "description": "Zu sehen im Museo del Mare, Via Torre (Sitz der Pro Loco; GPS 39.20429° N, 8.37780° O)."
-        }
-      ]
-    },
     "carnevale-portoscuso-2027": {
       "title": "Karneval mit Apixedda-Umzug und Is Mustayonis",
       "category": "Karneval & Brauchtum",
@@ -319,6 +282,11 @@
         "Verschoben, neue Termine stehen noch nicht fest: das Konzert der OMA Big Band (geplant am 19. Dezember) und Best Christmas für Kinder (geplant am 22. Dezember)."
       ],
       "externalLabel": "Aktuelles auf Facebook ↗",
+      "visitorTips": [
+        "Sala Corpus und Museo del Mare liegen 100 Meter auseinander. Die Tombola um 16:00 Uhr lässt sich gut mit der Krippe (17:00–19:00 Uhr) verbinden.",
+        "Die Tombola ist das italienische Weihnachts-Bingo: Die Zahlen werden auf Italienisch ausgerufen, mitspielen kann jeder.",
+        "Auskunft zu Tombola und Krippe gibt die Pro Loco Portoscuso: +39 0781 509504."
+      ],
       "schedule": [
         {
           "day": "Samstag, 26. Dezember 2026",
@@ -371,9 +339,9 @@
           "description": "Präsentiert von AUSER, Sala Corpus."
         },
         {
-          "day": "Samstags, sonntags und an Feiertagen",
+          "day": "Samstags, sonntags und an Feiertagen bis zum 6. Januar",
           "title": "Traditionelle Krippe",
-          "description": "Museo del Mare, Via Torre."
+          "description": "Veranstaltet von der Pro Loco, Museo del Mare, Via Torre."
         }
       ]
     },
@@ -420,43 +388,6 @@
     }
   },
   "fr": {
-    "programma-natalizio-proloco-2026-2027": {
-      "title": "Programme de Noël : loto et crèche traditionnelle",
-      "category": "Fêtes de Noël",
-      "summary": "Noël avec la Pro Loco de Portoscuso (8 décembre – 6 janvier) : après-midis de loto les 8 et 27 décembre et à l’Épiphanie dans la Sala Corpus, et crèche traditionnelle au Museo del Mare.",
-      "details": [
-        "Du 8 décembre 2026 au 6 janvier 2027, la Pro Loco et la commune invitent familles, habitants et visiteurs d’hiver à un programme de fête.",
-        "Tout se passe à deux minutes de marche, entre la Sala Corpus de la Tonnara Su Pranu et le Museo del Mare, Via Torre."
-      ],
-      "cost": "Ouvert aux petits et aux grands",
-      "visitorTips": [
-        "La Sala Corpus et le Museo del Mare sont à 100 mètres l’un de l’autre : le loto de 16h00 se combine facilement avec la crèche (17h00–19h00).",
-        "La tombola est le loto de Noël italien : les numéros sont annoncés en italien, mais tout le monde peut jouer.",
-        "Renseignements auprès de la Pro Loco : +39 0781 509504."
-      ],
-      "schedule": [
-        {
-          "day": "Mardi 8 décembre 2026",
-          "title": "Loto de l’Immaculée Conception pour petits et grands",
-          "description": "Lots et animation dans la Sala Corpus (Tonnara Su Pranu)."
-        },
-        {
-          "day": "Dimanche 27 décembre 2026",
-          "title": "Loto de Noël pour petits et grands",
-          "description": "Deuxième après-midi de jeu avec des lots dans la Sala Corpus."
-        },
-        {
-          "day": "Mercredi 6 janvier 2027",
-          "title": "Loto de l’Épiphanie avec la Befana",
-          "description": "Clôture des fêtes avec la Befana, la sorcière italienne de l’Épiphanie, dans la Sala Corpus."
-        },
-        {
-          "day": "Samedis, dimanches et jours fériés (8 déc. – 6 janv.)",
-          "title": "Crèche traditionnelle de Portoscuso",
-          "description": "À voir au Museo del Mare, Via Torre (siège de la Pro Loco ; GPS 39.20429° N, 8.37780° E)."
-        }
-      ]
-    },
     "carnevale-portoscuso-2027": {
       "title": "Carnaval, défilé des Apixedda et Is Mustayonis",
       "category": "Carnaval & traditions",
@@ -739,6 +670,11 @@
         "Reportés à une date ultérieure : le concert de l’OMA Big Band (prévu le 19 décembre) et Best Christmas pour les enfants (prévu le 22 décembre)."
       ],
       "externalLabel": "Actualités sur Facebook ↗",
+      "visitorTips": [
+        "La Sala Corpus et le Museo del Mare sont à 100 mètres l’un de l’autre : le loto de 16h00 se combine facilement avec la crèche (17h00–19h00).",
+        "La tombola est le loto de Noël italien : les numéros sont annoncés en italien, mais tout le monde peut jouer.",
+        "Pour le loto et la crèche : Pro Loco de Portoscuso, +39 0781 509504."
+      ],
       "schedule": [
         {
           "day": "Samedi 26 décembre 2026",
@@ -791,9 +727,9 @@
           "description": "Présentée par l’AUSER, Sala Corpus."
         },
         {
-          "day": "Samedis, dimanches et jours fériés",
+          "day": "Samedis, dimanches et jours fériés jusqu’au 6 janvier",
           "title": "Crèche traditionnelle",
-          "description": "Museo del Mare, Via Torre."
+          "description": "Organisée par la Pro Loco, Museo del Mare, Via Torre."
         }
       ]
     },
