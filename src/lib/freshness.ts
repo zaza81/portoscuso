@@ -22,6 +22,16 @@ export interface EventAttachment {
   size?: string;
 }
 
+/** Short clip from the organizer, hosted on this site without its audio track (music rights). */
+export interface EventVideo {
+  url: string;
+  poster: string;
+  width: number;
+  height: number;
+  credit: string;
+  sourceUrl: string;
+}
+
 export interface EventRecord {
   id: string;
   slug: string;
@@ -45,6 +55,7 @@ export interface EventRecord {
   lon?: number;
   imageKey?: string;
   posterKey?: string;           // Only used when poster matches the current edition (never show stale-date posters for TBC editions)
+  video?: EventVideo;
   sourceEntity: string;
   organizerContact?: string;
   bookingEmail?: string;

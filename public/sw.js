@@ -89,6 +89,8 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   if (url.pathname.startsWith(`${BASE}/admin/`)) return;
+  // Videos are read in ranges, which the cache cannot store
+  if (url.pathname.startsWith(`${BASE}/video/`)) return;
 
   // Cache-first ONLY for immutable content-hashed build assets and static app icons
   if (url.pathname.startsWith(`${BASE}/_astro/`) || url.pathname.startsWith(`${BASE}/icons/`)) {

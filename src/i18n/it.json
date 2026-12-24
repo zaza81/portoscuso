@@ -73,6 +73,8 @@
   "events.bookEmail": "Prenota via email",
   "events.section.program": "Programma, orari e tappe",
   "events.section.tips": "Informazioni pratiche per i visitatori",
+  "events.section.video": "Video",
+  "events.video.silent": "Video di presentazione, senza audio.",
   "events.section.poster": "Locandina ufficiale e allegati",
   "events.downloadAttachment": "Scarica",
   "events.status.tbd": "Date 2027 da confermare",

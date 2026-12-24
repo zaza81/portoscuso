@@ -73,6 +73,8 @@
   "events.bookEmail": "Book by email",
   "events.section.program": "Schedule, hours & stops",
   "events.section.tips": "Practical tips for visitors",
+  "events.section.video": "Video",
+  "events.video.silent": "Promotional video, without sound.",
   "events.section.poster": "Official poster & downloads",
   "events.downloadAttachment": "Download",
   "events.status.tbd": "2027 dates TBC",
