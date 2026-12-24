@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { CONTACT_EMAIL, mailtoHref } from '../lib/contact';
 import { LOCALES, resolveSectionKey, sectionPath, switchLocalePath, t } from './index';
 
 describe('extensible i18n routing (INV-8)', () => {
@@ -26,6 +27,10 @@ describe('extensible i18n routing (INV-8)', () => {
     expect(t('it', 'nav.events')).toBe('Eventi');
     expect(t('en', 'nav.primaryLabel')).toBe('Primary navigation');
     expect(t('it', 'nav.primaryLabel')).toBe('Navigazione principale');
-    expect(t('en', 'submitEvent.err.dateOrder')).not.toBe(t('it', 'submitEvent.err.dateOrder'));
+  });
+
+  it('gives the public address in the contact text of every language', () => {
+    for (const { code } of LOCALES) expect(t(code, 'about.contact.body')).toContain(CONTACT_EMAIL);
+    expect(mailtoHref('A & B', 'x: \ny: ')).toBe(`mailto:${CONTACT_EMAIL}?subject=A%20%26%20B&body=x%3A%20%0D%0Ay%3A%20`);
   });
 });

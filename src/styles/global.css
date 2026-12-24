@@ -514,36 +514,6 @@ h3 {
   }
   .filter-btn { flex-shrink: 0; }
 }
-.form-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--space-4);
-}
-@media (min-width: 640px) {
-  .form-grid.two-col { grid-template-columns: 1fr 1fr; }
-}
-.field {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-.field label {
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.11em;
-  text-transform: uppercase;
-  color: var(--color-ink-stone-dark);
-}
-.field input, .field textarea {
-  padding: 10px 12px;
-  border: 1px solid var(--color-border-stone-strong);
-  border-radius: var(--radius-sm);
-  background: var(--color-surface-ivory);
-  font-family: var(--font-sans);
-  font-size: 0.95rem;
-  color: var(--color-ink-sea);
-}
-.field textarea { min-height: 92px; resize: vertical; }
 .filter-btn {
   background: var(--color-surface-ivory);
   border: 1px solid var(--color-border-stone-strong);
@@ -1179,3 +1149,5 @@ h3 {
     .card-actions { margin-top: 0; align-content: flex-start; }
   }
 }
+
+.contact-email { display: inline-flex; align-items: center; min-height: 44px; font-size: 1.15rem; font-weight: 600; overflow-wrap: anywhere; }
