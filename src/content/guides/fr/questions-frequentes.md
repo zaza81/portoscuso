@@ -19,7 +19,7 @@ Les ferries Delcomar pour Carloforte partent tous les jours du port de **Portove
 Le dernier départ de Carloforte pour Portovesme est à **21:10**, tous les jours, selon les horaires valables jusqu'au 30 juin 2027. Par mer agitée, les traversées peuvent être annulées ou déplacées à Calasetta : consultez la [page de Delcomar](https://delcomar.it/carloforte-portovesme/) le jour même.
 
 ### Combien coûte le ferry pour Carloforte ?
-Un adulte paie **5,00 €** l'aller simple en hiver et **5,40 €** en été. Une voiture jusqu'à 4 mètres coûte **12,80 €** en hiver et **13,20 €** en été, et les passagers paient à part. Carloforte demande aussi une taxe de débarquement de 1,50 à 5,00 € par personne, selon le mois. Les prix viennent de la liste Delcomar du 1er janvier 2024, la plus récente trouvée en décembre 2026 : vérifiez les [tarifs officiels](https://delcomar.it/tariffe-carloforte-portovesme/).
+Un adulte paie **5,00 €** l'aller simple en hiver et **5,40 €** en été. Une voiture jusqu'à 4 mètres coûte **12,80 €** en hiver et **13,20 €** en été, et les passagers paient à part. Carloforte demande aussi une taxe de débarquement de 1,50 à 5,00 € par personne, selon le mois. Les prix viennent de la liste Delcomar en vigueur depuis le 1er juillet 2025, vérifiée en décembre 2026 : vérifiez les [tarifs officiels](https://delcomar.it/tariffe-carloforte-portovesme/).
 
 ### Comment aller à Portoscuso depuis l'aéroport de Cagliari ?
 En voiture, il y a environ **78 km**, soit entre 1 h 15 et 1 h 25. En transports en commun, prenez le train jusqu'à **Carbonia Serbariu**, puis le bus ARST **821** pour Portoscuso : comptez 2 à 3 heures selon les correspondances. Les bus sont rares le dimanche et les jours fériés. [Comment venir](/fr/informations/comment-venir/).

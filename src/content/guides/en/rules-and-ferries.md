@@ -32,15 +32,15 @@ order: 4
 | Child aged 4–11 | 4.20 / 4.30 | 8.00 / 8.40 |
 | Car up to 4 m | 12.80 / 13.20 | 25.50 / 26.20 |
 | Car over 4 m | 14.80 / 15.30 | 29.50 / 30.50 |
-| Motorbike up to 250 cc | — | 11.40 |
+| Motorbike up to 250 cc | 5.80 | 11.40 |
 | Motorbike over 250 cc | 7.50 | 14.90 |
 | Bicycle | 2.20 | 4.00 |
 
 - **People and vehicles are charged separately:** two adults with a car up to 4 metres pay €22.80 each way in winter.
-- **Weekend return fare:** adult €8.70, child €7.50, car up to 4 m €23.00, car over 4 m €26.00. Valid from Friday 14:00 to Sunday 23:59, except in July and August.
+- **Weekend return fare:** adult €8.70, child €7.50, car up to 4 m €23.00, car over 4 m €26.00, motorbike up to 250 cc €10.50, motorbike over 250 cc €13.00, bicycle €3.50. Valid from Friday 14:00 to Sunday 23:59, except in July and August.
 - **Carloforte landing fee, per person:** €1.50 from November to March; €2.50 in April, May and October; €4.00 in June, July and September; €5.00 in August. Children up to 6 are among those exempt ([full list, in Italian](https://www.comune.carloforte.su.it/it/page/contributo-di-sbarco)).
 
-*Delcomar price list in force since 1 January 2024, the latest we found as of 23 December 2026. Check the [official fares](https://delcomar.it/tariffe-carloforte-portovesme/) before you travel.*
+*Delcomar price list, November 2026 edition, with fares in force since 1 July 2025, checked on 23 December 2026. Check the [official fares](https://delcomar.it/tariffe-carloforte-portovesme/) before you travel.*
 
 - **Current times:** [official Delcomar page](https://delcomar.it/carloforte-portovesme/). Always check on the day: in rough seas, sailings can be cancelled or diverted to Calasetta.
 - **Tickets:** [online](https://booking.delcomar.it/) or at the Portovesme terminal.

@@ -19,7 +19,7 @@ I traghetti Delcomar per Carloforte partono dal porto di **Portovesme**, accanto
 L'ultima corsa da Carloforte per Portovesme parte alle **21:10**, tutti i giorni, con l'orario valido fino al 30 giugno 2027. Con mare agitato le corse possono essere cancellate o spostate su Calasetta: controlla la [pagina di Delcomar](https://delcomar.it/carloforte-portovesme/) il giorno stesso.
 
 ### Quanto costa il traghetto per Carloforte?
-Un adulto paga **5,00 €** a tratta in inverno e **5,40 €** in estate. Un'auto fino a 4 metri costa **12,80 €** in inverno e **13,20 €** in estate, e i passeggeri si pagano a parte. A Carloforte si aggiunge un contributo di sbarco da 1,50 a 5,00 € a persona, secondo il mese. I prezzi vengono dal listino Delcomar del 1 gennaio 2024, il più recente trovato a dicembre 2026: verifica le [tariffe ufficiali](https://delcomar.it/tariffe-carloforte-portovesme/).
+Un adulto paga **5,00 €** a tratta in inverno e **5,40 €** in estate. Un'auto fino a 4 metri costa **12,80 €** in inverno e **13,20 €** in estate, e i passeggeri si pagano a parte. A Carloforte si aggiunge un contributo di sbarco da 1,50 a 5,00 € a persona, secondo il mese. I prezzi vengono dal listino Delcomar in vigore dal 1 luglio 2025, controllato a dicembre 2026: verifica le [tariffe ufficiali](https://delcomar.it/tariffe-carloforte-portovesme/).
 
 ### Come si arriva a Portoscuso dall'aeroporto di Cagliari?
 In auto sono circa **78 km**, tra 1 ora e 15 e 1 ora e 25 minuti. Con i mezzi pubblici si prende il treno fino a **Carbonia Serbariu** e poi l'autobus ARST **821** per Portoscuso: servono da 2 a 3 ore, secondo le coincidenze. La domenica e nei festivi gli autobus sono pochi. [Come arrivare](/it/informazioni/come-arrivare/).
