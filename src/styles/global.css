@@ -853,9 +853,11 @@ h3 {
 }
 /* Posters carry text: never crop them */
 .detail-figure.detail-figure-graphic img {
-  aspect-ratio: auto;
+  width: auto;
+  max-width: 100%;
   height: auto;
-  max-height: none;
+  max-height: 1000px;
+  margin: 0 auto;
 }
 .event-video {
   width: 100%;
