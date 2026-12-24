@@ -10,7 +10,7 @@
       ],
       "cost": "Offen für Groß und Klein",
       "visitorTips": [
-        "Sala Corpus und Museo del Mare liegen 100 Meter auseinander. Die Tombola um 16:00 Uhr lässt sich gut mit der Krippe (17:00–19:30 Uhr) verbinden.",
+        "Sala Corpus und Museo del Mare liegen 100 Meter auseinander. Die Tombola um 16:00 Uhr lässt sich gut mit der Krippe (17:00–19:00 Uhr) verbinden.",
         "Die Tombola ist das italienische Weihnachts-Bingo: Die Zahlen werden auf Italienisch ausgerufen, mitspielen kann jeder.",
         "Auskunft gibt die Pro Loco Portoscuso: +39 0781 509504."
       ],
@@ -308,6 +308,115 @@
       "cost": "Essen und Getränke vor Ort",
       "expectedPeriod": "31. Oktober 2027",
       "recurringNote": "Herbstabend · Kulturverein CREW"
+    },
+    "portoscuso-in-festa-natale-2026": {
+      "title": "Portoscuso in Festa — Weihnachten 2026",
+      "category": "Weihnachtszeit",
+      "summary": "Das Weihnachtsprogramm der Gemeinde: Konzerte, Gospel, Tango, Theater, Tombola und Führungen bis zum 9. Januar 2027.",
+      "details": [
+        "Die meisten Abendveranstaltungen finden in der Sala Corpus der Tonnara Su Pranu statt. Das Konzert der Gemelli Diversi ist im Freien auf dem Lungomare Cristoforo Colombo.",
+        "Seit dem 19. Dezember zeigt der Verein Sa Fabbrica eine kleine Krippe in den Gebäuden der Tonnara und handgefertigte Keramik auf der Piazza Giovanni XXIII.",
+        "Verschoben, neue Termine stehen noch nicht fest: das Konzert der OMA Big Band (geplant am 19. Dezember) und Best Christmas für Kinder (geplant am 22. Dezember)."
+      ],
+      "externalLabel": "Aktuelles auf Facebook ↗",
+      "schedule": [
+        {
+          "day": "Samstag, 26. Dezember 2026",
+          "title": "Konzert zum Stephanstag",
+          "description": "Chor Musica Insieme unter der Leitung von Davide Gallia. Sala Fratelli Fois."
+        },
+        {
+          "day": "Sonntag, 27. Dezember 2026",
+          "title": "Wanderung Punta Maiorchina – Monte Dolorosu",
+          "description": "Mit Wanderführung und Archäologe. Anmeldung erforderlich."
+        },
+        {
+          "day": "Sonntag, 27. Dezember 2026",
+          "title": "Weihnachtstombola",
+          "description": "Veranstaltet von der Pro Loco, Sala Corpus."
+        },
+        {
+          "day": "Sonntag, 27. Dezember 2026",
+          "title": "Führung durch den Spanischen Turm",
+          "description": "Sonderöffnung, Treffpunkt Piazza Giovanni XXIII. Anmeldung erforderlich."
+        },
+        {
+          "day": "Sonntag, 27. Dezember 2026",
+          "title": "Gemelli Diversi live",
+          "description": "Mit Sandro Murru, lokalen DJs und Feuerwerk. Lungomare Cristoforo Colombo, Eintritt frei."
+        },
+        {
+          "day": "Montag, 28. Dezember 2026",
+          "title": "Konzert Gospel Explosion",
+          "description": "Abundant Life Singers, Sala Corpus."
+        },
+        {
+          "day": "Dienstag, 29. Dezember 2026",
+          "title": "Tango-Show & Milonga",
+          "description": "Tango entre Islas, Sala Corpus."
+        },
+        {
+          "day": "Mittwoch, 30. Dezember 2026",
+          "title": "Konzert der Zirichiltaggia",
+          "description": "Hommage an Fabrizio De André und Einweihung des Ortsteilbüros mit der Fotoausstellung „Paringianu“. Der genaue Ort steht nicht im Programm."
+        },
+        {
+          "day": "Mittwoch, 6. Januar 2027",
+          "title": "Dreikönigstombola mit der Befana",
+          "description": "Veranstaltet von der Pro Loco, Sala Corpus."
+        },
+        {
+          "day": "Samstag, 9. Januar 2027",
+          "title": "Theaterkomödie „Sa Forteleza“",
+          "description": "Präsentiert von AUSER, Sala Corpus."
+        },
+        {
+          "day": "Samstags, sonntags und an Feiertagen",
+          "title": "Traditionelle Krippe",
+          "description": "Museo del Mare, Via Torre."
+        }
+      ]
+    },
+    "gemelli-diversi-portoscuso-2026": {
+      "title": "Gemelli Diversi und Sandro Murru DJ-Show",
+      "category": "Konzert",
+      "cost": "Eintritt frei",
+      "summary": "Die italienische Band Gemelli Diversi live an der Uferpromenade von Portoscuso, dazu die Sandro Murru DJ-Show mit Hits der 80er, 90er und 2000er und ein Feuerwerk.",
+      "details": [
+        "Weihnachtskonzert im Freien direkt am Meer, Teil des Programms Portoscuso in Festa — Weihnachten 2026.",
+        "Neben Gemelli Diversi treten Sandro Murru und lokale DJs auf."
+      ],
+      "externalLabel": "Veranstaltung auf Facebook ↗"
+    },
+    "escursione-punta-maiorchina-2026": {
+      "title": "Wanderung Punta Maiorchina – Monte Dolorosu",
+      "category": "Geführte Wanderung",
+      "bookingNote": "Anmeldung über Ticket Tailor erforderlich, 25 Plätze",
+      "summary": "Auf den Spuren einer fernen Vergangenheit: von der Nuraghe Punta Maiorchina Richtung Monte Dolorosu, begleitet von Wanderführung und Archäologe.",
+      "details": [
+        "Nach dem Besuch der Nuraghe Punta Maiorchina geht es auf dem Cammino di Santa Barbara Richtung Monte Dolorosu.",
+        "Etwa 6 km hin und zurück, leicht bis mittelschwer und fast eben. Gewandert wird ungefähr von 9:30 bis 15:30 Uhr."
+      ],
+      "visitorTips": [
+        "Treffpunkt ist um 9:00 Uhr in Pranu de is piccinus. Den Standort auf Google Maps erhalten Sie nach der Anmeldung.",
+        "Nötig sind Wanderschuhe, Kleidung in Schichten, mindestens 1,5 Liter Wasser und Verpflegung.",
+        "Bringen Sie die Buchungsbestätigung mit, gedruckt oder auf dem Handy."
+      ],
+      "externalLabel": "Auf Ticket Tailor buchen ↗"
+    },
+    "visita-torre-spagnola-dicembre-2026": {
+      "title": "Führung durch den Spanischen Turm",
+      "category": "Führung",
+      "bookingNote": "Anmeldung über Ticket Tailor erforderlich",
+      "summary": "Sonderöffnung des Spanischen Turms nach Renovierungsarbeiten, mit einer etwa einstündigen Führung.",
+      "details": [
+        "Eine Gelegenheit, eines der historischen Wahrzeichen von Portoscuso von innen zu sehen und seine Geschichte kennenzulernen."
+      ],
+      "visitorTips": [
+        "Treffpunkt ist um 16:30 Uhr auf der Piazza Giovanni XXIII.",
+        "Zeigen Sie vor Beginn der Führung Ihre Buchungsbestätigung vor."
+      ],
+      "externalLabel": "Auf Ticket Tailor buchen ↗"
     }
   },
   "fr": {
@@ -321,7 +430,7 @@
       ],
       "cost": "Ouvert aux petits et aux grands",
       "visitorTips": [
-        "La Sala Corpus et le Museo del Mare sont à 100 mètres l’un de l’autre : le loto de 16h00 se combine facilement avec la crèche (17h00–19h30).",
+        "La Sala Corpus et le Museo del Mare sont à 100 mètres l’un de l’autre : le loto de 16h00 se combine facilement avec la crèche (17h00–19h00).",
         "La tombola est le loto de Noël italien : les numéros sont annoncés en italien, mais tout le monde peut jouer.",
         "Renseignements auprès de la Pro Loco : +39 0781 509504."
       ],
@@ -619,6 +728,115 @@
       "cost": "Restauration et boissons sur place",
       "expectedPeriod": "31 octobre 2027",
       "recurringNote": "Soirée d’automne · association culturelle CREW"
+    },
+    "portoscuso-in-festa-natale-2026": {
+      "title": "Portoscuso in Festa — Noël 2026",
+      "category": "Fêtes de Noël",
+      "summary": "Le programme de Noël de la commune : concerts, gospel, tango, théâtre, lotos et visites guidées jusqu’au 9 janvier 2027.",
+      "details": [
+        "La plupart des soirées ont lieu dans la Sala Corpus de la Tonnara Su Pranu. Le concert des Gemelli Diversi se tient en plein air sur le Lungomare Cristoforo Colombo.",
+        "Depuis le 19 décembre, l’association Sa Fabbrica présente une petite crèche dans les bâtiments de la Tonnara et des céramiques artisanales Piazza Giovanni XXIII.",
+        "Reportés à une date ultérieure : le concert de l’OMA Big Band (prévu le 19 décembre) et Best Christmas pour les enfants (prévu le 22 décembre)."
+      ],
+      "externalLabel": "Actualités sur Facebook ↗",
+      "schedule": [
+        {
+          "day": "Samedi 26 décembre 2026",
+          "title": "Concert de la Saint-Étienne",
+          "description": "Chœur Musica Insieme, dirigé par Davide Gallia. Sala Fratelli Fois."
+        },
+        {
+          "day": "Dimanche 27 décembre 2026",
+          "title": "Randonnée Punta Maiorchina – Monte Dolorosu",
+          "description": "Avec un guide de randonnée et un archéologue. Réservation obligatoire."
+        },
+        {
+          "day": "Dimanche 27 décembre 2026",
+          "title": "Loto de Noël",
+          "description": "Organisé par la Pro Loco, Sala Corpus."
+        },
+        {
+          "day": "Dimanche 27 décembre 2026",
+          "title": "Visite guidée de la Tour espagnole",
+          "description": "Ouverture exceptionnelle, rendez-vous Piazza Giovanni XXIII. Réservation obligatoire."
+        },
+        {
+          "day": "Dimanche 27 décembre 2026",
+          "title": "Gemelli Diversi en concert",
+          "description": "Avec Sandro Murru, des DJ locaux et un feu d’artifice. Lungomare Cristoforo Colombo, entrée gratuite."
+        },
+        {
+          "day": "Lundi 28 décembre 2026",
+          "title": "Concert Gospel Explosion",
+          "description": "Abundant Life Singers, Sala Corpus."
+        },
+        {
+          "day": "Mardi 29 décembre 2026",
+          "title": "Tango Show & Milonga",
+          "description": "Tango entre Islas, Sala Corpus."
+        },
+        {
+          "day": "Mercredi 30 décembre 2026",
+          "title": "Concert des Zirichiltaggia",
+          "description": "Hommage à Fabrizio De André et inauguration de la maison de quartier avec l’exposition photo « Paringianu ». Le programme n’indique pas le lieu exact."
+        },
+        {
+          "day": "Mercredi 6 janvier 2027",
+          "title": "Loto de l’Épiphanie avec la Befana",
+          "description": "Organisé par la Pro Loco, Sala Corpus."
+        },
+        {
+          "day": "Samedi 9 janvier 2027",
+          "title": "Comédie « Sa Forteleza »",
+          "description": "Présentée par l’AUSER, Sala Corpus."
+        },
+        {
+          "day": "Samedis, dimanches et jours fériés",
+          "title": "Crèche traditionnelle",
+          "description": "Museo del Mare, Via Torre."
+        }
+      ]
+    },
+    "gemelli-diversi-portoscuso-2026": {
+      "title": "Gemelli Diversi et Sandro Murru DJ Show",
+      "category": "Concert",
+      "cost": "Entrée gratuite",
+      "summary": "Le groupe italien Gemelli Diversi en concert sur le front de mer de Portoscuso, avec le Sandro Murru DJ Show, les tubes des années 80, 90 et 2000 et un feu d’artifice.",
+      "details": [
+        "Concert de Noël en plein air, face à la mer, au programme de Portoscuso in Festa — Noël 2026.",
+        "Sandro Murru et des DJ locaux partagent la scène avec Gemelli Diversi."
+      ],
+      "externalLabel": "Événement sur Facebook ↗"
+    },
+    "escursione-punta-maiorchina-2026": {
+      "title": "Randonnée Punta Maiorchina – Monte Dolorosu",
+      "category": "Randonnée guidée",
+      "bookingNote": "Réservation obligatoire sur Ticket Tailor, 25 places",
+      "summary": "Sur les traces d’un lointain passé : du nuraghe Punta Maiorchina vers le Monte Dolorosu, avec un guide de randonnée et un archéologue.",
+      "details": [
+        "Après la visite du nuraghe Punta Maiorchina, on suit le Cammino di Santa Barbara en direction du Monte Dolorosu.",
+        "Environ 6 km aller-retour, niveau facile à moyen, presque sans dénivelé. La marche dure de 9h30 à 15h30 environ."
+      ],
+      "visitorTips": [
+        "Rendez-vous à 9h00 à Pranu de is piccinus : la position Google Maps est envoyée après l’inscription.",
+        "Prévoir des chaussures de randonnée, plusieurs couches de vêtements, au moins 1,5 litre d’eau et un pique-nique.",
+        "Emportez votre confirmation de réservation, imprimée ou sur téléphone."
+      ],
+      "externalLabel": "Réserver sur Ticket Tailor ↗"
+    },
+    "visita-torre-spagnola-dicembre-2026": {
+      "title": "Visite guidée de la Tour espagnole",
+      "category": "Visite guidée",
+      "bookingNote": "Réservation obligatoire sur Ticket Tailor",
+      "summary": "Ouverture exceptionnelle de la Tour espagnole après des travaux de rénovation, avec une visite guidée d’environ une heure.",
+      "details": [
+        "L’occasion d’entrer dans l’un des monuments emblématiques de Portoscuso et d’en découvrir l’histoire."
+      ],
+      "visitorTips": [
+        "Rendez-vous à 16h30 Piazza Giovanni XXIII.",
+        "Présentez votre confirmation de réservation avant le début de la visite."
+      ],
+      "externalLabel": "Réserver sur Ticket Tailor ↗"
     }
   }
 }

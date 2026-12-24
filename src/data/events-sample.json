@@ -1,5 +1,266 @@
 [
   {
+    "id": "portoscuso-in-festa-natale-2026",
+    "slug": "portoscuso-in-festa-natale-2026",
+    "title": "Portoscuso in Festa — Natale 2026",
+    "titleEn": "Portoscuso in Festa — Christmas 2026",
+    "categoryIt": "Rassegna Natalizia",
+    "categoryEn": "Christmas Season",
+    "dateStatus": "confirmed",
+    "startDate": "2026-12-15",
+    "endDate": "2027-01-09",
+    "location": "Sala Corpus (Tonnara Su Pranu), Lungomare C. Colombo e altri luoghi",
+    "address": "Piazza Santa Maria d'Itria, 09010 Portoscuso (SU)",
+    "lat": 39.2037395,
+    "lon": 8.3777939,
+    "imageKey": "tonnara-su-pranu",
+    "sourceEntity": "Portoscuso in Festa · Comune di Portoscuso",
+    "organizerContact": "Portoscuso in Festa · +39 0781 5111415",
+    "summaryIt": "Il cartellone natalizio del Comune: concerti, gospel, tango, teatro, tombolate e visite guidate fino al 9 gennaio 2027.",
+    "summaryEn": "The Municipality's Christmas programme: concerts, gospel, tango, theatre, tombola afternoons and guided visits until 9 January 2027.",
+    "detailsIt": [
+      "Quasi tutti gli appuntamenti serali si tengono nella Sala Corpus della Tonnara Su Pranu. Il concerto dei Gemelli Diversi è all'aperto sul Lungomare Cristoforo Colombo.",
+      "Dal 19 dicembre l'associazione Sa Fabbrica espone un piccolo presepe al caseggiato della Tonnara e lavori artigianali in ceramica in Piazza Giovanni XXIII.",
+      "Rinviati a data da destinarsi: il concerto della OMA Big Band (previsto il 19 dicembre) e Best Christmas per bambini (previsto il 22 dicembre)."
+    ],
+    "detailsEn": [
+      "Most evening events take place in Sala Corpus at Tonnara Su Pranu. The Gemelli Diversi concert is outdoors on Lungomare Cristoforo Colombo.",
+      "From 19 December the association Sa Fabbrica shows a small nativity scene in the Tonnara buildings and handmade ceramics in Piazza Giovanni XXIII.",
+      "Postponed, new dates to be announced: the OMA Big Band concert (planned for 19 December) and Best Christmas for children (planned for 22 December)."
+    ],
+    "schedule": [
+      {
+        "dayIt": "Sabato 26 Dicembre 2026",
+        "dayEn": "Saturday 26 December 2026",
+        "time": "19:00",
+        "titleIt": "Concerto di Santo Stefano",
+        "titleEn": "St Stephen's Day Concert",
+        "descriptionIt": "Coro Musica Insieme, diretto dal Maestro Davide Gallia. Sala Fratelli Fois.",
+        "descriptionEn": "Coro Musica Insieme choir, conducted by Davide Gallia. Sala Fratelli Fois.",
+        "date": "2026-12-26"
+      },
+      {
+        "dayIt": "Domenica 27 Dicembre 2026",
+        "dayEn": "Sunday 27 December 2026",
+        "time": "09:00",
+        "titleIt": "Escursione Punta Maiorchina – Monte Dolorosu",
+        "titleEn": "Guided walk: Punta Maiorchina – Monte Dolorosu",
+        "descriptionIt": "Con guida escursionistica e archeologo. Prenotazione obbligatoria.",
+        "descriptionEn": "With a hiking guide and an archaeologist. Booking required.",
+        "date": "2026-12-27"
+      },
+      {
+        "dayIt": "Domenica 27 Dicembre 2026",
+        "dayEn": "Sunday 27 December 2026",
+        "time": "16:00",
+        "titleIt": "Tombolata di Natale",
+        "titleEn": "Christmas Tombola",
+        "descriptionIt": "A cura della Pro Loco, Sala Corpus.",
+        "descriptionEn": "Hosted by Pro Loco at Sala Corpus.",
+        "date": "2026-12-27"
+      },
+      {
+        "dayIt": "Domenica 27 Dicembre 2026",
+        "dayEn": "Sunday 27 December 2026",
+        "time": "16:30",
+        "titleIt": "Visita guidata alla Torre Spagnola",
+        "titleEn": "Guided visit to the Spanish Tower",
+        "descriptionIt": "Apertura straordinaria, ritrovo in Piazza Giovanni XXIII. Prenotazione obbligatoria.",
+        "descriptionEn": "Special opening, meeting point Piazza Giovanni XXIII. Booking required.",
+        "date": "2026-12-27"
+      },
+      {
+        "dayIt": "Domenica 27 Dicembre 2026",
+        "dayEn": "Sunday 27 December 2026",
+        "time": "21:00",
+        "titleIt": "Gemelli Diversi in concerto",
+        "titleEn": "Gemelli Diversi in concert",
+        "descriptionIt": "Con Sandro Murru, DJ locali e spettacolo pirotecnico. Lungomare Cristoforo Colombo, ingresso gratuito.",
+        "descriptionEn": "With Sandro Murru, local DJs and fireworks. Lungomare Cristoforo Colombo, free entry.",
+        "date": "2026-12-27"
+      },
+      {
+        "dayIt": "Lunedì 28 Dicembre 2026",
+        "dayEn": "Monday 28 December 2026",
+        "time": "19:00",
+        "titleIt": "Concerto Gospel Explosion",
+        "titleEn": "Gospel Explosion concert",
+        "descriptionIt": "Abundant Life Singers, Sala Corpus.",
+        "descriptionEn": "Abundant Life Singers, Sala Corpus.",
+        "date": "2026-12-28"
+      },
+      {
+        "dayIt": "Martedì 29 Dicembre 2026",
+        "dayEn": "Tuesday 29 December 2026",
+        "time": "19:00",
+        "titleIt": "Tango Show & Milonga",
+        "titleEn": "Tango Show & Milonga",
+        "descriptionIt": "Tango entre Islas, Sala Corpus.",
+        "descriptionEn": "Tango entre Islas, Sala Corpus.",
+        "date": "2026-12-29"
+      },
+      {
+        "dayIt": "Mercoledì 30 Dicembre 2026",
+        "dayEn": "Wednesday 30 December 2026",
+        "time": "18:30",
+        "titleIt": "Concerto degli Zirichiltaggia",
+        "titleEn": "Zirichiltaggia in concert",
+        "descriptionIt": "Tributo a Fabrizio De André e inaugurazione della Circoscrizione con la mostra fotografica «Paringianu». Il programma non indica il luogo esatto.",
+        "descriptionEn": "Tribute to Fabrizio De André and opening of the district hall with the photo exhibition “Paringianu”. The programme does not state the exact venue.",
+        "date": "2026-12-30"
+      },
+      {
+        "dayIt": "Mercoledì 6 Gennaio 2027",
+        "dayEn": "Wednesday 6 January 2027",
+        "time": "16:00",
+        "titleIt": "Tombolata con la Befana",
+        "titleEn": "Epiphany Tombola with La Befana",
+        "descriptionIt": "A cura della Pro Loco, Sala Corpus.",
+        "descriptionEn": "Hosted by Pro Loco at Sala Corpus.",
+        "date": "2027-01-06"
+      },
+      {
+        "dayIt": "Sabato 9 Gennaio 2027",
+        "dayEn": "Saturday 9 January 2027",
+        "time": "19:00",
+        "titleIt": "Commedia teatrale «Sa Forteleza»",
+        "titleEn": "Stage comedy “Sa Forteleza”",
+        "descriptionIt": "A cura dell'AUSER, Sala Corpus.",
+        "descriptionEn": "Presented by AUSER at Sala Corpus.",
+        "date": "2027-01-09"
+      },
+      {
+        "dayIt": "Sabati, domeniche e festivi",
+        "dayEn": "Saturdays, Sundays and public holidays",
+        "time": "17:00 – 19:00",
+        "titleIt": "Presepe della tradizione popolare",
+        "titleEn": "Traditional Folk Nativity",
+        "descriptionIt": "Museo del Mare, Via Torre.",
+        "descriptionEn": "Museo del Mare, Via Torre."
+      }
+    ],
+    "externalUrl": "https://www.facebook.com/portoscusoinfesta",
+    "externalLabel": "Aggiornamenti su Facebook ↗",
+    "externalLabelEn": "Updates on Facebook ↗"
+  },
+  {
+    "id": "gemelli-diversi-portoscuso-2026",
+    "slug": "gemelli-diversi-portoscuso-2026",
+    "title": "Gemelli Diversi e Sandro Murru DJ Show",
+    "titleEn": "Gemelli Diversi and Sandro Murru DJ Show",
+    "categoryIt": "Concerto",
+    "categoryEn": "Concert",
+    "dateStatus": "confirmed",
+    "startDate": "2026-12-27",
+    "endDate": "2026-12-27",
+    "startTime": "21:00",
+    "location": "Lungomare Cristoforo Colombo",
+    "address": "Lungomare Cristoforo Colombo, 09010 Portoscuso (SU)",
+    "lat": 39.20305,
+    "lon": 8.37893,
+    "imageKey": "punta-de-sa-furungonara",
+    "sourceEntity": "Portoscuso in Festa · Comune di Portoscuso",
+    "organizerContact": "Portoscuso in Festa · +39 0781 5111415",
+    "externalUrl": "https://www.facebook.com/events/1734920664928922",
+    "costIt": "Ingresso gratuito",
+    "costEn": "Free entry",
+    "summaryIt": "Gemelli Diversi dal vivo sul lungomare di Portoscuso, con Sandro Murru DJ Show, musica anni 80, 90 e 2000 e spettacolo pirotecnico.",
+    "summaryEn": "Italian group Gemelli Diversi live on the Portoscuso seafront, with the Sandro Murru DJ Show, hits from the 80s, 90s and 2000s, and fireworks.",
+    "detailsIt": [
+      "Concerto di Natale all'aperto, davanti al mare, nel cartellone Portoscuso in Festa — Natale 2026.",
+      "Con i Gemelli Diversi suonano Sandro Murru e DJ locali."
+    ],
+    "detailsEn": [
+      "An open-air Christmas concert by the sea, part of the Portoscuso in Festa — Christmas 2026 programme.",
+      "Sandro Murru and local DJs share the stage with Gemelli Diversi."
+    ],
+    "externalLabel": "Evento su Facebook ↗",
+    "externalLabelEn": "Event on Facebook ↗"
+  },
+  {
+    "id": "escursione-punta-maiorchina-2026",
+    "slug": "escursione-punta-maiorchina-2026",
+    "title": "Escursione Punta Maiorchina – Monte Dolorosu",
+    "titleEn": "Guided Walk: Punta Maiorchina – Monte Dolorosu",
+    "categoryIt": "Escursione guidata",
+    "categoryEn": "Guided walk",
+    "dateStatus": "confirmed",
+    "startDate": "2026-12-27",
+    "endDate": "2026-12-27",
+    "startTime": "09:00",
+    "endTime": "15:30",
+    "location": "Pranu de is piccinus",
+    "imageKey": "nuraghe-punta-maiorchina",
+    "sourceEntity": "Portoscuso in Festa · Comune di Portoscuso",
+    "organizerContact": "Portoscuso in Festa · +39 0781 5111415",
+    "externalUrl": "https://www.tickettailor.com/events/comunediportoscuso/2598021",
+    "bookingNoteIt": "Prenotazione obbligatoria su Ticket Tailor, 25 posti",
+    "bookingNoteEn": "Booking required on Ticket Tailor, 25 places",
+    "summaryIt": "Sulle tracce di un lontano passato: dal Nuraghe Punta Maiorchina verso il Monte Dolorosu, con una guida escursionistica e un archeologo.",
+    "summaryEn": "On the trail of a distant past: from the Punta Maiorchina nuraghe towards Monte Dolorosu, with a hiking guide and an archaeologist.",
+    "detailsIt": [
+      "Dopo la visita al Nuraghe Punta Maiorchina si prosegue lungo il Cammino di Santa Barbara in direzione del Monte Dolorosu.",
+      "Circa 6 km andata e ritorno, difficoltà medio-facile, percorso quasi pianeggiante. Si cammina dalle 9:30 alle 15:30 circa."
+    ],
+    "detailsEn": [
+      "After visiting the Punta Maiorchina nuraghe, the walk follows the Cammino di Santa Barbara trail towards Monte Dolorosu.",
+      "About 6 km there and back, easy to moderate and almost flat. Walking time is roughly 9:30 to 15:30."
+    ],
+    "visitorTipsIt": [
+      "Ritrovo alle 9:00 a Pranu de is piccinus: la posizione su Google Maps arriva dopo la registrazione.",
+      "Servono scarpe da trekking, vestiti a strati, almeno 1,5 litri d'acqua e pranzo al sacco.",
+      "Porta la conferma di prenotazione, stampata o sul telefono."
+    ],
+    "visitorTipsEn": [
+      "Meet at 9:00 at Pranu de is piccinus: you receive the Google Maps location after registering.",
+      "Bring hiking shoes, layered clothing, at least 1.5 litres of water and a packed lunch.",
+      "Take your booking confirmation with you, printed or on your phone."
+    ],
+    "externalLabel": "Prenota su Ticket Tailor ↗",
+    "externalLabelEn": "Book on Ticket Tailor ↗"
+  },
+  {
+    "id": "visita-torre-spagnola-dicembre-2026",
+    "slug": "visita-torre-spagnola-dicembre-2026",
+    "title": "Visita guidata alla Torre Spagnola",
+    "titleEn": "Guided Visit to the Spanish Tower",
+    "categoryIt": "Visita guidata",
+    "categoryEn": "Guided visit",
+    "dateStatus": "confirmed",
+    "startDate": "2026-12-27",
+    "endDate": "2026-12-27",
+    "startTime": "16:30",
+    "endTime": "17:30",
+    "location": "Piazza Giovanni XXIII",
+    "address": "Piazza Giovanni XXIII, 09010 Portoscuso (SU)",
+    "lat": 39.2041,
+    "lon": 8.379,
+    "imageKey": "torre-spagnola",
+    "sourceEntity": "Portoscuso in Festa · Comune di Portoscuso",
+    "organizerContact": "Portoscuso in Festa · +39 0781 5111415",
+    "externalUrl": "https://www.tickettailor.com/events/comunediportoscuso/2597800",
+    "bookingNoteIt": "Prenotazione obbligatoria su Ticket Tailor",
+    "bookingNoteEn": "Booking required on Ticket Tailor",
+    "summaryIt": "Apertura straordinaria della Torre Spagnola dopo i lavori di ristrutturazione, con visita guidata di circa un'ora.",
+    "summaryEn": "A special opening of the Spanish Tower after renovation work, with a guided visit of about one hour.",
+    "detailsIt": [
+      "Un'occasione per entrare in uno dei simboli storici di Portoscuso e conoscerne la storia."
+    ],
+    "detailsEn": [
+      "A chance to step inside one of Portoscuso's historic landmarks and learn its story."
+    ],
+    "visitorTipsIt": [
+      "Il punto d'incontro è in Piazza Giovanni XXIII alle 16:30.",
+      "Mostra la conferma di prenotazione prima dell'inizio della visita."
+    ],
+    "visitorTipsEn": [
+      "The meeting point is Piazza Giovanni XXIII at 16:30.",
+      "Show your booking confirmation before the visit starts."
+    ],
+    "externalLabel": "Prenota su Ticket Tailor ↗",
+    "externalLabelEn": "Book on Ticket Tailor ↗"
+  },
+  {
     "id": "programma-natalizio-proloco-2026-2027",
     "slug": "programma-natalizio-pro-loco",
     "title": "Programma Natalizio — Tombolate e Presepe Tradizionale",
@@ -10,7 +271,7 @@
     "startDate": "2026-12-08",
     "endDate": "2027-01-06",
     "startTime": "16:00",
-    "endTime": "19:30",
+    "endTime": "19:00",
     "location": "Sala Corpus (Tonnara Su Pranu) & Museo del Mare (Via Torre)",
     "address": "Piazza Santa Maria d'Itria / Via Torre, 09010 Portoscuso (SU)",
     "lat": 39.2037395,
@@ -64,7 +325,7 @@
       {
         "dayIt": "Tutti i sabati, domeniche e festivi (8 Dic – 6 Gen)",
         "dayEn": "Every Saturday, Sunday & public holiday (8 Dec – 6 Jan)",
-        "time": "17:00 – 19:30",
+        "time": "17:00 – 19:00",
         "titleIt": "Il Presepe della tradizione popolare di Portoscuso",
         "titleEn": "Traditional Folk Nativity of Portoscuso",
         "descriptionIt": "Visitabile presso il Museo del Mare, Via Torre (sede Pro Loco Portoscuso — GPS 39.20429° N, 8.37780° E).",
@@ -72,11 +333,11 @@
       }
     ],
     "visitorTipsIt": [
-      "Sala Corpus (Tonnara Su Pranu) e Museo del Mare (Via Torre) distano circa 100 metri: puoi abbinare la Tombolata delle 16:00 alla visita del Presepe aperto dalle 17:00 alle 19:30.",
+      "Sala Corpus (Tonnara Su Pranu) e Museo del Mare (Via Torre) distano circa 100 metri: puoi abbinare la Tombolata delle 16:00 alla visita del Presepe aperto dalle 17:00 alle 19:00.",
       "Per informazioni dirette: Pro Loco Portoscuso 0781 509504."
     ],
     "visitorTipsEn": [
-      "Sala Corpus and Museo del Mare are 100 metres apart — easy to combine the 16:00 Tombola with the Nativity exhibition (17:00–19:30).",
+      "Sala Corpus and Museo del Mare are 100 metres apart — easy to combine the 16:00 Tombola with the Nativity exhibition (17:00–19:00).",
       "For information call Pro Loco Portoscuso: +39 0781 509504."
     ],
     "recurring": true
