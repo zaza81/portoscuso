@@ -77,11 +77,13 @@ const descriptions: Record<SectionKey, string> = {
   submitEvent: 'submitEvent.intro',
 };
 const structuredData = [
-  ...events.map((event) =>
-    eventJsonLd(event, getLocalizedEvent(event, locale), {
+  ...events.map((event) => {
+    const cover = getCuratedImage(event.imageKey, locale);
+    return eventJsonLd(event, getLocalizedEvent(event, locale), {
       url: Astro.site && new URL(`${sectionPath(locale, 'events')}${event.slug}/`, Astro.site).href,
-    }),
-  ),
+      image: Astro.site && cover ? new URL(cover.src.src, Astro.site).href : undefined,
+    });
+  }),
   ...businessSections.map((sec) =>
     itemListJsonLd(sec.title, sec.items.map((item) => businessJsonLd(item, getLocalizedBusiness(item, locale).notes))),
   ),
