@@ -3,6 +3,7 @@ import itMessages from './it.json';
 import enMessages from './en.json';
 import deMessages from './de.json';
 import frMessages from './fr.json';
+import siteConfig from '../data/site.json';
 
 export type SectionKey = 'events' | 'activities' | 'guide' | 'info' | 'about' | 'submitEvent';
 
@@ -30,7 +31,9 @@ export function getLocaleDef(code: string): LocaleDefinition {
 export function t(locale: string, key: string): string {
   const dict = dictionaries[locale] ?? dictionaries[DEFAULT_LOCALE];
   // A gap in a translation reads better in English than in Italian for foreign visitors.
-  return dict[key] ?? (locale === DEFAULT_LOCALE ? undefined : dictionaries.en[key]) ?? dictionaries[DEFAULT_LOCALE][key] ?? key;
+  const text =
+    dict[key] ?? (locale === DEFAULT_LOCALE ? undefined : dictionaries.en[key]) ?? dictionaries[DEFAULT_LOCALE][key] ?? key;
+  return text.replace('{email}', siteConfig.contactEmail);
 }
 
 /** Adds the subfolder the site is published in, if any (Astro `base`), to an internal path. */
