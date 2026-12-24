@@ -40,6 +40,25 @@ export function websiteJsonLd(args: { name: string; description: string; locale:
   ];
 }
 
+/** Official pages of the organizers, checked by hand. Without an entry the address is left out. */
+const ORGANIZER_URLS: Record<string, string> = {
+  'Pro Loco Portoscuso': 'https://www.facebook.com/prolocoportoscuso',
+  'Comune di Portoscuso': 'https://www.comune.portoscuso.ci.it',
+};
+/** Named in the events as a source of information, not as an organizer. */
+const NOT_ORGANIZERS = new Set(['SardegnaTurismo']);
+
+const organizersOf = (sourceEntity: string) =>
+  sourceEntity
+    .split(' · ')
+    .map((name) => ({ Comune: 'Comune di Portoscuso', 'Pro Loco': 'Pro Loco Portoscuso' })[name] ?? name)
+    .filter((name) => !NOT_ORGANIZERS.has(name))
+    .map((name) => ({ '@type': 'Organization', name, url: ORGANIZER_URLS[name] }));
+
+/** Only when the event plainly says that entry is free: any other cost is not a price we know. */
+const hasFreeEntry = (cost?: string) =>
+  /^(Ingresso|Accesso)( e (spettacoli|concerti))? (liber|gratuit)[oi](?! o )/.test(cost ?? '');
+
 /** Events without official dates return null: a guessed startDate would mislead searchers. */
 export function eventJsonLd(
   event: EventRecord,
@@ -63,7 +82,19 @@ export function eventJsonLd(
       address: { ...TOWN, streetAddress: streetOf(event.address) },
       geo: geo(event.lat, event.lon),
     },
-    organizer: { '@type': 'Organization', name: event.sourceEntity },
+    organizer: organizersOf(event.sourceEntity),
+    ...(hasFreeEntry(event.costIt)
+      ? {
+          isAccessibleForFree: true,
+          offers: {
+            '@type': 'Offer',
+            price: 0,
+            priceCurrency: 'EUR',
+            availability: 'https://schema.org/InStock',
+            url: urls.url,
+          },
+        }
+      : {}),
     ...urls,
   };
 }

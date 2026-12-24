@@ -17,6 +17,7 @@ import {
   type SectionKey,
 } from '../i18n';
 import { GA_ID } from '../lib/analytics';
+import { CONTACT_EMAIL, mailtoHref } from '../lib/contact';
 import { getCuratedImage } from '../lib/images';
 import { breadcrumbJsonLd, serializeJsonLd, type JsonLd } from '../lib/structured-data';
 
@@ -199,7 +200,8 @@ const waActive = waChannel.status === 'active' && Boolean(waChannel.url);
           </p>
           <p>
             {t(locale, 'footer.license')} ·{' '}
-            <a href={aboutHref}>{t(locale, 'footer.privacy')}</a>
+            <a href={aboutHref}>{t(locale, 'footer.privacy')}</a> ·{' '}
+            <a href={mailtoHref()}>{CONTACT_EMAIL}</a>
           </p>
           {GA_ID && (
             <button type="button" class="foot-button" data-consent-open>{t(locale, 'consent.manage')}</button>

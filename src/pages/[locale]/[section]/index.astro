@@ -24,6 +24,7 @@ import {
   leafSlug,
 } from '../../../lib/content';
 import { GUIDE_ICONS } from '../../../lib/card-icons';
+import { CONTACT_EMAIL, mailtoHref } from '../../../lib/contact';
 import { getBusinessImage, getCuratedImage } from '../../../lib/images';
 import { telHref } from '../../../lib/localize';
 import { formatOpeningHours } from '../../../lib/opening-hours';
@@ -77,11 +78,13 @@ const descriptions: Record<SectionKey, string> = {
   submitEvent: 'submitEvent.intro',
 };
 const structuredData = [
-  ...events.map((event) =>
-    eventJsonLd(event, getLocalizedEvent(event, locale), {
+  ...events.map((event) => {
+    const cover = getCuratedImage(event.imageKey, locale);
+    return eventJsonLd(event, getLocalizedEvent(event, locale), {
       url: Astro.site && new URL(`${sectionPath(locale, 'events')}${event.slug}/`, Astro.site).href,
-    }),
-  ),
+      image: Astro.site && cover ? new URL(cover.src.src, Astro.site).href : undefined,
+    });
+  }),
   ...businessSections.map((sec) =>
     itemListJsonLd(sec.title, sec.items.map((item) => businessJsonLd(item, getLocalizedBusiness(item, locale).notes))),
   ),
@@ -503,149 +506,33 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
         </div>
         <p class="lead">{t(locale, 'submitEvent.intro')}</p>
 
-        <form
-          id="submit-event-form"
-          class="prose"
-          style="max-width: 720px;"
-          data-err-date-order={t(locale, 'submitEvent.err.dateOrder')}
-          data-msg-copied={t(locale, 'submitEvent.msg.copied')}
-          data-msg-ics={t(locale, 'submitEvent.msg.icsDownloaded')}
-          data-sum-header={t(locale, 'submitEvent.summary.header')}
-          data-sum-title={t(locale, 'submitEvent.summary.title')}
-          data-sum-dates={t(locale, 'submitEvent.summary.dates')}
-          data-sum-location={t(locale, 'submitEvent.summary.location')}
-          data-sum-org={t(locale, 'submitEvent.summary.org')}
-          data-sum-desc={t(locale, 'submitEvent.summary.desc')}
-          data-ics-filename={t(locale, 'submitEvent.ics.filename')}
-        >
-          <div class="form-grid">
-            <div class="field">
-              <label for="ev-title">{t(locale, 'submitEvent.field.title')}</label>
-              <input id="ev-title" type="text" required placeholder={t(locale, 'submitEvent.field.title.ph')} />
-            </div>
-
-            <div class="form-grid two-col">
-              <div class="field">
-                <label for="ev-start">{t(locale, 'submitEvent.field.start')}</label>
-                <input id="ev-start" type="date" required />
-              </div>
-              <div class="field">
-                <label for="ev-end">{t(locale, 'submitEvent.field.end')}</label>
-                <input id="ev-end" type="date" required />
-              </div>
-            </div>
-
-            <div class="form-grid two-col">
-              <div class="field">
-                <label for="ev-time">{t(locale, 'submitEvent.field.time')}</label>
-                <input id="ev-time" type="text" placeholder="19:30 – 22:30" />
-              </div>
-              <div class="field">
-                <label for="ev-location">{t(locale, 'submitEvent.field.location')}</label>
-                <input id="ev-location" type="text" required placeholder="Piazza Santa Maria d'Itria, Portoscuso" />
-              </div>
-            </div>
-
-            <div class="field">
-              <label for="ev-org">{t(locale, 'submitEvent.field.org')}</label>
-              <input id="ev-org" type="text" required placeholder={t(locale, 'submitEvent.field.org.ph')} />
-            </div>
-
-            <div class="field">
-              <label for="ev-desc">{t(locale, 'submitEvent.field.desc')}</label>
-              <textarea id="ev-desc" required placeholder={t(locale, 'submitEvent.field.desc.ph')}></textarea>
-            </div>
-          </div>
-
-          <p class="muted" style="margin: var(--space-4) 0;">
-            {t(locale, 'submitEvent.rights')}
+        <div class="prose">
+          <p>
+            <a class="contact-email" href={mailtoHref()}>{CONTACT_EMAIL}</a>
           </p>
-
-          <div class="actions">
-            <button type="button" id="btn-copy-summary" class="btn btn-primary">
-              {t(locale, 'submitEvent.btn.copy')}
-            </button>
-            <button type="button" id="btn-download-ics" class="btn btn-secondary">
-              {t(locale, 'submitEvent.btn.ics')}
-            </button>
-          </div>
-          <p id="submit-feedback" class="muted" style="margin-top: var(--space-3); font-weight: 600;" aria-live="polite"></p>
-        </form>
-
-        <script is:inline>
-          (function () {
-            const form = document.getElementById('submit-event-form');
-            const feedback = document.getElementById('submit-feedback');
-            const msg = form ? form.dataset : {};
-            function readValues() {
-              if (!form.reportValidity()) return null;
-              const start = document.getElementById('ev-start').value;
-              const end = document.getElementById('ev-end').value;
-              if (end < start) {
-                feedback.textContent = msg.errDateOrder || 'End date must be >= start date.';
-                return null;
-              }
-              return {
-                title: document.getElementById('ev-title').value.trim(),
-                start,
-                end,
-                time: document.getElementById('ev-time').value.trim(),
-                location: document.getElementById('ev-location').value.trim(),
-                org: document.getElementById('ev-org').value.trim(),
-                desc: document.getElementById('ev-desc').value.trim(),
-              };
-            }
-            document.getElementById('btn-copy-summary').addEventListener('click', async () => {
-              const v = readValues();
-              if (!v) return;
-              const text = [
-                msg.sumHeader || 'PORTOSCUSO EVENT SUBMISSION',
-                (msg.sumTitle || 'Title') + ': ' + v.title,
-                (msg.sumDates || 'Dates') + ': ' + v.start + ' -> ' + v.end + (v.time ? ' (' + v.time + ')' : ''),
-                (msg.sumLocation || 'Location') + ': ' + v.location,
-                (msg.sumOrg || 'Contact') + ': ' + v.org,
-                (msg.sumDesc || 'Description') + ': ' + v.desc,
-              ].join('\n');
-              try {
-                await navigator.clipboard.writeText(text);
-                feedback.textContent = msg.msgCopied || text;
-              } catch {
-                feedback.textContent = text;
-              }
-            });
-            document.getElementById('btn-download-ics').addEventListener('click', () => {
-              const v = readValues();
-              if (!v) return;
-              const contactLabel = msg.sumOrg || 'Contact';
-              const esc = (text) => text.replace(/\\/g, '\\\\').replace(/([,;])/g, '\\$1').replace(/\r?\n/g, '\\n');
-              // RFC 5545: DTEND of an all-day event is exclusive, so it is the day after the last one
-              const dayAfterEnd = new Date(v.end + 'T00:00:00Z');
-              dayAfterEnd.setUTCDate(dayAfterEnd.getUTCDate() + 1);
-              const stamp = new Date().toISOString().replace(/[-:]|\.\d{3}/g, '');
-              const description = [v.time, v.desc, contactLabel + ': ' + v.org].filter(Boolean).join('\n');
-              const ics = [
-                'BEGIN:VCALENDAR',
-                'VERSION:2.0',
-                'PRODID:-//Portoscuso Civic Portal//EN',
-                'BEGIN:VEVENT',
-                'UID:' + stamp + '-submission@portoscuso-portal',
-                'DTSTAMP:' + stamp,
-                'DTSTART;VALUE=DATE:' + v.start.replace(/-/g, ''),
-                'DTEND;VALUE=DATE:' + dayAfterEnd.toISOString().slice(0, 10).replace(/-/g, ''),
-                'SUMMARY:' + esc(v.title),
-                'LOCATION:' + esc(v.location),
-                'DESCRIPTION:' + esc(description),
-                'END:VEVENT',
-                'END:VCALENDAR',
-              ].join('\r\n');
-              const a = document.createElement('a');
-              a.href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
-              a.download = msg.icsFilename || 'portoscuso-event-submission.ics';
-              a.click();
-              feedback.textContent = msg.msgIcs || '';
-            });
-          })();
-        </script>
+          <p>{t(locale, 'submitEvent.check')}</p>
+          {(['event', 'fix'] as const).map((kind) => {
+            const items = t(locale, `submitEvent.${kind}.items`).split('\n');
+            return (
+              <>
+                <h2>{t(locale, `submitEvent.${kind}.title`)}</h2>
+                <ul>
+                  {items.map((item) => <li>{item}</li>)}
+                </ul>
+                <a
+                  class:list={['btn', kind === 'event' ? 'btn-primary' : 'btn-secondary']}
+                  href={mailtoHref(t(locale, `submitEvent.${kind}.subject`), items.map((item) => `${item}: `).join('\n'))}
+                >
+                  {t(locale, `submitEvent.${kind}.btn`)}
+                </a>
+              </>
+            );
+          })}
+          <p class="muted" style="margin-top: var(--space-6);">
+            {t(locale, 'submitEvent.rights')}{' '}
+            <a href={`${sectionPath(locale, 'about')}#email`}>{t(locale, 'submitEvent.privacy')}</a>
+          </p>
+        </div>
       </>
     )}
 
@@ -671,6 +558,8 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
           <p>
             {t(locale, GA_ID ? 'about.privacy.analytics.body' : 'about.privacy.body')}
           </p>
+          <h2 id="email">{t(locale, 'about.privacy.email.title')}</h2>
+          <p>{t(locale, 'about.privacy.email.body')}</p>
           <h2>{t(locale, 'about.sources.title')}</h2>
           <ul>
             <li>
@@ -705,7 +594,7 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
           </p>
           <h2>{t(locale, 'about.contact.title')}</h2>
           <p>
-            {t(locale, 'about.contact.body')}
+            {t(locale, 'about.contact.body').split(CONTACT_EMAIL)[0]}<a href={mailtoHref()}>{CONTACT_EMAIL}</a>.
           </p>
         </div>
       </>
