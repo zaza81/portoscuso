@@ -48,14 +48,11 @@ import bizLaGhinghetta from '../assets/businesses/la-ghinghetta.jpg';
 import bizDonPedro from '../assets/businesses/don-pedro.jpg';
 import bizLidoSpagnoli from '../assets/businesses/lido-degli-spagnoli.png';
 import bizIGinepri from '../assets/businesses/i-ginepri-bb.jpg';
-import bizSaMusciara from '../assets/businesses/sa-musciara.jpg';
-import bizCiccittu from '../assets/businesses/ciccittu.webp';
 import bizPortoscusoMarina from '../assets/businesses/portoscuso-marina.jpg';
 import bizDelcomar from '../assets/businesses/delcomar-portovesme.jpg';
 import bizBiblioteca from '../assets/businesses/biblioteca-comunale.jpg';
 import bizConad from '../assets/businesses/conad.png';
 import bizEurospin from '../assets/businesses/eurospin.png';
-import bizSigma from '../assets/businesses/sigma.png';
 import bizBancoSardegna from '../assets/businesses/banco-di-sardegna.png';
 import bizTamoil from '../assets/businesses/tamoil.png';
 import bizAjooDive from '../assets/businesses/ajoo-dive.jpg';
@@ -65,34 +62,61 @@ import bizVelaSudSardegna from '../assets/businesses/vela-sud-sardegna.jpg';
 import bizVelaZanzibar from '../assets/businesses/vela-zanzibar.jpg';
 import bizBoatLucky from '../assets/businesses/boat-lucky-adventurer.jpg';
 import bizCaptainNemo from '../assets/businesses/captain-nemo-charter.jpg';
-import bizLAncora from '../assets/businesses/l-ancora.jpg';
 import bizGiroDiBoa from '../assets/businesses/giro-di-boa.jpg';
-import bizNettuno from '../assets/businesses/nettuno-gastronomia.jpg';
-import bizChioscoPineta from '../assets/businesses/chiosco-la-pineta.jpg';
 import bizCocoLocos from '../assets/businesses/coco-locos.jpg';
 import bizVecchiaTonnara from '../assets/businesses/vecchia-tonnara.jpg';
-import bizSuStrintu from '../assets/businesses/su-strintu.jpg';
-import bizNautilus from '../assets/businesses/nautilus.jpg';
-import bizDaGuzzo from '../assets/businesses/da-guzzo.jpg';
 import bizIlBarbaccio from '../assets/businesses/il-barbaccio.jpg';
 import bizRosaDeiVenti from '../assets/businesses/rosa-dei-venti.jpg';
 import bizIlMolo from '../assets/businesses/pizzeria-il-molo.jpg';
-import bizIlGaleone from '../assets/businesses/il-galeone.jpg';
 import bizIoleDaniele from '../assets/businesses/iole-e-daniele.jpg';
 import bizNattimo from '../assets/businesses/nattimo-piadineria.jpg';
-import bizRaisCafe from '../assets/businesses/rais-cafe.jpg';
-import bizNewByronBay from '../assets/businesses/new-byron-bay.jpg';
-import bizLAmmiraglio from '../assets/businesses/l-ammiraglio.jpg';
-import bizIlFaro from '../assets/businesses/il-faro.jpg';
-import bizGelateriaPorto from '../assets/businesses/gelateria-del-porto.jpg';
 import bizFratelliSanna from '../assets/businesses/fratelli-sanna.jpg';
 import bizBarDelPorto from '../assets/businesses/bar-del-porto.jpg';
 import bizBarSuPranu from '../assets/businesses/bar-su-pranu.jpg';
 import bizLunarossa from '../assets/businesses/lunarossa-lounge.jpg';
 import bizPanoramaHotel from '../assets/businesses/panorama-hotel.jpg';
 import bizHotelMistral from '../assets/businesses/hotel-mistral.jpg';
-import bizParafarmaciaBiggio from '../assets/businesses/parafarmacia-biggio.jpg';
 import bizSuperMek from '../assets/businesses/super-mek.jpg';
+import ccnAlRistorantino from '../assets/businesses/ccn/al-ristorantino.jpg';
+import ccnAlthunnusTonnareSulcitane from '../assets/businesses/ccn/althunnus-tonnare-sulcitane.jpg';
+import ccnAmmiraglio from '../assets/businesses/ccn/ammiraglio.jpg';
+import ccnAutonoleggioDeidda from '../assets/businesses/ccn/autonoleggio-deidda.jpg';
+import ccnAutonoleggioPruner from '../assets/businesses/ccn/autonoleggio-pruner.jpg';
+import ccnAutonoleggioSanna from '../assets/businesses/ccn/autonoleggio-sanna.jpg';
+import ccnAutoscuolaRenatoDiFedericoCocco from '../assets/businesses/ccn/autoscuola-renato-di-federico-cocco.jpg';
+import ccnBbBentuEMari from '../assets/businesses/ccn/bb-bentu-e-mari.jpg';
+import ccnByronBay from '../assets/businesses/ccn/byron-bay.jpg';
+import ccnCafeBistrot from '../assets/businesses/ccn/cafe-bistrot.jpg';
+import ccnCarDriverRentDiMichelePilia from '../assets/businesses/ccn/car-driver-rent-di-michele-pilia.jpg';
+import ccnCarpeDiemLaundry from '../assets/businesses/ccn/carpe-diem-laundry.jpg';
+import ccnCartoleriaScintuMarisella from '../assets/businesses/ccn/cartoleria-scintu-marisella.jpg';
+import ccnCartolibreriaModernaMeloni from '../assets/businesses/ccn/cartolibreria-moderna-meloni.jpg';
+import ccnChioscoLaPineta from '../assets/businesses/ccn/chiosco-la-pineta.jpg';
+import ccnConcasApartament from '../assets/businesses/ccn/concas-apartament.jpg';
+import ccnDeStRent from '../assets/businesses/ccn/de-st-rent.jpg';
+import ccnFarmacenterDiBiggioAnnaGiulia from '../assets/businesses/ccn/farmacenter-di-biggio-anna-giulia.jpg';
+import ccnFioriEArte from '../assets/businesses/ccn/fiori-e-arte.jpg';
+import ccnFruttaverduraDiStocchinoMauro from '../assets/businesses/ccn/fruttaverdura-di-stocchino-mauro.jpg';
+import ccnGelateriaDelPorto from '../assets/businesses/ccn/gelateria-del-porto.jpg';
+import ccnGioielleriaCabras from '../assets/businesses/ccn/gioielleria-cabras.jpg';
+import ccnIlFaro from '../assets/businesses/ccn/il-faro.jpg';
+import ccnIlFocolaioDiFarci from '../assets/businesses/ccn/il-focolaio-di-farci.jpg';
+import ccnIlGaleone from '../assets/businesses/ccn/il-galeone.jpg';
+import ccnLalberoDeiLimoniBb from '../assets/businesses/ccn/lalbero-dei-limoni-bb.jpg';
+import ccnLangoloDiStefy from '../assets/businesses/ccn/langolo-di-stefy.jpg';
+import ccnNautilusRistorante from '../assets/businesses/ccn/nautilus-ristorante.jpg';
+import ccnNettunoRistorante from '../assets/businesses/ccn/nettuno-ristorante.jpg';
+import ccnPescheriaMaicolMurgia from '../assets/businesses/ccn/pescheria-maicol-murgia.jpg';
+import ccnPizzeriaDaGuzzo from '../assets/businesses/ccn/pizzeria-da-guzzo.jpg';
+import ccnRaisCafe from '../assets/businesses/ccn/rais-cafe.jpg';
+import ccnRistoranteLancora from '../assets/businesses/ccn/ristorante-lancora.jpg';
+import ccnRistorantePizzeriaCiccittu from '../assets/businesses/ccn/ristorante-pizzeria-ciccittu.jpg';
+import ccnRistoranteSaMusciara from '../assets/businesses/ccn/ristorante-sa-musciara.jpg';
+import ccnSaPetzsaSarda from '../assets/businesses/ccn/sa-petzsa-sarda.jpg';
+import ccnSuStrintuRistorante from '../assets/businesses/ccn/su-strintu-ristorante.jpg';
+import ccnSupermercatoSigma from '../assets/businesses/ccn/supermercato-sigma.jpg';
+import ccnUnDiavoloPerCapello from '../assets/businesses/ccn/un-diavolo-per-capello.jpg';
+import ccnVillaRolu from '../assets/businesses/ccn/villa-rolu.jpg';
 
 export type PlaceImageKey =
   | 'torre-spagnola'
@@ -487,6 +511,16 @@ export function getCuratedImage(key: string | undefined, locale: string): Locali
   return withAlt(PLACE_IMAGES[key as PlaceImageKey], key, locale);
 }
 
+/** Photos of the CCN Portoscuso members, used with the consent of the managers of visitportoscuso.com (2026-12-24). */
+const ccnPhoto = (src: ImageMetadata, page: string, altIt: string, altEn: string, kind?: 'graphic'): CuratedImage => ({
+  src,
+  altIt,
+  altEn,
+  credit: 'Foto: CCN Portoscuso / visitportoscuso.com',
+  licenseUrl: `https://visitportoscuso.com/attivita/${page}/`,
+  kind,
+});
+
 /** Authentic locally-bundled images for Portoscuso businesses/services, keyed by OSM ID. */
 export const BUSINESS_IMAGES: Record<number, CuratedImage> = {
   2337672651: {
@@ -517,20 +551,6 @@ export const BUSINESS_IMAGES: Record<number, CuratedImage> = {
     altEn: 'Coastal sunset in Portoscuso — B&B I Ginepri',
     credit: 'B&B I Ginepri Portoscuso',
     licenseUrl: 'http://www.bb-iginepri.it/',
-  },
-  2440099073: {
-    src: bizSaMusciara,
-    altIt: 'Cucina di pesce e tonno rosso del ristorante Sa Musciara a Portoscuso',
-    altEn: 'Fresh seafood and bluefin tuna cuisine at Sa Musciara in Portoscuso',
-    credit: 'Ristorante Sa Musciara Portoscuso',
-    licenseUrl: 'https://www.samusciara.com/',
-  },
-  2337672659: {
-    src: bizCiccittu,
-    altIt: 'Ristorante Pizzeria Ciccittu a Portoscuso',
-    altEn: 'Ristorante Pizzeria Ciccittu in Portoscuso',
-    credit: 'Ristorante Pizzeria Ciccittu Portoscuso',
-    licenseUrl: 'https://ordini-cloud.com/store/ristorantepizzeriaciccittu',
   },
   4695885452: {
     src: bizPortoscusoMarina,
@@ -574,14 +594,6 @@ export const BUSINESS_IMAGES: Record<number, CuratedImage> = {
     altEn: 'EuroSpin logo — Supermarket on Via Dante 99, Portoscuso',
     credit: 'EuroSpin Italia · Wikimedia Commons',
     licenseUrl: 'https://www.eurospin.it/',
-    kind: 'graphic',
-  },
-  12050808526: {
-    src: bizSigma,
-    altIt: 'Logo Sigma — Supermercato Via Tempio 13, Portoscuso',
-    altEn: 'Sigma logo — Supermarket on Via Tempio 13, Portoscuso',
-    credit: 'SuperSigma',
-    licenseUrl: 'https://www.supersigma.com/',
     kind: 'graphic',
   },
   2431398337: {
@@ -650,33 +662,12 @@ export const BUSINESS_IMAGES: Record<number, CuratedImage> = {
     credit: 'Foto illustrativa: Pjotr Mahhonin (Wikimedia Commons) · CC BY-SA 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
   },
-  7148636885: {
-    src: bizLAncora,
-    altIt: 'Spaghetti alle vongole e cucina di mare — Ristorante L’Ancora',
-    altEn: 'Spaghetti alle vongole & seafood dining — Ristorante L’Ancora',
-    credit: 'Foto illustrativa: Wikimedia Commons · CC BY 2.0',
-    licenseUrl: 'https://creativecommons.org/licenses/by/2.0',
-  },
   [-110]: {
     src: bizGiroDiBoa,
     altIt: 'Primi piatti di mare — Ristorante Giro di Boa',
     altEn: 'Italian seafood pasta — Giro di Boa Restaurant',
     credit: 'Foto illustrativa: Giulioberg (Wikimedia Commons) · CC BY-SA 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
-  },
-  [-114]: {
-    src: bizNettuno,
-    altIt: 'Fritto misto di mare — Nettuno Gastronomia Ristorante',
-    altEn: 'Mediterranean fried seafood — Nettuno Deli & Restaurant',
-    credit: 'Foto illustrativa: Ra Boe (Wikimedia Commons) · CC BY-SA 3.0',
-    licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0',
-  },
-  [-112]: {
-    src: bizChioscoPineta,
-    altIt: 'Pesce alla griglia mediterraneo — Il Chiosco La Pineta',
-    altEn: 'Mediterranean grilled fish — Il Chiosco La Pineta',
-    credit: 'Foto illustrativa: Gerda Arendt (Wikimedia Commons) · CC0',
-    licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
   },
   [-108]: {
     src: bizCocoLocos,
@@ -691,27 +682,6 @@ export const BUSINESS_IMAGES: Record<number, CuratedImage> = {
     altEn: 'Seafood pasta — La Vecchia Tonnara Restaurant & Pizzeria',
     credit: 'Foto illustrativa: Arnaud 25 (Wikimedia Commons) · CC0',
     licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
-  },
-  [-119]: {
-    src: bizSuStrintu,
-    altIt: 'Pizza artigianale margherita — Ristorante Pizzeria Su Strintu',
-    altEn: 'Artisan wood-fired pizza — Su Strintu Restaurant & Pizzeria',
-    credit: 'Foto illustrativa: Mario56 (Wikimedia Commons) · CC BY-SA 3.0',
-    licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0',
-  },
-  9212806226: {
-    src: bizNautilus,
-    altIt: 'Vermicelli alle vongole — Ristorante Pizzeria Nautilus',
-    altEn: 'Seafood pasta — Nautilus Restaurant & Pizzeria',
-    credit: 'Foto illustrativa: Albarubescens (Wikimedia Commons) · CC BY-SA 4.0',
-    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
-  },
-  2440099033: {
-    src: bizDaGuzzo,
-    altIt: 'Pizza cotta al forno — Pizzeria da Guzzo Portoscuso',
-    altEn: 'Wood-fired pizza — Pizzeria da Guzzo Portoscuso',
-    credit: 'Foto illustrativa: jeffreyw (Wikimedia Commons) · CC BY 2.0',
-    licenseUrl: 'https://creativecommons.org/licenses/by/2.0',
   },
   [-111]: {
     src: bizIlBarbaccio,
@@ -734,13 +704,6 @@ export const BUSINESS_IMAGES: Record<number, CuratedImage> = {
     credit: 'Foto illustrativa: Shisma (Wikimedia Commons) · CC BY 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by/4.0',
   },
-  [-115]: {
-    src: bizIlGaleone,
-    altIt: 'Pizza e gastronomia italiana — Pizzeria Il Galeone Portoscuso',
-    altEn: 'Pizza and Italian deli — Pizzeria Il Galeone Portoscuso',
-    credit: 'Foto illustrativa: Wikimedia Commons · CC BY-SA 4.0',
-    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
-  },
   [-117]: {
     src: bizIoleDaniele,
     altIt: 'Gastronomia e fritto misto — Da Iole & Daniele Portoscuso',
@@ -754,41 +717,6 @@ export const BUSINESS_IMAGES: Record<number, CuratedImage> = {
     altEn: 'Artisan Italian piadina — N’attimo Portoscuso',
     credit: 'Foto illustrativa: Wikimedia Commons · CC BY-SA 3.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0',
-  },
-  [-122]: {
-    src: bizRaisCafe,
-    altIt: 'Aperitivo e cocktail al tramonto — Raìs Café Portoscuso',
-    altEn: 'Sunset cocktail and aperitivo — Raìs Café Portoscuso',
-    credit: 'Foto illustrativa: Sarah Stierch (Wikimedia Commons) · CC0',
-    licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
-  },
-  2438678591: {
-    src: bizNewByronBay,
-    altIt: 'Birra alla spina e pub — New Byron Bay Portoscuso',
-    altEn: 'Draft beer & seafront pub — New Byron Bay Portoscuso',
-    credit: 'Foto illustrativa: Wikimedia Commons · Public Domain',
-    licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
-  },
-  2438678640: {
-    src: bizLAmmiraglio,
-    altIt: 'Aperitivo sul lungomare — L’Ammiraglio Portoscuso',
-    altEn: 'Seafront aperitivo — L’Ammiraglio Portoscuso',
-    credit: 'Foto illustrativa: Sarah Stierch (Wikimedia Commons) · CC BY 4.0',
-    licenseUrl: 'https://creativecommons.org/licenses/by/4.0',
-  },
-  2438678610: {
-    src: bizIlFaro,
-    altIt: 'Faro di Portoscuso al largo del lungomare — Caffè Il Faro',
-    altEn: 'Portoscuso lighthouse facing the seafront — Il Faro Café',
-    credit: 'Foto: trolvag (Wikimedia Commons) · CC BY-SA 3.0',
-    licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0',
-  },
-  2337672663: {
-    src: bizGelateriaPorto,
-    altIt: 'Gelato artigianale italiano — Gelateria Del Porto Portoscuso',
-    altEn: 'Artisanal Italian gelato — Gelateria Del Porto Portoscuso',
-    credit: 'Foto illustrativa: Wikimedia Commons · CC BY-SA 4.0',
-    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
   },
   2440099041: {
     src: bizFratelliSanna,
@@ -832,13 +760,6 @@ export const BUSINESS_IMAGES: Record<number, CuratedImage> = {
     credit: 'Foto illustrativa: Wikimedia Commons · CC BY 2.0',
     licenseUrl: 'https://creativecommons.org/licenses/by/2.0',
   },
-  12279353664: {
-    src: bizParafarmaciaBiggio,
-    altIt: 'Scaffali e prodotti salutistici — Parafarmacia Biggio Portoscuso',
-    altEn: 'Pharmacy and healthcare products — Parafarmacia Biggio Portoscuso',
-    credit: 'Foto illustrativa: Dst81 (Wikimedia Commons) · CC BY-SA 4.0',
-    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
-  },
   14085923625: {
     src: bizSuperMek,
     altIt: 'Reparto ortofrutta e spesa quotidiana — Super meK Portoscuso',
@@ -846,6 +767,46 @@ export const BUSINESS_IMAGES: Record<number, CuratedImage> = {
     credit: 'Foto illustrativa: Wilfredo Rodríguez (Wikimedia Commons) · CC BY-SA 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
   },
+  [-124]: ccnPhoto(ccnAlRistorantino, 'al-ristorantino', 'Sala del ristorante Al Ristorantino con i tavoli apparecchiati', 'Dining room at Al Ristorantino with tables laid'),
+  [-133]: ccnPhoto(ccnAlthunnusTonnareSulcitane, 'althunnus-tonnare-sulcitane', 'Barche blu della tonnara nel porto di Portoscuso', 'Blue tuna-fishing boats in Portoscuso harbour'),
+  2438678640: ccnPhoto(ccnAmmiraglio, 'ammiraglio', 'Tavoli all’aperto sotto la veranda de L’Ammiraglio', 'Outdoor tables under the veranda at L’Ammiraglio'),
+  [-134]: ccnPhoto(ccnAutonoleggioDeidda, 'autonoleggio-deidda', 'Autobus bianco e nero dell’Autonoleggio Deidda', 'White and black Autonoleggio Deidda coach'),
+  [-135]: ccnPhoto(ccnAutonoleggioPruner, 'autonoleggio-pruner', 'Furgoni e auto dell’Autonoleggio Pruner davanti al mare', 'Autonoleggio Pruner vans and cars by the sea'),
+  [-136]: ccnPhoto(ccnAutonoleggioSanna, 'autonoleggio-sanna', 'Auto dell’Autonoleggio Sanna con la costa e il Pan di Zucchero sullo sfondo', 'Autonoleggio Sanna car with the coast and Pan di Zucchero behind'),
+  [-139]: ccnPhoto(ccnAutoscuolaRenatoDiFedericoCocco, 'autoscuola-renato-di-federico-cocco', 'Ingresso dell’Autoscuola Renato', 'Entrance of the Renato driving school'),
+  [-127]: ccnPhoto(ccnBbBentuEMari, 'bb-bentu-e-mari', 'Colazione sul terrazzo con vista mare del B&B Bentu e Mari', 'Breakfast on the sea-view terrace at B&B Bentu e Mari'),
+  2438678591: ccnPhoto(ccnByronBay, 'byron-bay', 'Terrazza del Byron Bay affacciata sul porticciolo', 'Byron Bay terrace overlooking the marina'),
+  [-126]: ccnPhoto(ccnCafeBistrot, 'cafe-bistrot', 'Due caffè espresso alla macchina del Café Bistrot', 'Two espressos being poured at Café Bistrot'),
+  [-137]: ccnPhoto(ccnCarDriverRentDiMichelePilia, 'car-driver-rent-di-michele-pilia', 'Van di Car & Driver Rent davanti al Pan di Zucchero', 'Car & Driver Rent van in front of Pan di Zucchero'),
+  [-141]: ccnPhoto(ccnCarpeDiemLaundry, 'carpe-diem-laundry', 'Vetrina della lavanderia Carpe Diem', 'Shopfront of Carpe Diem Laundry'),
+  [-142]: ccnPhoto(ccnCartoleriaScintuMarisella, 'cartoleria-scintu-marisella', 'Ingresso della Cartoleria Scintu Marisella', 'Entrance of Cartoleria Scintu Marisella'),
+  [-143]: ccnPhoto(ccnCartolibreriaModernaMeloni, 'cartolibreria-moderna-meloni', 'Vetrina e insegna della Cartolibreria Moderna Meloni', 'Shop window and sign of Cartolibreria Moderna Meloni'),
+  [-112]: ccnPhoto(ccnChioscoLaPineta, 'chiosco-la-pineta', 'Il Chiosco La Pineta di sera', 'Il Chiosco La Pineta in the evening'),
+  [-128]: ccnPhoto(ccnConcasApartament, 'concas-apartament', 'Facciata degli appartamenti Concas con fiori alla finestra', 'Front of the Concas apartments with flowers at the window'),
+  [-138]: ccnPhoto(ccnDeStRent, 'de-st-rent', 'Locandina di DE.ST. Rent: noleggio di auto e scooter senza conducente', 'DE.ST. Rent poster: self-drive car and scooter hire', 'graphic'),
+  12279353664: ccnPhoto(ccnFarmacenterDiBiggioAnnaGiulia, 'farmacenter-di-biggio-anna-giulia', 'Cartello della Parafarmacia Biggio con indirizzo e telefono', 'Parafarmacia Biggio sign with address and phone number', 'graphic'),
+  [-145]: ccnPhoto(ccnFioriEArte, 'fiori-e-arte', 'Mazzo di rose bianche di Fiori e Arte', 'Bouquet of white roses by Fiori e Arte'),
+  [-146]: ccnPhoto(ccnFruttaverduraDiStocchinoMauro, 'fruttaverdura-di-stocchino-mauro', 'Cassette di frutta nel negozio Fruttaverdura di Stocchino Mauro', 'Crates of fruit at Fruttaverdura di Stocchino Mauro'),
+  2337672663: ccnPhoto(ccnGelateriaDelPorto, 'gelateria-del-porto', 'Banco dei gelati della Gelateria Del Porto', 'Ice cream counter at Gelateria Del Porto'),
+  [-148]: ccnPhoto(ccnGioielleriaCabras, 'gioielleria-cabras', 'Vetrine rosse della Gioielleria Cabras', 'Red shop windows of Gioielleria Cabras'),
+  2438678610: ccnPhoto(ccnIlFaro, 'il-faro', 'Il caffè Il Faro con i tavolini all’aperto', 'Il Faro café with outdoor tables'),
+  [-150]: ccnPhoto(ccnIlFocolaioDiFarci, 'il-focolaio-di-farci', 'Utensili esposti nel negozio Il Focolaio di Farci', 'Tools on display at Il Focolaio di Farci'),
+  [-115]: ccnPhoto(ccnIlGaleone, 'il-galeone', 'Tavoli all’aperto de Il Galeone davanti al porticciolo', 'Outdoor tables at Il Galeone facing the marina'),
+  [-129]: ccnPhoto(ccnLalberoDeiLimoniBb, 'lalbero-dei-limoni-bb', 'Borsa da spiaggia con il logo del B&B L’Albero dei Limoni', 'Beach bag with the logo of B&B L’Albero dei Limoni'),
+  [-151]: ccnPhoto(ccnLangoloDiStefy, 'langolo-di-stefy', 'Insegna e porta de L’Angolo di Stefy', 'Sign and door of L’Angolo di Stefy'),
+  9212806226: ccnPhoto(ccnNautilusRistorante, 'nautilus-ristorante', 'Il ristorante Nautilus visto dal lungomare', 'The Nautilus restaurant seen from the seafront'),
+  [-114]: ccnPhoto(ccnNettunoRistorante, 'nettuno-ristorante', 'Sala esterna del ristorante Nettuno con tavoli blu', 'Outdoor dining area at Nettuno with blue tables'),
+  [-155]: ccnPhoto(ccnPescheriaMaicolMurgia, 'pescheria-maicol-murgia', 'Furgone della Pescheria Maicol Murgia con i numeri di telefono', 'Pescheria Maicol Murgia van with phone numbers'),
+  2440099033: ccnPhoto(ccnPizzeriaDaGuzzo, 'pizzeria-da-guzzo', 'Tavolo apparecchiato all’aperto della pizzeria da Guzzo', 'Outdoor table laid at da Guzzo pizzeria'),
+  [-122]: ccnPhoto(ccnRaisCafe, 'rais-cafe', 'Due calici di vino e un tagliere al Raìs Café, di sera', 'Two glasses of wine and a platter at Raìs Café in the evening'),
+  7148636885: ccnPhoto(ccnRistoranteLancora, 'ristorante-lancora', 'Sala del ristorante L’Ancora', 'Dining room at L’Ancora'),
+  2337672659: ccnPhoto(ccnRistorantePizzeriaCiccittu, 'ristorante-pizzeria-ciccittu', 'Sala del Ristorante Pizzeria Ciccittu', 'Dining room at Ristorante Pizzeria Ciccittu'),
+  2440099073: ccnPhoto(ccnRistoranteSaMusciara, 'ristorante-sa-musciara', 'Sala del ristorante Sa Musciara con i tavoli apparecchiati', 'Dining room at Sa Musciara with tables laid'),
+  [-153]: ccnPhoto(ccnSaPetzsaSarda, 'sa-petzsa-sarda', 'Costata di carne con il logo della macelleria Sa Petza Sarda', 'Rib steak with the logo of butcher Sa Petza Sarda'),
+  [-119]: ccnPhoto(ccnSuStrintuRistorante, 'su-strintu-ristorante', 'Sala del ristorante Su Strintu', 'Dining room at Su Strintu'),
+  12050808526: ccnPhoto(ccnSupermercatoSigma, 'supermercato-sigma', 'Reparto frutta e verdura del supermercato Sigma', 'Fruit and vegetable section at Sigma supermarket'),
+  [-158]: ccnPhoto(ccnUnDiavoloPerCapello, 'un-diavolo-per-capello', 'Ingresso del parrucchiere Un diavolo per capello', 'Entrance of the hairdresser Un diavolo per capello'),
+  [-132]: ccnPhoto(ccnVillaRolu, 'villa-rolu', 'Terrazza e giardino di Villa Rolù con il mare sullo sfondo', 'Terrace and garden at Villa Rolù with the sea behind'),
 };
 
 export function getBusinessImage(osmId: number, locale: string): LocalizedImage | null {

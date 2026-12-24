@@ -554,7 +554,8 @@
     "phone": "+39 0781 806041",
     "mapsQuery": "Via Fratelli Fois 6, Portoscuso",
     "notesIt": "Lavanderia artigianale in centro, specializzata in pelle, calzature, borse e abiti da cerimonia.",
-    "notesEn": "Artisan laundry in the centre, specialising in leather, shoes, bags and formal wear."
+    "notesEn": "Artisan laundry in the centre, specialising in leather, shoes, bags and formal wear.",
+    "openingHours": "Mo-Fr 09:00-13:00,16:30-20:00; Sa 09:00-13:00"
   },
   {
     "osmType": "node",
@@ -665,13 +666,13 @@
     "osmId": -150,
     "name": "Il Focolaio di Farci",
     "group": "shop",
-    "categoryIt": "Servizi",
-    "categoryEn": "Services",
+    "categoryIt": "Ferramenta",
+    "categoryEn": "Hardware Shop",
     "address": "Via Torino 43",
     "phone": "+39 0781 507348",
     "mapsQuery": "Via Torino 43, Portoscuso",
-    "notesIt": "Attività del centro commerciale naturale di Portoscuso.",
-    "notesEn": "Member of the Portoscuso town-centre shops association."
+    "notesIt": "Negozio di ferramenta e utensili.",
+    "notesEn": "Hardware and tool shop."
   },
   {
     "osmType": "node",
@@ -680,9 +681,9 @@
     "group": "shop",
     "categoryIt": "Panificio · Alimentari",
     "categoryEn": "Bakery · Groceries",
-    "address": "Via Torino 2",
+    "address": "Via Torino 4",
     "phone": "+39 342 650 4112",
-    "mapsQuery": "Via Torino 2, Portoscuso",
+    "mapsQuery": "Via Torino 4, Portoscuso",
     "notesIt": "Pane fresco, salumi, formaggi, specialità sarde salate e dolci, e panini imbottiti.",
     "notesEn": "Fresh bread, cured meats, cheese, savoury and sweet Sardinian specialities, and filled rolls."
   },
@@ -705,10 +706,10 @@
     "group": "shop",
     "categoryIt": "Macelleria",
     "categoryEn": "Butcher",
-    "address": "Via Roma",
+    "address": "Mercato Civico, box 4-5",
     "phone": "+39 331 147 7853",
     "website": "https://sapetzasarda.it/",
-    "mapsQuery": "Via Roma, Portoscuso",
+    "mapsQuery": "Mercato Civico, Via Roma, Portoscuso",
     "notesIt": "Macelleria con carne da animali allevati allo stato semibrado.",
     "notesEn": "Butcher selling meat from semi-free-range animals."
   },
