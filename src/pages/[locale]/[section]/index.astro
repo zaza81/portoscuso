@@ -67,11 +67,7 @@ const businessSections = businesses
   : [];
 const emailTemplate = (key: string) => t(locale, key).split('\n').map((item) => `${item}: `);
 const addBusinessHref = mailtoHref(t(locale, 'activities.add.subject'), emailTemplate('activities.add.items').join('\n'));
-/** The first line of the message names the business, when the visitor starts from its card. */
-const fixBusinessHref = (name = '') => {
-  const [business, ...rest] = emailTemplate('activities.fix.items');
-  return mailtoHref([t(locale, 'activities.fix.subject'), name].filter(Boolean).join(': '), [business + name, ...rest].join('\n'));
-};
+const fixBusinessHref = mailtoHref(t(locale, 'activities.fix.subject'), emailTemplate('activities.fix.items').join('\n'));
 const totalActivitiesCount = beachPlaces.length + (businesses?.items.length ?? 0);
 
 const ferryHref = await guidePath(locale, 'regole-e-collegamenti');
@@ -295,9 +291,6 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
                             {t(locale, 'activities.website')}
                           </a>
                         )}
-                        <a class="link-arrow link-quiet" href={fixBusinessHref(item.name)}>
-                          {t(locale, 'activities.fix.btn')}
-                        </a>
                       </Fragment>
                     </Card>
                   );
@@ -332,7 +325,7 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
           </div>
           <div class="actions">
             <a class="btn btn-primary" href={addBusinessHref}>{t(locale, 'activities.add.btn')}</a>
-            <a class="btn btn-secondary" href={fixBusinessHref()}>{t(locale, 'activities.contact.update')}</a>
+            <a class="btn btn-secondary" href={fixBusinessHref}>{t(locale, 'activities.contact.update')}</a>
           </div>
         </div>
         <p class="muted" style="margin-top: var(--space-4);">
