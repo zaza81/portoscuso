@@ -114,7 +114,8 @@
     "address": "Portoscuso",
     "mapsQuery": "Coco Loco's, Portoscuso",
     "notesIt": "Cucina italiana e bar.",
-    "notesEn": "Italian dining and bar."
+    "notesEn": "Italian dining and bar.",
+    "phone": "+39 346 307 5931"
   },
   {
     "osmType": "node",
@@ -123,11 +124,9 @@
     "group": "food",
     "categoryIt": "Ristorante di pesce",
     "categoryEn": "Seafood Restaurant",
-    "lat": 39.2041,
-    "lon": 8.3788,
-    "address": "Portoscuso",
+    "address": "Via Raffaello 3",
     "website": "https://www.crvdoristorante.it/",
-    "mapsQuery": "CRVDO Ristorante, Portoscuso",
+    "mapsQuery": "CRVDO, Via Raffaello 3, Portoscuso",
     "notesIt": "Cucina di mare e crudità in giardino nel cuore di Portoscuso.",
     "notesEn": "Seafood and raw fish dining in a garden setting in Portoscuso."
   },
@@ -314,12 +313,11 @@
     "group": "stay",
     "categoryIt": "Hotel",
     "categoryEn": "Hotel",
-    "lat": 39.205,
-    "lon": 8.3805,
-    "address": "Portoscuso",
-    "mapsQuery": "Hotel Mistral, Portoscuso",
+    "address": "Via De Gasperi 1",
+    "mapsQuery": "Hotel Mistral, Via De Gasperi 1, Portoscuso",
     "notesIt": "Albergo a Portoscuso (presente su SardegnaTurismo).",
-    "notesEn": "Hotel in Portoscuso (listed on SardegnaTurismo)."
+    "notesEn": "Hotel in Portoscuso (listed on SardegnaTurismo).",
+    "phone": "+39 0781 512063"
   },
   {
     "osmType": "node",
