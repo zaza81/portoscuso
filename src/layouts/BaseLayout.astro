@@ -60,7 +60,15 @@ const indexable = currentSection !== 'none';
 const cover = image ?? getCuratedImage('tramonto-portopaglietto', locale)!;
 // 1200×630 is the format social networks and chat apps expect
 const share = Astro.site
-  ? await getImage({ src: cover.src, width: 1200, height: 630, fit: 'cover', format: 'jpg' })
+  ? await getImage({
+      src: cover.src,
+      width: 1200,
+      height: 630,
+      fit: 'cover',
+      // Tall posters carry their title at the top
+      position: cover.src.height > cover.src.width ? 'top' : 'center',
+      format: 'jpg',
+    })
   : null;
 const ogLocale: Record<string, string> = { it: 'it_IT', en: 'en_GB', de: 'de_DE', fr: 'fr_FR' };
 const crumbs = [

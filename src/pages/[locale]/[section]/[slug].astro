@@ -298,16 +298,18 @@ const guideAttachments =
           </figure>
         ) : evImg ? (
           <figure class:list={['detail-figure', evImg.kind === 'graphic' && 'detail-figure-graphic']}>
-            <Image
-              src={evImg.src}
-              alt={evImg.alt}
-              widths={[480, 720, 1120]}
-              sizes="(max-width: 768px) calc(100vw - 40px), 1056px"
-              format="webp"
-              quality={60}
-              loading="eager"
-              fetchpriority="high"
-            />
+            <a href={evImg.kind === 'graphic' ? evImg.src.src : undefined} target="_blank" rel="noopener">
+              <Image
+                src={evImg.src}
+                alt={evImg.alt}
+                widths={[480, 720, 1120]}
+                sizes="(max-width: 768px) calc(100vw - 40px), 1056px"
+                format="webp"
+                quality={60}
+                loading="eager"
+                fetchpriority="high"
+              />
+            </a>
             <figcaption>
               {evImg.credit} ·{' '}
               <a href={evImg.licenseUrl} target="_blank" rel="noopener">
@@ -321,43 +323,6 @@ const guideAttachments =
           <p><strong>{evSummary}</strong></p>
           {evDetails.map((para) => <p>{para}</p>)}
         </article>
-
-        {evSchedule.length > 0 && (
-          <section class="event-section">
-            <h2>{t(locale, 'events.section.program')}</h2>
-            <div class="schedule-list">
-              {evSchedule.map((step) => (
-                <div class="schedule-item">
-                  <div class="schedule-when">
-                    <span class="tag t-stone" style="align-self: flex-start;">
-                      {step.day}
-                    </span>
-                    <span class="schedule-time">{step.time}</span>
-                  </div>
-                  <div>
-                    <h3 style="margin-bottom: 4px;">
-                      {step.title}
-                    </h3>
-                    <p class="muted">
-                      {step.description}
-                    </p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </section>
-        )}
-
-        {evTips.length > 0 && (
-          <section class="event-section">
-            <h2>{t(locale, 'events.section.tips')}</h2>
-            <div class="tips-box">
-              <ul class="tips-list">
-                {evTips.map((tip) => <li>{tip}</li>)}
-              </ul>
-            </div>
-          </section>
-        )}
 
         {(evPoster || evAttachments.length > 0) && (
           <section class="event-section">
@@ -407,6 +372,43 @@ const guideAttachments =
                   </div>
                 )}
               </div>
+            </div>
+          </section>
+        )}
+
+        {evSchedule.length > 0 && (
+          <section class="event-section">
+            <h2>{t(locale, 'events.section.program')}</h2>
+            <div class="schedule-list">
+              {evSchedule.map((step) => (
+                <div class="schedule-item">
+                  <div class="schedule-when">
+                    <span class="tag t-stone" style="align-self: flex-start;">
+                      {step.day}
+                    </span>
+                    <span class="schedule-time">{step.time}</span>
+                  </div>
+                  <div>
+                    <h3 style="margin-bottom: 4px;">
+                      {step.title}
+                    </h3>
+                    <p class="muted">
+                      {step.description}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {evTips.length > 0 && (
+          <section class="event-section">
+            <h2>{t(locale, 'events.section.tips')}</h2>
+            <div class="tips-box">
+              <ul class="tips-list">
+                {evTips.map((tip) => <li>{tip}</li>)}
+              </ul>
             </div>
           </section>
         )}
