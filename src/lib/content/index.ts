@@ -1,6 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import rawEvents from '../../data/events-sample.json';
 import rawIcalEvents from '../../data/generated/events-ical.json';
+import businessCorrections from '../../data/business-corrections.json';
 import rawOsm from '../../data/generated/osm-businesses.json';
 import rawLocalActivities from '../../data/local-activities.json';
 import businessDetails from '../../data/business-details.json';
@@ -10,7 +11,7 @@ import businessTranslations from '../../data/translations/businesses.json';
 import { LOCALES, sectionPath, t } from '../../i18n';
 import { filterActiveEvents, localizeEvent, type EventRecord, type LocalizedEvent } from '../freshness';
 import { localizedField, type Overlay } from '../localize';
-import { sortBusinessesImpartially, type BusinessListing } from '../osm';
+import { applyCorrections, sortBusinessesImpartially, type BusinessCorrection, type BusinessListing } from '../osm';
 
 /**
  * AD-7 — Data Loader Seam:
@@ -74,15 +75,13 @@ export function getBusinesses(): {
   const details = businessDetails as unknown as Record<string, Partial<BusinessListing>>;
   const osmItems = (rawOsm.items as BusinessListing[]).map((item) => ({ ...details[String(item.osmId)], ...item }));
   const localItems = rawLocalActivities as BusinessListing[];
-  const seenNames = new Set(osmItems.map((x) => x.name.trim().toLowerCase()));
-  const merged = [...osmItems];
-  for (const item of localItems) {
-    const key = item.name.trim().toLowerCase();
-    if (!seenNames.has(key)) {
-      seenNames.add(key);
-      merged.push(item);
-    }
-  }
+  // An activity added by hand keeps its own card even if OpenStreetMap later gains one with the same name.
+  const nameKey = (item: BusinessListing) => item.name.trim().toLowerCase();
+  const localNames = new Set(localItems.map(nameKey));
+  const merged = applyCorrections(
+    [...localItems, ...osmItems.filter((item) => !localNames.has(nameKey(item)))],
+    businessCorrections.items as Record<string, BusinessCorrection>,
+  );
   return {
     syncedAt: rawOsm.syncedAt,
     source: rawOsm.source,

@@ -4,9 +4,9 @@ Portale web statico, mobile-first e multilingua (**IT + EN + DE + FR**, estensib
 
 ## Sezioni principali (in ordine di priorità)
 1. **Eventi** (`/it/eventi/`, `/en/events/`, `/de/veranstaltungen/`) — pagine dedicate con orari, posizione GPS, download `.ics`, scadenza automatica (`INV-1`), import notturno da Google Calendar/iCal di **Pro Loco** e **Comune** e pagina «Segnala un evento» per le associazioni locali.
-2. **Attività** (`/it/attivita/`, `/en/activities/`, `/de/erleben/`) — elenco imparziale e ricercabile di bar, ristoranti, ospitalità, mare/sport e servizi sincronizzato da **OpenStreetMap (ODbL)**.
+2. **Attività** (`/it/attivita/`, `/en/activities/`, `/de/erleben/`) — elenco imparziale e ricercabile di bar, ristoranti, ospitalità, mare/sport e servizi sincronizzato da **OpenStreetMap (ODbL)**. Aggiunte e correzioni arrivano via email: le correzioni verificate vanno in `src/data/business-corrections.json`, le attività nuove in `src/data/local-activities.json`.
 3. **Guida e Storia** (`/it/guida-storia/`, `/en/guide-history/`, `/de/ort-geschichte/`) — schede fotografiche ottimizzate WebP con coordinate GPS reali (*Torre Spagnola*, *Tonnara Su Pranu*, *Portopaglietto*, *La Caletta*, *Capo Altano*, *Villa Su Marchesu*).
-4. **Informazioni** (`/it/informazioni/`, `/en/information/`, `/de/informationen/`) — hub pratico per i visitatori: *Come arrivare*, *Raccolta Differenziata COSIR & Eco-Centro Sa Piramide*, *Numeri utili ufficiali*, *Regole spiagge e traghetti per Carloforte*, *Parcheggi* e *Guida per aggiornare la propria attività su OpenStreetMap*.
+4. **Informazioni** (`/it/informazioni/`, `/en/information/`, `/de/informationen/`) — hub pratico per i visitatori: *Come arrivare*, *Raccolta Differenziata COSIR & Eco-Centro Sa Piramide*, *Numeri utili ufficiali*, *Regole spiagge e traghetti per Carloforte* e *Parcheggi*.
 
 ---
 

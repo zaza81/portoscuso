@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import {
+  applyCorrections,
   googleMapsDirectionsUrl,
   osmDirectionsUrl,
-  osmEditUrl,
   sortBusinessesImpartially,
   type BusinessListing,
 } from './osm';
@@ -50,7 +50,7 @@ describe('OpenStreetMap impartial directory helpers (INV-5 & INV-7)', () => {
     ]);
   });
 
-  it('builds external directions and edit links without third-party embeds', () => {
+  it('builds external directions and links without third-party embeds', () => {
     expect(osmDirectionsUrl(listings[0])).toContain('https://www.openstreetmap.org/?mlat=39.2033');
     expect(googleMapsDirectionsUrl(listings[0])).toBe(
       'https://www.google.com/maps/search/?api=1&query=39.2033,8.3787',
@@ -58,6 +58,14 @@ describe('OpenStreetMap impartial directory helpers (INV-5 & INV-7)', () => {
     expect(googleMapsDirectionsUrl({ ...listings[0], mapsQuery: 'Su Strintu, Portoscuso' })).toBe(
       'https://www.google.com/maps/search/?api=1&query=Su%20Strintu%2C%20Portoscuso',
     );
-    expect(osmEditUrl(listings[0])).toBe('https://www.openstreetmap.org/node/2');
+  });
+
+  it('lets verified corrections win over the synced data, by listing id', () => {
+    const [first] = listings;
+    const result = applyCorrections([{ ...first, phone: 'old', website: 'https://old.example' }, listings[1]], {
+      [first.osmId]: { phone: 'new', website: null },
+      [listings[1].osmId]: { closed: true },
+    });
+    expect(result).toEqual([{ ...first, phone: 'new' }]);
   });
 });

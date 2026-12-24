@@ -45,6 +45,13 @@ export default defineConfig({
   site: publicUrl?.origin,
   base,
   output: 'static',
+  // The guide to OpenStreetMap was removed on 2026-12-24: its old addresses lead to the activities
+  redirects: {
+    '/it/informazioni/aggiorna-su-osm/': `${base}it/attivita/`,
+    '/en/information/update-on-osm/': `${base}en/activities/`,
+    '/de/informationen/openstreetmap-aktualisieren/': `${base}de/erleben/`,
+    '/fr/informations/mettre-a-jour-openstreetmap/': `${base}fr/a-faire/`,
+  },
   trailingSlash: 'always',
   build: {
     format: 'directory',

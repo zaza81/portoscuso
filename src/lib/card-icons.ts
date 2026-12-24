@@ -23,6 +23,5 @@ export const GUIDE_ICONS: Record<string, CardIcon> = {
   'guardia-medica': 'medical',
   'numeri-utili': 'phone',
   parcheggi: 'parking',
-  'aggiorna-su-osm': 'edit',
   'domande-frequenti': 'question',
 };

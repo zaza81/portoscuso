@@ -44,7 +44,18 @@ export function googleMapsDirectionsUrl(
   return `https://www.google.com/maps/search/?api=1&query=${query}`;
 }
 
-/** Direct link to edit/verify the feature on OpenStreetMap (INV-7). */
-export function osmEditUrl(item: Pick<BusinessListing, 'osmType' | 'osmId'>): string {
-  return `https://www.openstreetmap.org/${item.osmType}/${item.osmId}`;
+/** A verified correction received by email: `null` removes a wrong value, `closed` hides the listing. */
+export type BusinessCorrection = { [K in keyof BusinessListing]?: BusinessListing[K] | null } & { closed?: boolean };
+
+/** Corrections are kept by listing id, apart from the synced file, and win over every other source. */
+export function applyCorrections(
+  items: BusinessListing[],
+  corrections: Record<string, BusinessCorrection>,
+): BusinessListing[] {
+  return items.flatMap((item) => {
+    const { closed, ...fields } = corrections[String(item.osmId)] ?? {};
+    if (closed) return [];
+    const merged = Object.entries({ ...item, ...fields }).filter(([, value]) => value !== null);
+    return [Object.fromEntries(merged) as unknown as BusinessListing];
+  });
 }

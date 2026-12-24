@@ -1,0 +1,4 @@
+{
+  "_nota": "Correzioni verificate ricevute via email, per id della scheda (osmId, anche negativo). Vincono su OpenStreetMap e sugli altri file e sopravvivono a npm run sync:osm. Si scrivono solo i campi da cambiare (name, group, categoryIt, categoryEn, address, openingHours in sintassi OSM, phone, website, lat, lon, notesIt, notesEn); null toglie un dato sbagliato; closed: true nasconde l'attività. Se cambiano le note o la categoria, aggiornare anche de/fr in translations/businesses.json. Le attività nuove vanno in local-activities.json con un osmId negativo mai usato.",
+  "items": {}
+}
