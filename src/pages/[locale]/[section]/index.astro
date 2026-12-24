@@ -353,16 +353,33 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
             const sections = Array.from(document.querySelectorAll('[data-activity-section]'));
             const cards = Array.from(document.querySelectorAll('[data-item-group]'));
 
+            // Phones type curly apostrophes and people skip accents or change the word order:
+            // compare plain text, one word at a time.
+            const plain = (text) =>
+              text
+                .toLowerCase()
+                .normalize('NFD')
+                .replace(/[\u0300-\u036f]/g, '')
+                .replace(/[^a-z0-9]+/g, ' ')
+                .trim();
+            // Also without apostrophes, so "lancora" finds "L'Ancora".
+            const haystacks = new Map(
+              cards.map((card) => {
+                const text = card.getAttribute('data-item-search') || '';
+                return [card, `${plain(text)} ${plain(text.replace(/['’]/g, ''))}`];
+              }),
+            );
+
             function applyFilters() {
-              const q = (searchEl && searchEl.value ? searchEl.value : '').trim().toLowerCase();
+              const words = plain(searchEl && searchEl.value ? searchEl.value : '').split(' ').filter(Boolean);
               let visible = 0;
               sections.forEach((sec) => {
                 const secCards = Array.from(sec.querySelectorAll('[data-item-group]'));
                 let secVisible = 0;
                 secCards.forEach((card) => {
                   const matchGroup = activeGroup === 'all' || card.getAttribute('data-item-group') === activeGroup;
-                  const hay = card.getAttribute('data-item-search') || '';
-                  const matchText = !q || hay.includes(q);
+                  const hay = haystacks.get(card) || '';
+                  const matchText = words.every((word) => hay.includes(word));
                   const show = matchGroup && matchText;
                   card.hidden = !show;
                   if (show) {
