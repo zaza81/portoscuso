@@ -60,7 +60,11 @@ const external = !href && Boolean(imageHref);
           />
         </a>
         <p class="photo-credit">
-          <a href={image.licenseUrl} target="_blank" rel="noopener" title={image.credit}>{image.credit}</a>
+          {image.licenseUrl ? (
+            <a href={image.licenseUrl} target="_blank" rel="noopener" title={image.credit}>{image.credit}</a>
+          ) : (
+            image.credit
+          )}
         </p>
       </>
     ) : (

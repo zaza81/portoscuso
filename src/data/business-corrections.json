@@ -2,7 +2,7 @@
   "_nota": "Correzioni verificate ricevute via email, per id della scheda (osmId, anche negativo). Vincono su OpenStreetMap e sugli altri file e sopravvivono a npm run sync:osm. Si scrivono solo i campi da cambiare (name, group, categoryIt, categoryEn, address, openingHours in sintassi OSM, phone, website, lat, lon, notesIt, notesEn); null toglie un dato sbagliato; closed: true nasconde l'attività. Se cambiano le note o la categoria, aggiornare anche de/fr in translations/businesses.json. Le attività nuove vanno in local-activities.json con un osmId negativo mai usato.",
   "items": {
     "2438678610": {
-      "address": "Lungomare Cristoforo Colombo 25"
+      "closed": true
     },
     "2337672651": {
       "phone": "+39 0781 180 0733",
@@ -10,7 +10,8 @@
     },
     "7148636885": {
       "name": "L'Ancora (da Marco e Gualberto)",
-      "website": "https://www.facebook.com/ristorantelancora/"
+      "website": "https://www.facebook.com/ristorantelancora/",
+      "openingHours": "Mo-Sa 12:30-14:00, 20:00-22:30; Su off"
     }
   }
 }

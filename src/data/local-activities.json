@@ -287,12 +287,13 @@
     "group": "bar",
     "categoryIt": "Lounge Bar · Pub",
     "categoryEn": "Lounge Bar · Pub",
-    "lat": 39.2034,
-    "lon": 8.3812,
-    "address": "Portoscuso",
+    "lat": 39.2028317,
+    "lon": 8.3817677,
+    "address": "Lungomare Cristoforo Colombo 39",
     "mapsQuery": "Lunarossa Lounge Bar, Portoscuso",
-    "notesIt": "Lounge bar e pub serale.",
-    "notesEn": "Evening lounge bar and pub."
+    "notesIt": "Colazioni, aperitivi e cocktail davanti al porticciolo. Orari indicativi: 7–14 e 18–2, mercoledì solo 7–14.",
+    "notesEn": "Breakfast, aperitifs and cocktails facing the marina. Approximate hours: 7 am–2 pm and 6 pm–2 am, Wednesdays 7 am–2 pm only.",
+    "phone": "+39 347 436 9194"
   },
   {
     "osmType": "node",

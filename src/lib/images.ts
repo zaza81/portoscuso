@@ -73,7 +73,8 @@ import bizNattimo from '../assets/businesses/nattimo-piadineria.jpg';
 import bizFratelliSanna from '../assets/businesses/fratelli-sanna.jpg';
 import bizBarDelPorto from '../assets/businesses/bar-del-porto.jpg';
 import bizBarSuPranu from '../assets/businesses/bar-su-pranu.jpg';
-import bizLunarossa from '../assets/businesses/lunarossa-lounge.jpg';
+import bizLunarossa from '../assets/businesses/lunarossa.jpg';
+import bizAncora from '../assets/businesses/l-ancora.jpg';
 import bizPanoramaHotel from '../assets/businesses/panorama-hotel.jpg';
 import bizHotelMistral from '../assets/businesses/hotel-mistral.jpg';
 import bizSuperMek from '../assets/businesses/super-mek.jpg';
@@ -99,7 +100,6 @@ import ccnFioriEArte from '../assets/businesses/ccn/fiori-e-arte.jpg';
 import ccnFruttaverduraDiStocchinoMauro from '../assets/businesses/ccn/fruttaverdura-di-stocchino-mauro.jpg';
 import ccnGelateriaDelPorto from '../assets/businesses/ccn/gelateria-del-porto.jpg';
 import ccnGioielleriaCabras from '../assets/businesses/ccn/gioielleria-cabras.jpg';
-import ccnIlFaro from '../assets/businesses/ccn/il-faro.jpg';
 import ccnIlFocolaioDiFarci from '../assets/businesses/ccn/il-focolaio-di-farci.jpg';
 import ccnIlGaleone from '../assets/businesses/ccn/il-galeone.jpg';
 import ccnLalberoDeiLimoniBb from '../assets/businesses/ccn/lalbero-dei-limoni-bb.jpg';
@@ -109,7 +109,6 @@ import ccnNettunoRistorante from '../assets/businesses/ccn/nettuno-ristorante.jp
 import ccnPescheriaMaicolMurgia from '../assets/businesses/ccn/pescheria-maicol-murgia.jpg';
 import ccnPizzeriaDaGuzzo from '../assets/businesses/ccn/pizzeria-da-guzzo.jpg';
 import ccnRaisCafe from '../assets/businesses/ccn/rais-cafe.jpg';
-import ccnRistoranteLancora from '../assets/businesses/ccn/ristorante-lancora.jpg';
 import ccnRistorantePizzeriaCiccittu from '../assets/businesses/ccn/ristorante-pizzeria-ciccittu.jpg';
 import ccnRistoranteSaMusciara from '../assets/businesses/ccn/ristorante-sa-musciara.jpg';
 import ccnSaPetzsaSarda from '../assets/businesses/ccn/sa-petzsa-sarda.jpg';
@@ -168,7 +167,7 @@ export interface CuratedImage {
   altIt: string;
   altEn: string;
   credit: string;
-  licenseUrl: string;
+  licenseUrl?: string;
   kind?: 'photo' | 'graphic';
 }
 
@@ -739,12 +738,12 @@ export const BUSINESS_IMAGES: Record<number, CuratedImage> = {
     credit: 'Foto illustrativa: Jubair1985 (Wikimedia Commons) · CC0',
     licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
   },
+  // Photos taken by the owner of the portal
   [-121]: {
     src: bizLunarossa,
-    altIt: 'Cocktail lounge serale — Lunarossa Lounge Bar Portoscuso',
-    altEn: 'Evening lounge cocktail — Lunarossa Lounge Bar Portoscuso',
-    credit: 'Foto illustrativa: Will Shenton (Wikimedia Commons) · CC BY-SA 3.0',
-    licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0',
+    altIt: 'Tavolini all’aperto del Lunarossa Lounge Bar davanti al porticciolo, al tramonto',
+    altEn: 'Outdoor tables at Lunarossa Lounge Bar facing the marina at sunset',
+    credit: 'Foto: Andrea',
   },
   2431398335: {
     src: bizPanoramaHotel,
@@ -789,7 +788,6 @@ export const BUSINESS_IMAGES: Record<number, CuratedImage> = {
   [-146]: ccnPhoto(ccnFruttaverduraDiStocchinoMauro, 'fruttaverdura-di-stocchino-mauro', 'Cassette di frutta nel negozio Fruttaverdura di Stocchino Mauro', 'Crates of fruit at Fruttaverdura di Stocchino Mauro'),
   2337672663: ccnPhoto(ccnGelateriaDelPorto, 'gelateria-del-porto', 'Banco dei gelati della Gelateria Del Porto', 'Ice cream counter at Gelateria Del Porto'),
   [-148]: ccnPhoto(ccnGioielleriaCabras, 'gioielleria-cabras', 'Vetrine rosse della Gioielleria Cabras', 'Red shop windows of Gioielleria Cabras'),
-  2438678610: ccnPhoto(ccnIlFaro, 'il-faro', 'Il caffè Il Faro con i tavolini all’aperto', 'Il Faro café with outdoor tables'),
   [-150]: ccnPhoto(ccnIlFocolaioDiFarci, 'il-focolaio-di-farci', 'Utensili esposti nel negozio Il Focolaio di Farci', 'Tools on display at Il Focolaio di Farci'),
   [-115]: ccnPhoto(ccnIlGaleone, 'il-galeone', 'Tavoli all’aperto de Il Galeone davanti al porticciolo', 'Outdoor tables at Il Galeone facing the marina'),
   [-129]: ccnPhoto(ccnLalberoDeiLimoniBb, 'lalbero-dei-limoni-bb', 'Borsa da spiaggia con il logo del B&B L’Albero dei Limoni', 'Beach bag with the logo of B&B L’Albero dei Limoni'),
@@ -799,7 +797,12 @@ export const BUSINESS_IMAGES: Record<number, CuratedImage> = {
   [-155]: ccnPhoto(ccnPescheriaMaicolMurgia, 'pescheria-maicol-murgia', 'Furgone della Pescheria Maicol Murgia con i numeri di telefono', 'Pescheria Maicol Murgia van with phone numbers'),
   2440099033: ccnPhoto(ccnPizzeriaDaGuzzo, 'pizzeria-da-guzzo', 'Tavolo apparecchiato all’aperto della pizzeria da Guzzo', 'Outdoor table laid at da Guzzo pizzeria'),
   [-122]: ccnPhoto(ccnRaisCafe, 'rais-cafe', 'Due calici di vino e un tagliere al Raìs Café, di sera', 'Two glasses of wine and a platter at Raìs Café in the evening'),
-  7148636885: ccnPhoto(ccnRistoranteLancora, 'ristorante-lancora', 'Sala del ristorante L’Ancora', 'Dining room at L’Ancora'),
+  7148636885: {
+    src: bizAncora,
+    altIt: 'Sala del ristorante L’Ancora con pareti azzurre e tavoli apparecchiati',
+    altEn: 'Dining room at L’Ancora with sea-green walls and tables laid',
+    credit: 'Foto: Andrea',
+  },
   2337672659: ccnPhoto(ccnRistorantePizzeriaCiccittu, 'ristorante-pizzeria-ciccittu', 'Sala del Ristorante Pizzeria Ciccittu', 'Dining room at Ristorante Pizzeria Ciccittu'),
   2440099073: ccnPhoto(ccnRistoranteSaMusciara, 'ristorante-sa-musciara', 'Sala del ristorante Sa Musciara con i tavoli apparecchiati', 'Dining room at Sa Musciara with tables laid'),
   [-153]: ccnPhoto(ccnSaPetzsaSarda, 'sa-petzsa-sarda', 'Costata di carne con il logo della macelleria Sa Petza Sarda', 'Rib steak with the logo of butcher Sa Petza Sarda'),

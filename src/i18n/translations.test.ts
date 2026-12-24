@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import events from '../data/events-sample.json';
 import localActivities from '../data/local-activities.json';
 import details from '../data/business-details.json';
+import corrections from '../data/business-corrections.json';
 import osm from '../data/generated/osm-businesses.json';
 import businessTranslations from '../data/translations/businesses.json';
 import eventTranslations from '../data/translations/events.json';
@@ -54,7 +55,10 @@ describe('translations are complete (INV-8)', () => {
   for (const [code, overlay] of Object.entries(businessTranslations)) {
     it(`${code}: every business category and note is translated`, () => {
       const { categories, notes } = overlay as { categories: Record<string, string>; notes: Record<string, string> };
-      const items = [...osm.items, ...localActivities] as Array<{ osmId: number; categoryIt: string; notesIt?: string }>;
+      const hidden = corrections.items as Record<string, { closed?: boolean }>;
+      const items = ([...osm.items, ...localActivities] as Array<{ osmId: number; categoryIt: string; notesIt?: string }>).filter(
+        (item) => !hidden[String(item.osmId)]?.closed,
+      );
       for (const item of items) {
         expect(categories[item.categoryIt], item.categoryIt).toBeTruthy();
         const extra = (details as Record<string, unknown>)[String(item.osmId)] as { notesIt?: string } | undefined;
