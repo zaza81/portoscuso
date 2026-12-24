@@ -1,11 +1,21 @@
 import { describe, expect, it } from 'vitest';
+import localActivities from '../data/local-activities.json';
 import {
   applyCorrections,
   googleMapsDirectionsUrl,
-  osmDirectionsUrl,
   sortBusinessesImpartially,
   type BusinessListing,
 } from './osm';
+
+describe('activities added by hand', () => {
+  it('have a unique negative id and can be found on a map', () => {
+    expect(new Set(localActivities.map((x) => x.osmId)).size).toBe(localActivities.length);
+    for (const item of localActivities as BusinessListing[]) {
+      expect(item.osmId).toBeLessThan(0);
+      expect(item.mapsQuery ?? item.lat, item.name).toBeTruthy();
+    }
+  });
+});
 
 describe('OpenStreetMap impartial directory helpers (INV-5 & INV-7)', () => {
   const listings: BusinessListing[] = [
@@ -51,7 +61,6 @@ describe('OpenStreetMap impartial directory helpers (INV-5 & INV-7)', () => {
   });
 
   it('builds external directions and links without third-party embeds', () => {
-    expect(osmDirectionsUrl(listings[0])).toContain('https://www.openstreetmap.org/?mlat=39.2033');
     expect(googleMapsDirectionsUrl(listings[0])).toBe(
       'https://www.google.com/maps/search/?api=1&query=39.2033,8.3787',
     );

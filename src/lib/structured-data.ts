@@ -176,6 +176,7 @@ const TYPE_BY_CATEGORY: Array<[RegExp, string]> = [
   [/Stazione di servizio/, 'GasStation'],
   [/Parafarmacia/, 'HealthAndBeautyBusiness'],
   [/Gelateria/, 'IceCreamShop'],
+  [/Noleggio auto/, 'AutoRental'],
 ];
 const TYPE_BY_GROUP: Record<BusinessListing['group'], string> = {
   bar: 'BarOrPub',

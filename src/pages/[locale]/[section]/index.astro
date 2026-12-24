@@ -335,6 +335,11 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
             <a class="btn btn-secondary" href={fixBusinessHref()}>{t(locale, 'activities.contact.update')}</a>
           </div>
         </div>
+        <p class="muted" style="margin-top: var(--space-4);">
+          {t(locale, 'activities.sources')}:{' '}
+          <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap (ODbL)</a> ·{' '}
+          <a href="https://visitportoscuso.com/associati-ccn/" target="_blank" rel="noopener">CCN Portoscuso</a>
+        </p>
 
         <script is:inline>
           (function () {
@@ -584,6 +589,11 @@ const pageTitle = `${t(locale, `${sectionKey}.title`)} — ${t(locale, 'brand.na
             <li>
               <a href="https://www.cosir.org/raccolta-differenziata/comune/portoscuso/" target="_blank" rel="noopener">
                 {t(locale, 'about.sources.cosir')}
+              </a>
+            </li>
+            <li>
+              <a href="https://visitportoscuso.com/associati-ccn/" target="_blank" rel="noopener">
+                {t(locale, 'about.sources.ccn')}
               </a>
             </li>
             <li>

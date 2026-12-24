@@ -1,16 +1,16 @@
 {
   "_nota": "Dettagli curati per id OpenStreetMap: completano le schede e sopravvivono a npm run sync:osm. Se OpenStreetMap ha già indirizzo, telefono o sito, vince OpenStreetMap. Traduzioni de/fr in translations/businesses.json. Verificato il 2026-12-23.",
   "2438678591": {
-    "notesIt": "Tavoli all'aperto",
-    "notesEn": "Outdoor seating"
+    "notesIt": "Ristopub davanti al porticciolo, con terrazza panoramica: panini, finger food, birre e cocktail. Musica nei fine settimana.",
+    "notesEn": "Gastropub facing the marina, with a panoramic terrace: burgers, finger food, beers and cocktails. Music at weekends."
   },
   "2438678640": {
-    "notesIt": "Tavoli all'aperto",
-    "notesEn": "Outdoor seating"
+    "notesIt": "Caffetteria, pizzeria e ristorante davanti al porticciolo, con tavoli all’aperto.",
+    "notesEn": "Café, pizzeria and restaurant facing the marina, with outdoor seating."
   },
   "2438678610": {
-    "notesIt": "Wi-Fi gratuito · tavoli all'aperto",
-    "notesEn": "Free Wi-Fi · outdoor seating"
+    "notesIt": "Colazioni, pausa pranzo e aperitivi, con Wi-Fi gratuito e tavoli all’aperto. Orari indicativi: 6–21 in inverno, 5:30–2 in estate. Chiuso il mercoledì.",
+    "notesEn": "Breakfast, lunch and aperitifs, with free Wi-Fi and outdoor seating. Approximate hours: 6 am–9 pm in winter, 5:30 am–2 am in summer. Closed on Wednesdays."
   },
   "2337672663": {
     "notesIt": "Gelateria vicino al porto turistico, aperta fino a tarda sera.",
@@ -35,7 +35,8 @@
   },
   "2337672659": {
     "notesIt": "Accessibile in sedia a rotelle · asporto e consegna",
-    "notesEn": "Wheelchair accessible · takeaway & delivery"
+    "notesEn": "Wheelchair accessible · takeaway & delivery",
+    "phone": "+39 0781 512001"
   },
   "7148636885": {
     "notesIt": "Ristorante nelle vie interne del paese, con piatti di pesce locale.",
@@ -44,7 +45,8 @@
   "9212806226": {
     "address": "Lungomare Cristoforo Colombo 67/69",
     "notesIt": "Ristorante e pizzeria sul lungomare, con piatti di pesce e vista sul mare.",
-    "notesEn": "Seafront restaurant and pizzeria with fish dishes and sea views."
+    "notesEn": "Seafront restaurant and pizzeria with fish dishes and sea views.",
+    "phone": "+39 0781 508811"
   },
   "2440099033": {
     "address": "Via Fratelli Bandiera 5",
@@ -111,7 +113,8 @@
   },
   "12050808526": {
     "notesIt": "Supermercato nelle vie del paese, per la spesa di tutti i giorni.",
-    "notesEn": "Village supermarket for everyday shopping."
+    "notesEn": "Village supermarket for everyday shopping.",
+    "phone": "+39 0781 507022"
   },
   "14085923625": {
     "notesIt": "Supermercato in Via delle Regioni, per la spesa di tutti i giorni.",

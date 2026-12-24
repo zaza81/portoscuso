@@ -7,8 +7,9 @@ export interface BusinessListing {
   group: ActivityGroup;
   categoryIt: string;
   categoryEn: string;
-  lat: number;
-  lon: number;
+  /** Left out when only the address is known: directions then use `mapsQuery`. */
+  lat?: number;
+  lon?: number;
   address?: string;
   openingHours?: string;
   phone?: string;
@@ -29,11 +30,6 @@ export function sortBusinessesImpartially(items: BusinessListing[]): BusinessLis
   return [...items].sort((a, b) =>
     a.name.localeCompare(b.name, 'it', { sensitivity: 'base' }),
   );
-}
-
-/** External OSM link for directions without map embeds (INV-4). */
-export function osmDirectionsUrl(item: Pick<BusinessListing, 'lat' | 'lon'>): string {
-  return `https://www.openstreetmap.org/?mlat=${item.lat}&mlon=${item.lon}#map=18/${item.lat}/${item.lon}`;
 }
 
 /** Plain external Google Maps link — zero iframe/tracking (INV-4). */
