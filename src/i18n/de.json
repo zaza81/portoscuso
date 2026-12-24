@@ -82,6 +82,8 @@
   "events.bookEmail": "Per E-Mail buchen",
   "events.section.program": "Programm und Zeiten",
   "events.section.tips": "Tipps für Besucher",
+  "events.section.video": "Video",
+  "events.video.silent": "Ankündigungsvideo, ohne Ton.",
   "events.section.poster": "Offizielles Plakat und Downloads",
   "events.downloadAttachment": "Herunterladen",
   "events.status.tbd": "Termin 2027 noch offen",

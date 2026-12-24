@@ -851,6 +851,18 @@ h3 {
   height: auto;
   display: block;
 }
+/* Posters carry text: never crop them */
+.detail-figure.detail-figure-graphic img {
+  aspect-ratio: auto;
+  height: auto;
+  max-height: none;
+}
+.event-video {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-sm);
+}
 .dateless-poster {
   position: relative;
   border: 1px solid var(--color-border-stone-strong);

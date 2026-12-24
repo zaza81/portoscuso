@@ -34,6 +34,10 @@ import coverLiberevento from '../assets/events/cover-liberevento.jpg';
 import coverPortoscusoFestaArt from '../assets/events/cover-portoscuso-festa-art.jpg';
 import coverSaCenaPiscarori from '../assets/events/cover-sa-cena-piscarori.jpg';
 import coverArrusteddara from '../assets/events/cover-arrusteddara.jpg';
+import coverGemelliDiversi from '../assets/events/cover-gemelli-diversi-2026.jpg';
+import locandinaNatale from '../assets/events/locandina-natale-2026.jpg';
+import locandinaEscursione from '../assets/events/locandina-escursione-punta-maiorchina-2026.jpg';
+import locandinaTorre from '../assets/events/locandina-visita-torre-spagnola-2026.jpg';
 import coverFieraSudOvest from '../assets/events/cover-fiera-sud-ovest.jpg';
 import coverHalloweenTonnara from '../assets/events/cover-halloween-tonnara.jpg';
 import coverSantAntoni from '../assets/events/cover-sant-antoni-tonnaria.jpg';
@@ -127,6 +131,10 @@ export type PlaceImageKey =
   | 'cover-halloween-tonnara'
   | 'cover-sant-antoni-tonnaria'
   | 'cover-san-giovanni-battista'
+  | 'cover-gemelli-diversi-2026'
+  | 'locandina-natale-2026'
+  | 'locandina-escursione-punta-maiorchina-2026'
+  | 'locandina-visita-torre-spagnola-2026'
   | 'calendario-differenziata-domestiche';
 
 export interface CuratedImage {
@@ -410,6 +418,38 @@ export const PLACE_IMAGES: Record<PlaceImageKey, CuratedImage> = {
     altEn: 'Official graphic of Feast of Saint John the Baptist in Portoscuso (date-free)',
     credit: 'Grafica ufficiale (senza date): Comitato San Giovanni Battista · Comune di Portoscuso',
     licenseUrl: 'https://www.comune.portoscuso.ci.it/it/vivere-portoscuso',
+    kind: 'graphic',
+  },
+  'cover-gemelli-diversi-2026': {
+    src: coverGemelliDiversi,
+    altIt: 'Locandina del concerto dei Gemelli Diversi con Sandro Murru DJ Show, 27 dicembre 2026 sul Lungomare Cristoforo Colombo',
+    altEn: 'Poster for the Gemelli Diversi concert with the Sandro Murru DJ Show, 27 December 2026 on Lungomare Cristoforo Colombo',
+    credit: 'Portoscuso in Festa · Comune di Portoscuso',
+    licenseUrl: 'https://www.facebook.com/photo/?fbid=122216311952463267',
+    kind: 'graphic',
+  },
+  'locandina-natale-2026': {
+    src: locandinaNatale,
+    altIt: 'Locandina ufficiale con il programma di Portoscuso in Festa — Natale 2026, dal 15 dicembre al 9 gennaio',
+    altEn: 'Official poster with the Portoscuso in Festa — Christmas 2026 programme, 15 December to 9 January',
+    credit: 'Portoscuso in Festa · Comune di Portoscuso',
+    licenseUrl: 'https://www.facebook.com/photo/?fbid=122215530542463267',
+    kind: 'graphic',
+  },
+  'locandina-escursione-punta-maiorchina-2026': {
+    src: locandinaEscursione,
+    altIt: 'Locandina dell’escursione Punta Maiorchina – Monte Dolorosu con percorso, attrezzatura e ritrovo',
+    altEn: 'Poster for the Punta Maiorchina – Monte Dolorosu walk with route, equipment and meeting point',
+    credit: 'Portoscuso in Festa · Comune di Portoscuso',
+    licenseUrl: 'https://www.facebook.com/photo/?fbid=122216610734463267',
+    kind: 'graphic',
+  },
+  'locandina-visita-torre-spagnola-2026': {
+    src: locandinaTorre,
+    altIt: 'Locandina della visita guidata alla Torre Spagnola: ritrovo in Piazza Giovanni XXIII alle 16:30',
+    altEn: 'Poster for the guided visit to the Spanish Tower: meet in Piazza Giovanni XXIII at 16:30',
+    credit: 'Portoscuso in Festa · Comune di Portoscuso',
+    licenseUrl: 'https://www.facebook.com/photo/?fbid=122216613554463267',
     kind: 'graphic',
   },
   'calendario-differenziata-domestiche': {

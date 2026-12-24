@@ -297,7 +297,7 @@ const guideAttachments =
             </figcaption>
           </figure>
         ) : evImg ? (
-          <figure class="detail-figure">
+          <figure class:list={['detail-figure', evImg.kind === 'graphic' && 'detail-figure-graphic']}>
             <Image
               src={evImg.src}
               alt={evImg.alt}
@@ -366,7 +366,7 @@ const guideAttachments =
               {evPoster && (
                 <a
                   class="poster-frame"
-                  href={primaryAttachmentUrl ?? evPoster.licenseUrl}
+                  href={primaryAttachmentUrl ?? evPoster.src.src}
                   target="_blank"
                   rel="noopener"
                 >
@@ -380,7 +380,12 @@ const guideAttachments =
                 </a>
               )}
               <div>
-                {evPoster && <p class="muted">{evPoster.credit}</p>}
+                {evPoster && (
+                  <p class="muted">
+                    {evPoster.credit} ·{' '}
+                    <a href={evPoster.licenseUrl} target="_blank" rel="noopener">{t(locale, 'image.source')}</a>
+                  </p>
+                )}
                 {evAttachments.length > 0 && (
                   <div class="attachment-list">
                     {evAttachments.map((att) => (
@@ -402,6 +407,29 @@ const guideAttachments =
                   </div>
                 )}
               </div>
+            </div>
+          </section>
+        )}
+
+        {evData.video && (
+          <section class="event-section">
+            <h2>{t(locale, 'events.section.video')}</h2>
+            <div class="poster-layout">
+              <video
+                class="event-video"
+                src={withBase(evData.video.url)}
+                poster={withBase(evData.video.poster)}
+                width={evData.video.width}
+                height={evData.video.height}
+                controls
+                playsinline
+                preload="none"
+                aria-label={`${t(locale, 'events.section.video')}: ${evTitle}`}
+              />
+              <p class="muted">
+                {t(locale, 'events.video.silent')} {evData.video.credit} ·{' '}
+                <a href={evData.video.sourceUrl} target="_blank" rel="noopener">{t(locale, 'image.source')}</a>
+              </p>
             </div>
           </section>
         )}

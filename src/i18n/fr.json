@@ -82,6 +82,8 @@
   "events.bookEmail": "Réserver par e-mail",
   "events.section.program": "Programme et horaires",
   "events.section.tips": "Conseils aux visiteurs",
+  "events.section.video": "Vidéo",
+  "events.video.silent": "Vidéo de présentation, sans le son.",
   "events.section.poster": "Affiche officielle et téléchargements",
   "events.downloadAttachment": "Télécharger",
   "events.status.tbd": "Dates 2027 à confirmer",
