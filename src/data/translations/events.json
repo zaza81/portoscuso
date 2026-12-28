@@ -277,7 +277,7 @@
       "category": "Weihnachtszeit",
       "summary": "Das Weihnachtsprogramm der Gemeinde: Konzerte, Gospel, Tango, Theater, Tombola und Führungen bis zum 9. Januar 2027.",
       "details": [
-        "Die meisten Abendveranstaltungen finden in der Sala Corpus der Tonnara Su Pranu statt.",
+        "Die meisten Abendveranstaltungen finden in der Sala Corpus der Tonnara Su Pranu statt. Das Konzert der Gemelli Diversi am 27. Dezember fand im Freien auf dem Lungomare Cristoforo Colombo statt.",
         "Seit dem 19. Dezember zeigt der Verein Sa Fabbrica eine kleine Krippe in den Gebäuden der Tonnara und handgefertigte Keramik auf der Piazza Giovanni XXIII.",
         "Verschoben, neue Termine stehen noch nicht fest: das Konzert der OMA Big Band (geplant am 19. Dezember) und Best Christmas für Kinder (geplant am 22. Dezember)."
       ],
@@ -321,12 +321,12 @@
         {
           "day": "Dienstag, 29. Dezember 2026",
           "title": "Tango-Show & Milonga",
-          "description": "Tango entre Islas, Sala Corpus."
+          "description": "Tango entre Islas: Show von Daniel Matta und Francesca Aneris, ab 20:00 Uhr Milonga für alle. Sala Corpus, Eintritt frei."
         },
         {
           "day": "Mittwoch, 30. Dezember 2026",
           "title": "Konzert der Zirichiltaggia",
-          "description": "Hommage an Fabrizio De André und Einweihung des Ortsteilbüros mit der Fotoausstellung „Paringianu“. In Paringianu."
+          "description": "Hommage an Fabrizio De André und Einweihung des Ortsteilbüros mit der Fotoausstellung „Paringianu“. In Paringianu, Eintritt frei."
         },
         {
           "day": "Mittwoch, 6. Januar 2027",
@@ -665,7 +665,7 @@
       "category": "Fêtes de Noël",
       "summary": "Le programme de Noël de la commune : concerts, gospel, tango, théâtre, lotos et visites guidées jusqu’au 9 janvier 2027.",
       "details": [
-        "La plupart des soirées ont lieu dans la Sala Corpus de la Tonnara Su Pranu.",
+        "La plupart des soirées ont lieu dans la Sala Corpus de la Tonnara Su Pranu. Le concert des Gemelli Diversi du 27 décembre a eu lieu en plein air, sur le Lungomare Cristoforo Colombo.",
         "Depuis le 19 décembre, l’association Sa Fabbrica présente une petite crèche dans les bâtiments de la Tonnara et des céramiques artisanales Piazza Giovanni XXIII.",
         "Reportés à une date ultérieure : le concert de l’OMA Big Band (prévu le 19 décembre) et Best Christmas pour les enfants (prévu le 22 décembre)."
       ],
@@ -709,12 +709,12 @@
         {
           "day": "Mardi 29 décembre 2026",
           "title": "Tango Show & Milonga",
-          "description": "Tango entre Islas, Sala Corpus."
+          "description": "Tango entre Islas : spectacle de Daniel Matta et Francesca Aneris, puis milonga ouverte à tous dès 20 h. Sala Corpus, entrée gratuite."
         },
         {
           "day": "Mercredi 30 décembre 2026",
           "title": "Concert des Zirichiltaggia",
-          "description": "Hommage à Fabrizio De André et inauguration de la maison de quartier avec l’exposition photo « Paringianu ». À Paringianu."
+          "description": "Hommage à Fabrizio De André et inauguration de la maison de quartier avec l’exposition photo « Paringianu ». À Paringianu, entrée libre."
         },
         {
           "day": "Mercredi 6 janvier 2027",

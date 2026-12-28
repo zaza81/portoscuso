@@ -4,6 +4,7 @@ import {
   getActiveEvents,
   getAlternateSlugs,
   getGuidesByLocale,
+  getPastEvents,
   getPlacesByLocale,
 } from '../lib/content';
 
@@ -19,7 +20,7 @@ export const GET: APIRoute = async ({ site }) => {
   const pages: Page[] = [
     { section: 'home' },
     ...(['events', 'activities', 'guide', 'info', 'about', 'submitEvent'] as const).map((section) => ({ section })),
-    ...getActiveEvents().map((event) => ({
+    ...[...getActiveEvents(), ...getPastEvents()].map((event) => ({
       section: 'events' as const,
       slugs: Object.fromEntries(LOCALES.map((loc) => [loc.code, event.slug])),
     })),

@@ -91,8 +91,9 @@ export function toRomeIsoDate(date: Date = new Date()): string {
 }
 
 /**
- * INV-1 — Automatic event expiration:
+ * INV-1 — Upcoming listings:
  * Exclude any Event whose endDate is strictly earlier than referenceDate (Europe/Rome).
+ * Past events are never deleted: filterPastEvents keeps their pages online.
  */
 export function filterActiveEvents(
   events: EventRecord[],
@@ -101,6 +102,16 @@ export function filterActiveEvents(
   return events
     .filter((ev) => Boolean(ev.endDate) && ev.endDate >= referenceDate)
     .sort((a, b) => a.startDate.localeCompare(b.startDate));
+}
+
+/** Events already held, latest first. Editions whose dates were never confirmed are left out. */
+export function filterPastEvents(
+  events: EventRecord[],
+  referenceDate: string = toRomeIsoDate(),
+): EventRecord[] {
+  return events
+    .filter((ev) => Boolean(ev.endDate) && ev.endDate < referenceDate && ev.dateStatus !== 'tbd')
+    .sort((a, b) => b.endDate.localeCompare(a.endDate) || b.startDate.localeCompare(a.startDate));
 }
 
 export function splitEventsByStatus(events: EventRecord[]): {
@@ -169,10 +180,12 @@ export interface LocalizedEvent {
   details: string[];
   tips: string[];
   schedule: LocalizedScheduleItem[];
+  /** Dated appointments already held, kept apart so lists and calendars only see the next ones. */
+  pastSchedule: LocalizedScheduleItem[];
   externalLabel?: string;
 }
 
-/** Drops dated appointments already past (same spirit as INV-1, applied inside a multi-day programme). */
+/** Appointments still to come (same spirit as INV-1, applied inside a multi-day programme). */
 export function upcomingSchedule(
   schedule: EventScheduleItem[] = [],
   referenceDate: string = toRomeIsoDate(),
@@ -191,6 +204,21 @@ export function localizeEvent(
   const text = (base: string) => localizedField(event, base, locale, overlay);
   const list = (base: string) => localizedField<string[]>(event, base, locale, overlay) ?? [];
   const scheduleOverlay = overlay?.schedule as Array<Record<string, unknown>> | undefined;
+  const upcoming = upcomingSchedule(event.schedule, referenceDate);
+  const upcomingIndexes = new Set(upcoming.map(({ index }) => index));
+  const past = (event.schedule ?? [])
+    .map((item, index) => ({ item, index }))
+    .filter(({ index }) => !upcomingIndexes.has(index));
+  const localizeItem = ({ item, index }: { item: EventScheduleItem; index: number }): LocalizedScheduleItem => {
+    const part = (base: string) => localizedField(item, base, locale, scheduleOverlay?.[index]) ?? '';
+    return {
+      date: item.date,
+      time: item.time,
+      day: part('day'),
+      title: part('title'),
+      description: part('description'),
+    };
+  };
   return {
     title: text('title') ?? event.title,
     italianOnly: locale !== 'it' && !event.titleEn && !overlay?.title,
@@ -203,16 +231,8 @@ export function localizeEvent(
     details: list('details'),
     tips: list('visitorTips'),
     externalLabel: text('externalLabel'),
-    schedule: upcomingSchedule(event.schedule, referenceDate).map(({ item, index }) => {
-      const part = (base: string) => localizedField(item, base, locale, scheduleOverlay?.[index]) ?? '';
-      return {
-        date: item.date,
-        time: item.time,
-        day: part('day'),
-        title: part('title'),
-        description: part('description'),
-      };
-    }),
+    schedule: upcoming.map(localizeItem),
+    pastSchedule: past.map(localizeItem),
   };
 }
 
