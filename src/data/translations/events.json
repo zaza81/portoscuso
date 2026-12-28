@@ -385,6 +385,18 @@
         "Zeigen Sie vor Beginn der Führung Ihre Buchungsbestätigung vor."
       ],
       "externalLabel": "Auf Ticket Tailor buchen ↗"
+    },
+    "zirichiltaggia-paringianu-2026": {
+      "title": "Zirichiltaggia, Hommage an Fabrizio De André",
+      "category": "Konzert",
+      "cost": "Eintritt frei",
+      "summary": "Lieder des italienischen Liedermachers Fabrizio De André, live in Paringianu mit der Band Zirichiltaggia, am Abend der Einweihung des Ortsteilbüros.",
+      "details": [
+        "Zirichiltaggia ist eine sardische Band, die seit 2011 auf der Bühne steht.",
+        "Am selben Abend wird das Ortsteilbüro mit der Fotoausstellung „Paringianu“ eingeweiht.",
+        "Das Konzert gehört zum Programm Portoscuso in Festa — Weihnachten 2026."
+      ],
+      "externalLabel": "Veranstaltung auf Facebook ↗"
     }
   },
   "fr": {
@@ -773,6 +785,18 @@
         "Présentez votre confirmation de réservation avant le début de la visite."
       ],
       "externalLabel": "Réserver sur Ticket Tailor ↗"
+    },
+    "zirichiltaggia-paringianu-2026": {
+      "title": "Zirichiltaggia, hommage à Fabrizio De André",
+      "category": "Concert",
+      "cost": "Entrée libre",
+      "summary": "Les chansons de l’auteur-compositeur italien Fabrizio De André, en concert à Paringianu avec les Zirichiltaggia, le soir de l’inauguration de la maison de quartier.",
+      "details": [
+        "Les Zirichiltaggia sont un groupe sarde, sur scène depuis 2011.",
+        "Le même soir a lieu l’inauguration de la maison de quartier, avec l’exposition photo « Paringianu ».",
+        "Le concert fait partie du programme Portoscuso in Festa — Noël 2026."
+      ],
+      "externalLabel": "Événement sur Facebook ↗"
     }
   }
 }

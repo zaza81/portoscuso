@@ -195,6 +195,40 @@
     "externalLabelEn": "Event on Facebook ↗"
   },
   {
+    "id": "zirichiltaggia-paringianu-2026",
+    "slug": "zirichiltaggia-paringianu-2026",
+    "title": "Zirichiltaggia, tributo a Fabrizio De André",
+    "titleEn": "Zirichiltaggia, a Tribute to Fabrizio De André",
+    "categoryIt": "Concerto",
+    "categoryEn": "Concert",
+    "dateStatus": "confirmed",
+    "startDate": "2026-12-30",
+    "endDate": "2026-12-30",
+    "startTime": "18:30",
+    "location": "Paringianu",
+    "address": "Paringianu, 09010 Portoscuso (SU)",
+    "imageKey": "cover-zirichiltaggia-2026",
+    "sourceEntity": "Portoscuso in Festa · Comune di Portoscuso",
+    "organizerContact": "Portoscuso in Festa · +39 0781 5111415",
+    "externalUrl": "https://www.facebook.com/events/4742137579439410",
+    "costIt": "Ingresso libero",
+    "costEn": "Free entry",
+    "summaryIt": "Le canzoni di Fabrizio De André dal vivo a Paringianu con gli Zirichiltaggia, nella serata di inaugurazione della Circoscrizione.",
+    "summaryEn": "Songs by Italian singer-songwriter Fabrizio De André, live in Paringianu with the band Zirichiltaggia, on the opening night of the district hall.",
+    "detailsIt": [
+      "Gli Zirichiltaggia sono una band sarda in scena dal 2011.",
+      "Nella stessa serata si inaugura la Circoscrizione, con la mostra fotografica «Paringianu».",
+      "Il concerto fa parte del cartellone Portoscuso in Festa — Natale 2026."
+    ],
+    "detailsEn": [
+      "Zirichiltaggia are a Sardinian band, on stage since 2011.",
+      "The same evening sees the opening of the district hall, with the photo exhibition “Paringianu”.",
+      "The concert is part of the Portoscuso in Festa — Christmas 2026 programme."
+    ],
+    "externalLabel": "Evento su Facebook ↗",
+    "externalLabelEn": "Event on Facebook ↗"
+  },
+  {
     "id": "escursione-punta-maiorchina-2026",
     "slug": "escursione-punta-maiorchina-2026",
     "title": "Escursione Punta Maiorchina – Monte Dolorosu",
