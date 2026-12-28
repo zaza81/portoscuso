@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { filterActiveEvents, toRomeIsoDate, type EventRecord } from '../src/lib/freshness.ts';
+import { filterActiveEvents, filterPastEvents, toRomeIsoDate, type EventRecord } from '../src/lib/freshness.ts';
 import { parseIcalFeed } from '../src/lib/ical.ts';
 
 interface EntityConfig {
@@ -58,12 +58,16 @@ async function main() {
     throw new Error('All configured Top Account iCal feeds failed — preserving last-known-good snapshot.');
   }
 
+  // Events already published keep their page after their date
+  const previous = JSON.parse(fs.readFileSync(OUT_PATH, 'utf8')) as { items?: EventRecord[] };
+  const past = filterPastEvents(previous.items ?? [], today);
+
   const snapshot = {
     syncedAt: new Date().toISOString(),
     referenceDateRome: today,
     feedsSucceeded: succeeded,
     feedsConfigured: configured.length,
-    items: filterActiveEvents(collected, today),
+    items: [...filterActiveEvents(collected, today), ...past],
   };
 
   fs.writeFileSync(OUT_PATH, `${JSON.stringify(snapshot, null, 2)}\n`, 'utf8');

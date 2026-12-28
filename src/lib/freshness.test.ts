@@ -3,6 +3,7 @@ import {
   buildEventIcs,
   computeFreshness,
   filterActiveEvents,
+  filterPastEvents,
   localizeEvent,
   splitEventsByStatus,
   type EventRecord,
@@ -53,6 +54,12 @@ describe('freshness engine (INV-1 & INV-6)', () => {
     expect(active.map((e) => e.id)).toEqual(['today-1', 'tbd-2027']);
   });
 
+  it('keeps past events apart, latest first, without never-confirmed editions', () => {
+    const older = { ...sample[0], id: 'past-0', startDate: '2026-04-01', endDate: '2026-04-01' };
+    const past = filterPastEvents([older, ...sample], '2027-08-01');
+    expect(past.map((e) => e.id)).toEqual(['today-1', 'past-1', 'past-0']);
+  });
+
   it('splits confirmed events from recurring TBC editions cleanly', () => {
     const active = filterActiveEvents(sample, '2026-12-08');
     const { confirmed, recurringTbd } = splitEventsByStatus(active);
@@ -93,6 +100,7 @@ describe('freshness engine (INV-1 & INV-6)', () => {
     };
     const german = localizeEvent(event, 'de', { schedule: [{}, { title: 'Weihnachtstombola' }] }, '2026-12-23');
     expect(german.schedule.map((s) => s.title)).toEqual(['Weihnachtstombola', 'Bingo']);
+    expect(german.pastSchedule.map((s) => s.date)).toEqual(['2026-12-08']);
     const ics = buildEventIcs(event, german);
     expect(ics.match(/BEGIN:VEVENT/g)).toHaveLength(1);
     expect(ics).toContain('DTSTART;TZID=Europe/Rome:20261227T160000');

@@ -10,7 +10,7 @@ import eventTranslations from '../../data/translations/events.json';
 import businessTranslations from '../../data/translations/businesses.json';
 import { LOCALES, sectionPath, t } from '../../i18n';
 import { fillAnswers } from '../faq';
-import { filterActiveEvents, localizeEvent, toRomeIsoDate, type EventRecord, type LocalizedEvent } from '../freshness';
+import { filterActiveEvents, filterPastEvents, localizeEvent, toRomeIsoDate, type EventRecord, type LocalizedEvent } from '../freshness';
 import { localizedField, type Overlay } from '../localize';
 import { applyCorrections, sortBusinessesImpartially, type BusinessCorrection, type BusinessListing } from '../osm';
 
@@ -19,7 +19,7 @@ import { applyCorrections, sortBusinessesImpartially, type BusinessCorrection, t
  * Pages consume content exclusively through these functions, never directly from raw files.
  * Merges synced Top Account iCal events (priority) with curated regional/recurring events.
  */
-export function getActiveEvents(referenceDate?: string): EventRecord[] {
+function getAllEvents(): EventRecord[] {
   const icalItems = (rawIcalEvents.items ?? []) as EventRecord[];
   const curatedItems = rawEvents as EventRecord[];
   const seen = new Set<string>();
@@ -30,7 +30,16 @@ export function getActiveEvents(referenceDate?: string): EventRecord[] {
     seen.add(ev.slug);
     merged.push(ev);
   }
-  return filterActiveEvents(merged, referenceDate);
+  return merged;
+}
+
+export function getActiveEvents(referenceDate?: string): EventRecord[] {
+  return filterActiveEvents(getAllEvents(), referenceDate);
+}
+
+/** Events already held: their pages stay online, marked as ended, out of the listings. */
+export function getPastEvents(referenceDate?: string): EventRecord[] {
+  return filterPastEvents(getAllEvents(), referenceDate);
 }
 
 const eventOverlays = eventTranslations as unknown as Record<string, Record<string, Overlay>>;

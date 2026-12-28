@@ -13,11 +13,12 @@ import {
   getGuideText,
   getGuidesByLocale,
   getLocalizedEvent,
+  getPastEvents,
   getPlacesByLocale,
   isBeachPlace,
   leafSlug,
 } from '../../../lib/content';
-import { buildEventIcs, formatDateRange, type EventRecord } from '../../../lib/freshness';
+import { buildEventIcs, formatDateRange, toRomeIsoDate, type EventRecord } from '../../../lib/freshness';
 import { getCuratedImage } from '../../../lib/images';
 import { localizedField, telHref } from '../../../lib/localize';
 import { guideRehypePlugins } from '../../../lib/rehype-links.mjs';
@@ -43,10 +44,10 @@ export async function getStaticPaths() {
     props: DetailProps;
   }> = [];
 
-  const activeEvents = getActiveEvents();
+  const events = [...getActiveEvents(), ...getPastEvents()];
 
   for (const loc of LOCALES) {
-    for (const event of activeEvents) {
+    for (const event of events) {
       paths.push({
         params: {
           locale: loc.code,
@@ -122,6 +123,7 @@ const rendered = props.sectionKey !== 'events' ? await props.entry.render() : nu
 const Content = rendered?.Content;
 
 const evIsTbd = evData?.dateStatus === 'tbd';
+const evIsPast = Boolean(evData && !evIsTbd && evData.endDate < toRomeIsoDate());
 const evImg = getCuratedImage(evData?.imageKey, locale);
 const evPoster = getCuratedImage(evData?.posterKey, locale);
 const evTitle = evText?.title ?? '';
@@ -130,8 +132,10 @@ const evExpectedPeriod = evText?.expectedPeriod ?? '2027';
 const evRecurringNote = evText?.recurringNote;
 const evSummary = evText?.summary ?? '';
 const evDetails = evText?.details ?? [];
-const evTips = evText?.tips ?? [];
+// Advice, bookings and calendar entries only help before the event
+const evTips = evIsPast ? [] : (evText?.tips ?? []);
 const evSchedule = evText?.schedule ?? [];
+const evPastSchedule = evText?.pastSchedule ?? [];
 const evAttachments = evData?.attachments ?? [];
 const evHours = evData
   ? evIsTbd
@@ -145,7 +149,8 @@ const evContactParts = (evData?.organizerContact ?? '')
   .split(PHONE)
   .map((text) => ({ text, tel: PHONE.test(text) ? telHref(text) : null }));
 const evCost = evText?.cost;
-const evBookingNote = evText?.bookingNote;
+const evBookingNote = evIsPast ? undefined : evText?.bookingNote;
+const evExternalUrl = evIsPast && evText?.bookingNote ? undefined : evData?.externalUrl;
 const evIcsHref =
   evData && evText && !evIsTbd
     ? `data:text/calendar;charset=utf-8,${encodeURIComponent(buildEventIcs(evData, evText))}`
@@ -196,7 +201,7 @@ const guideAttachments =
             <h1 class="page-title">{evTitle}</h1>
           </div>
           <div class="actions">
-            {evData.bookingEmail && (
+            {evData.bookingEmail && !evIsPast && (
               <a
                 class="btn btn-primary"
                 href={`mailto:${evData.bookingEmail}?subject=${encodeURIComponent(evTitle)}`}
@@ -204,7 +209,7 @@ const guideAttachments =
                 {t(locale, 'events.bookEmail')}
               </a>
             )}
-            {!evIsTbd && (
+            {!evIsTbd && !evIsPast && (
               <a
                 class={evData.bookingEmail ? 'btn btn-secondary' : 'btn btn-primary'}
                 href={evIcsHref}
@@ -213,13 +218,19 @@ const guideAttachments =
                 {t(locale, 'events.addToCalendar')}
               </a>
             )}
-            {evData.externalUrl && (
-              <a class="btn btn-secondary" href={evData.externalUrl} target="_blank" rel="noopener">
+            {evExternalUrl && (
+              <a class="btn btn-secondary" href={evExternalUrl} target="_blank" rel="noopener">
                 {evText?.externalLabel ?? t(locale, 'events.source.sardegnaturismo')}
               </a>
             )}
           </div>
         </div>
+
+        {evIsPast && (
+          <div class="banner-review" role="status">
+            <strong>{t(locale, 'events.status.past')}.</strong> {t(locale, 'events.past.banner')}
+          </div>
+        )}
 
         {evIsTbd && (
           <div class="banner-review" role="status">
@@ -386,31 +397,36 @@ const guideAttachments =
           </section>
         )}
 
-        {evSchedule.length > 0 && (
-          <section class="event-section">
-            <h2>{t(locale, 'events.section.program')}</h2>
-            <div class="schedule-list">
-              {evSchedule.map((step) => (
-                <div class="schedule-item">
-                  <div class="schedule-when">
-                    <span class="tag t-stone" style="align-self: flex-start;">
-                      {step.day}
-                    </span>
-                    <span class="schedule-time">{step.time}</span>
+        {[
+          { title: t(locale, 'events.section.program'), items: evSchedule },
+          { title: t(locale, 'events.section.pastProgram'), items: evPastSchedule },
+        ]
+          .filter((part) => part.items.length > 0)
+          .map((part) => (
+            <section class="event-section">
+              <h2>{part.title}</h2>
+              <div class="schedule-list">
+                {part.items.map((step) => (
+                  <div class="schedule-item">
+                    <div class="schedule-when">
+                      <span class="tag t-stone" style="align-self: flex-start;">
+                        {step.day}
+                      </span>
+                      <span class="schedule-time">{step.time}</span>
+                    </div>
+                    <div>
+                      <h3 style="margin-bottom: 4px;">
+                        {step.title}
+                      </h3>
+                      <p class="muted">
+                        {step.description}
+                      </p>
+                    </div>
                   </div>
-                  <div>
-                    <h3 style="margin-bottom: 4px;">
-                      {step.title}
-                    </h3>
-                    <p class="muted">
-                      {step.description}
-                    </p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </section>
-        )}
+                ))}
+              </div>
+            </section>
+          ))}
 
         {evTips.length > 0 && (
           <section class="event-section">
