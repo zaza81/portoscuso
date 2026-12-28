@@ -1,6 +1,5 @@
 ---
-import { DEFAULT_LOCALE, homePath, LOCALES } from '../i18n';
-import { withBase } from '';
+import { DEFAULT_LOCALE, homePath, LOCALES, withBase } from '../i18n';
 const homes = Object.fromEntries(LOCALES.map((loc) => [loc.code, homePath(loc.code)]));
 ---
 
