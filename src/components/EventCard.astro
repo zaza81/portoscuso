@@ -2,7 +2,7 @@
 import Card from './Card.astro';
 import { sectionPath, t } from '../i18n';
 import { getLocalizedEvent } from '../lib/content';
-import { formatDateRange, type EventRecord } from '../lib/freshness';
+import { formatDateRange, toRomeIsoDate, type EventRecord } from '../lib/freshness';
 import { getCuratedImage } from '../lib/images';
 
 interface Props {
@@ -14,6 +14,7 @@ interface Props {
 const { event, locale, priority } = Astro.props;
 const content = getLocalizedEvent(event, locale);
 const isTbd = event.dateStatus === 'tbd';
+const isPast = !isTbd && event.endDate < toRomeIsoDate();
 const dateLabel = isTbd
   ? (content.expectedPeriod ?? '2027')
   : formatDateRange(event.startDate, event.endDate, locale);
@@ -24,7 +25,7 @@ const href = `${sectionPath(locale, 'events')}${event.slug}/`;
 <Card
   title={content.title}
   tag={dateLabel}
-  tagStyle={isTbd ? 't-stone' : 't-fresh'}
+  tagStyle={isTbd || isPast ? 't-stone' : 't-fresh'}
   place={event.location}
   text={content.summary}
   href={href}
@@ -33,11 +34,12 @@ const href = `${sectionPath(locale, 'events')}${event.slug}/`;
   priority={priority}
 >
   <div class="meta-line" slot="details">
+    {isPast && <span>{t(locale, 'events.status.past')}</span>}
     {isTbd && <span>{t(locale, 'events.status.tbd')}</span>}
-    {!isTbd && content.schedule.length > 1 && (
+    {!isTbd && !isPast && content.schedule.length > 1 && (
       <span>{t(locale, 'events.count').replace('{count}', String(content.schedule.length))}</span>
     )}
-    {!isTbd && content.schedule.length <= 1 && event.startTime && (
+    {!isTbd && !isPast && content.schedule.length <= 1 && event.startTime && (
       <span>{event.endTime ? `${event.startTime} – ${event.endTime}` : event.startTime}</span>
     )}
     {content.italianOnly && <span>{t(locale, 'events.itOnly')}</span>}

@@ -1,5 +1,6 @@
 ---
 title: "Fähre nach Carloforte: Abfahrten, Preise & Strandregeln"
+seoTitle: "Fähre Portovesme–Carloforte: Zeiten & Preise — Portoscuso"
 locale: "de"
 translationSlug: "regole-e-collegamenti"
 category: "Regeln & Verkehr"

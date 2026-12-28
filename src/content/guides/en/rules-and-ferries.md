@@ -1,5 +1,6 @@
 ---
 title: "Carloforte Ferry: Times, Fares & Beach Rules"
+seoTitle: "Portovesme–Carloforte Ferry: Times & Fares — Portoscuso"
 locale: "en"
 translationSlug: "regole-e-collegamenti"
 category: "Rules & Mobility"

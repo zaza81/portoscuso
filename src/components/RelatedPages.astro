@@ -1,0 +1,87 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Card from './Card.astro';
+import EventCard from './EventCard.astro';
+import { sectionPath, t } from '../i18n';
+import { leafSlug } from '../lib/content';
+import type { EventRecord } from '../lib/freshness';
+import { GUIDE_ICONS } from '../lib/card-icons';
+import { getCuratedImage } from '../lib/images';
+
+/** Links at the end of a detail page to events, places and guides worth reading next. */
+interface Props {
+  locale: string;
+  programme?: EventRecord[];
+  events?: EventRecord[];
+  places?: CollectionEntry<'places'>[];
+  guides?: CollectionEntry<'guides'>[];
+}
+
+const { locale, programme = [], events = [], places = [], guides = [] } = Astro.props;
+const shortPlace = (address?: string) => address?.split(',')[0] ?? 'Portoscuso';
+const eventGroups = [
+  { title: t(locale, 'related.programme'), items: programme },
+  { title: t(locale, 'related.events'), items: events },
+].filter((group) => group.items.length > 0);
+---
+
+{eventGroups.map((group) => (
+  <section class="event-section">
+    <h2>{group.title}</h2>
+    <div class="grid-3">
+      {group.items.map((event) => <EventCard event={event} locale={locale} />)}
+    </div>
+  </section>
+))}
+
+{places.length > 0 && (
+  <section class="event-section">
+    <h2>{t(locale, 'related.places')}</h2>
+    <div class="grid-3">
+      {places.map((entry) => {
+        const href = `${sectionPath(locale, 'guide')}${leafSlug(entry.id)}/`;
+        return (
+          <Card
+            title={entry.data.title}
+            tag={entry.data.category}
+            place={shortPlace(entry.data.address)}
+            text={entry.data.summary}
+            href={href}
+            image={getCuratedImage(entry.data.imageKey, locale)}
+            icon="place"
+          >
+            <a class="link-arrow" href={href} slot="actions">{t(locale, 'guide.readMore')}</a>
+          </Card>
+        );
+      })}
+    </div>
+  </section>
+)}
+
+{guides.length > 0 && (
+  <section class="event-section">
+    <h2>{t(locale, 'related.guides')}</h2>
+    <div class="grid-3">
+      {guides.map((entry) => {
+        const slug = leafSlug(entry.id);
+        const href = `${sectionPath(locale, 'info')}${slug}/`;
+        return (
+          <Card
+            title={entry.data.title}
+            tag={entry.data.category}
+            place={shortPlace(entry.data.address)}
+            text={entry.data.summary}
+            href={href}
+            icon={GUIDE_ICONS[locale === 'it' ? slug : (entry.data.translationSlug ?? slug)] ?? 'place'}
+          >
+            <a class="link-arrow" href={href} slot="actions">{t(locale, 'info.readMore')}</a>
+          </Card>
+        );
+      })}
+    </div>
+  </section>
+)}
+
+<p class="related-more">
+  <a class="link-arrow" href={sectionPath(locale, 'activities')}>{t(locale, 'related.activities')}</a>
+</p>

@@ -6,6 +6,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import EventLocation from '../../../components/EventLocation.astro';
 import FreshnessBadge from '../../../components/FreshnessBadge.astro';
 import LocationCard from '../../../components/LocationCard.astro';
+import RelatedPages from '../../../components/RelatedPages.astro';
 import { getLocaleDef, LOCALES, sectionPath, t, withBase, type SectionKey } from '../../../i18n';
 import {
   getActiveEvents,
@@ -22,6 +23,8 @@ import { buildEventIcs, formatDateRange, toRomeIsoDate, type EventRecord } from 
 import { getCuratedImage } from '../../../lib/images';
 import { localizedField, telHref } from '../../../lib/localize';
 import { guideRehypePlugins } from '../../../lib/rehype-links.mjs';
+import { isPartOf, nearest, nextInRing, relatedEvents } from '../../../lib/related';
+import { metaDescription, pageTitle } from '../../../lib/seo';
 import { eventJsonLd, faqJsonLd, guideJsonLd, placeJsonLd } from '../../../lib/structured-data';
 
 type DetailProps =
@@ -109,8 +112,11 @@ const backLabel = isBeachDetail
 
 const evData = props.sectionKey === 'events' ? props.event : null;
 const evText = evData ? getLocalizedEvent(evData, locale) : null;
-const pageTitle = `${props.sectionKey === 'events' ? evText!.title : props.entry.data.title} — ${t(locale, 'brand.name')}`;
-const pageDescription = props.sectionKey === 'events' ? evText!.summary : props.entry.data.summary;
+const title =
+  props.sectionKey === 'events'
+    ? pageTitle(evText!.title, props.event.startDate.slice(0, 4))
+    : (props.entry.data.seoTitle ?? pageTitle(props.entry.data.title));
+const pageDescription = metaDescription(props.sectionKey === 'events' ? evText!.summary : props.entry.data.summary);
 
 // The questions carry live answers (events of the day, businesses), so their Markdown is filled in and rendered here
 const isFaq = props.sectionKey === 'info' && alternateSlugs.it === 'domande-frequenti';
@@ -174,6 +180,30 @@ const structuredData = [
     ? faqJsonLd(faqText!, locale, urls.url)
     : null,
 ];
+
+// Pages worth reading next: they also let visitors and search engines reach every page from several others
+const activeEvents = getActiveEvents();
+const allPlaces = await getPlacesByLocale(locale);
+const position = evData ?? (props.sectionKey !== 'events' ? props.entry.data : {});
+const placeIndex = props.sectionKey === 'guide' ? allPlaces.findIndex((entry) => entry.id === props.entry.id) : -1;
+const nextPlace = placeIndex >= 0 ? nextInRing(allPlaces, placeIndex, 1) : [];
+const nearbyPlaces = nearest(
+  allPlaces.filter((_, i) => i !== placeIndex && !nextPlace.includes(allPlaces[i])),
+  position,
+  (entry) => entry.data,
+  3 - nextPlace.length,
+);
+const allGuides = await getGuidesByLocale(locale);
+const related =
+  props.sectionKey === 'events'
+    ? {
+        programme: [...activeEvents, ...getPastEvents()].filter((event) => isPartOf(event, props.event)),
+        events: relatedEvents(props.event, activeEvents, 3),
+        places: nearbyPlaces,
+      }
+    : props.sectionKey === 'guide'
+      ? { places: [...nearbyPlaces, ...nextPlace], events: nearest(activeEvents, position, (event) => event, 3) }
+      : { guides: nextInRing(allGuides, allGuides.findIndex((entry) => entry.id === props.entry.id), 3) };
 const guideAttachments =
   props.sectionKey === 'info' ? (props.entry.data.attachments ?? []) : [];
 ---
@@ -181,7 +211,7 @@ const guideAttachments =
 <BaseLayout
   locale={localeDef.code}
   currentSection={props.sectionKey}
-  title={pageTitle}
+  title={title}
   description={pageDescription}
   image={evImg ?? placeImg}
   structuredData={structuredData}
@@ -586,5 +616,7 @@ const guideAttachments =
         )}
       </>
     ) : null}
+
+    <RelatedPages locale={locale} {...related} />
   </main>
 </BaseLayout>
