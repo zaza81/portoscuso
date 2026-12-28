@@ -1,5 +1,6 @@
 ---
 title: "Ferry pour Carloforte : horaires, tarifs & règles des plages"
+seoTitle: "Ferry Portovesme–Carloforte : horaires et tarifs — Portoscuso"
 locale: "fr"
 translationSlug: "regole-e-collegamenti"
 category: "Règles & transports"

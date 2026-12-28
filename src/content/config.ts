@@ -4,6 +4,7 @@ const places = defineCollection({
   type: 'content',
   schema: z.object({
     title: z.string(),
+    seoTitle: z.string().optional(), // for search results, when the title on the page is too long
     locale: z.string(),
     translationSlug: z.string().optional(),
     category: z.string(),
@@ -24,6 +25,7 @@ const guides = defineCollection({
   type: 'content',
   schema: z.object({
     title: z.string(),
+    seoTitle: z.string().optional(), // for search results, when the title on the page is too long
     locale: z.string(),
     translationSlug: z.string().optional(),
     category: z.string(),
