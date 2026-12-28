@@ -77,6 +77,7 @@ import bizLunarossa from '../assets/businesses/lunarossa.jpg';
 import bizAncora from '../assets/businesses/l-ancora.jpg';
 import bizPanoramaHotel from '../assets/businesses/panorama-hotel.jpg';
 import bizHotelMistral from '../assets/businesses/hotel-mistral.jpg';
+import bizLeGinestre from '../assets/businesses/le-ginestre.jpg';
 import bizSuperMek from '../assets/businesses/super-mek.jpg';
 import ccnAlRistorantino from '../assets/businesses/ccn/al-ristorantino.jpg';
 import ccnAlthunnusTonnareSulcitane from '../assets/businesses/ccn/althunnus-tonnare-sulcitane.jpg';
@@ -758,6 +759,13 @@ export const BUSINESS_IMAGES: Record<number, CuratedImage> = {
     altEn: 'Comfortable hotel room — Hotel Mistral Portoscuso',
     credit: 'Foto illustrativa: Wikimedia Commons · CC BY 2.0',
     licenseUrl: 'https://creativecommons.org/licenses/by/2.0',
+  },
+  [-159]: {
+    src: bizLeGinestre,
+    altIt: 'Facciata del B&B Le Ginestre con persiane in legno e muretto in pietra',
+    altEn: 'Front of B&B Le Ginestre with wooden shutters and a stone wall',
+    credit: 'B&B Le Ginestre',
+    licenseUrl: 'https://www.beb.it/leginestrebb',
   },
   14085923625: {
     src: bizSuperMek,
