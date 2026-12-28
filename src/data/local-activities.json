@@ -441,6 +441,22 @@
   },
   {
     "osmType": "node",
+    "osmId": -159,
+    "name": "B&B Le Ginestre",
+    "group": "stay",
+    "categoryIt": "Bed & Breakfast",
+    "categoryEn": "Bed & Breakfast",
+    "lat": 39.216523,
+    "lon": 8.373932,
+    "address": "Via delle Ginestre 6",
+    "phone": "+39 340 121 0390",
+    "website": "https://www.beb.it/leginestrebb",
+    "mapsQuery": "B&B Le Ginestre, Via delle Ginestre 6, Portoscuso",
+    "notesIt": "Tre camere doppie con colazione inclusa, giardino e aria condizionata. Per i periodi di apertura chiama o guarda il sito.",
+    "notesEn": "Three double rooms with breakfast included, garden and air conditioning. Call or check the website for opening periods."
+  },
+  {
+    "osmType": "node",
     "osmId": -133,
     "name": "Althunnus — Tonnare Sulcitane",
     "group": "shop",
