@@ -347,6 +347,9 @@
     },
     "-132": {
       "alt": "Terrasse und Garten der Villa Rolù mit dem Meer im Hintergrund"
+    },
+    "-159": {
+      "alt": "Fassade des B&B Le Ginestre mit Holzläden und Steinmauer"
     }
   },
   "fr": {
@@ -697,6 +700,9 @@
     },
     "-132": {
       "alt": "Terrasse et jardin de la Villa Rolù, avec la mer au fond"
+    },
+    "-159": {
+      "alt": "Façade du B&B Le Ginestre avec volets en bois et muret en pierre"
     }
   }
 }
