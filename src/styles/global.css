@@ -389,6 +389,10 @@ h3 {
   margin-bottom: var(--space-10);
 }
 .grid-2[hidden], .grid-3[hidden] { display: none; }
+.town-intro { margin-top: var(--space-10); }
+.town-intro .grid-2 { display: grid; gap: var(--space-6); }
+.town-intro h3 { margin: 0 0 var(--space-2); }
+.town-intro p { margin: 0; max-width: 62ch; line-height: 1.7; }
 .section-footer {
   display: flex;
   justify-content: flex-end;
@@ -784,6 +788,10 @@ h3 {
 .event-section {
   margin-top: var(--space-8);
 }
+.event-section .grid-3 { margin-bottom: 0; }
+.related-more { margin-top: var(--space-6); }
+.past-events { margin: var(--space-8) 0 var(--space-10); }
+.past-events .grid-3 { margin: var(--space-4) 0 0; }
 .event-section h2 {
   font-size: 1.45rem;
   margin-bottom: var(--space-4);

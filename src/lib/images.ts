@@ -35,6 +35,7 @@ import coverPortoscusoFestaArt from '../assets/events/cover-portoscuso-festa-art
 import coverSaCenaPiscarori from '../assets/events/cover-sa-cena-piscarori.jpg';
 import coverArrusteddara from '../assets/events/cover-arrusteddara.jpg';
 import coverGemelliDiversi from '../assets/events/cover-gemelli-diversi-2026.jpg';
+import coverZirichiltaggia from '../assets/events/cover-zirichiltaggia-2026.jpg';
 import coverNatale from '../assets/events/cover-natale-2026.jpg';
 import locandinaNatale from '../assets/events/locandina-natale-2026.jpg';
 import locandinaEscursione from '../assets/events/locandina-escursione-punta-maiorchina-2026.jpg';
@@ -157,6 +158,7 @@ export type PlaceImageKey =
   | 'cover-sant-antoni-tonnaria'
   | 'cover-san-giovanni-battista'
   | 'cover-gemelli-diversi-2026'
+  | 'cover-zirichiltaggia-2026'
   | 'cover-natale-2026'
   | 'locandina-natale-2026'
   | 'locandina-escursione-punta-maiorchina-2026'
@@ -452,6 +454,14 @@ export const PLACE_IMAGES: Record<PlaceImageKey, CuratedImage> = {
     altEn: 'Poster for the Gemelli Diversi concert with the Sandro Murru DJ Show, 27 December 2026 on Lungomare Cristoforo Colombo',
     credit: 'Portoscuso in Festa · Comune di Portoscuso',
     licenseUrl: 'https://www.facebook.com/photo/?fbid=122216311952463267',
+    kind: 'graphic',
+  },
+  'cover-zirichiltaggia-2026': {
+    src: coverZirichiltaggia,
+    altIt: 'Locandina del concerto degli Zirichiltaggia, tributo a Fabrizio De André, 30 dicembre 2026 alle 18:30 a Paringianu',
+    altEn: 'Poster for the Zirichiltaggia concert, a tribute to Fabrizio De André, 30 December 2026 at 18:30 in Paringianu',
+    credit: 'Portoscuso in Festa · Comune di Portoscuso',
+    licenseUrl: 'https://www.facebook.com/photo/?fbid=122217091694463267',
     kind: 'graphic',
   },
   'cover-natale-2026': {

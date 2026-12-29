@@ -160,6 +160,12 @@ export async function guidePath(locale: string, italianSlug: string): Promise<st
   return `${sectionPath(locale, 'info')}${match ? `${leafSlug(match.id)}/` : ''}`;
 }
 
+/** Address of a place page in any language, found by its Italian file name. */
+export async function placePath(locale: string, italianSlug: string): Promise<string> {
+  const match = (await getPlacesByLocale(locale)).find((e) => leafSlug(e.id) === italianSlug || e.data.translationSlug === italianSlug);
+  return `${sectionPath(locale, 'guide')}${match ? `${leafSlug(match.id)}/` : ''}`;
+}
+
 export function leafSlug(entryId: string): string {
   const clean = entryId.replace(/\.md$/, '');
   const parts = clean.split('/');

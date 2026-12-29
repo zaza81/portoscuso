@@ -1,5 +1,6 @@
 ---
 title: "Traghetti per Carloforte: orari, prezzi e regole delle spiagge"
+seoTitle: "Traghetti Portovesme–Carloforte: orari e prezzi — Portoscuso"
 locale: "it"
 translationSlug: "rules-and-ferries"
 category: "Regole e Mobilità"
