@@ -1,5 +1,5 @@
 ---
-import { DEFAULT_LOCALE, homePath, LOCALES, t } from '../i18n';
+import { DEFAULT_LOCALE, homePath, LOCALES, t, withBase } from '../i18n';
 import { serializeJsonLd } from '../lib/structured-data';
 const homes = Object.fromEntries(LOCALES.map((loc) => [loc.code, homePath(loc.code)]));
 const absolute = (path: string) => (Astro.site ? new URL(path, Astro.site).href : undefined);
@@ -18,6 +18,7 @@ const website = {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Portoscuso</title>
+    <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href={withBase('/favicon.ico')} />
     {/* First supported browser language wins; anyone else gets English. Nothing is stored. */}
     <script is:inline define:vars={{ homes }}>
       const wanted = (navigator.languages || [navigator.language || '']).map((l) => l.slice(0, 2).toLowerCase());
