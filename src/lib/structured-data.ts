@@ -33,6 +33,8 @@ export function websiteJsonLd(args: { name: string; description: string; locale:
       name: 'Portoscuso',
       description: args.description,
       url: args.url,
+      // Same town in the sources search engines already know
+      sameAs: ['https://en.wikipedia.org/wiki/Portoscuso', 'https://www.italia.it/it/sardegna/portoscuso'],
       image: args.image,
       geo: geo(39.2043, 8.3796),
       containedInPlace: { '@type': 'AdministrativeArea', name: 'Sardegna' },
