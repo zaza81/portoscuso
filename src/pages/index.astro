@@ -1,6 +1,15 @@
 ---
-import { DEFAULT_LOCALE, homePath, LOCALES } from '../i18n';
+import { DEFAULT_LOCALE, homePath, LOCALES, t } from '../i18n';
+import { serializeJsonLd } from '../lib/structured-data';
 const homes = Object.fromEntries(LOCALES.map((loc) => [loc.code, homePath(loc.code)]));
+const absolute = (path: string) => (Astro.site ? new URL(path, Astro.site).href : undefined);
+// Search engines read the site's name from this address, and links to it should count for the Italian home.
+const website = {
+  '@type': 'WebSite',
+  name: 'Portoscuso',
+  alternateName: Astro.site?.hostname,
+  url: Astro.site?.href,
+};
 ---
 
 <!doctype html>
@@ -14,6 +23,9 @@ const homes = Object.fromEntries(LOCALES.map((loc) => [loc.code, homePath(loc.co
       const wanted = (navigator.languages || [navigator.language || '']).map((l) => l.slice(0, 2).toLowerCase());
       window.location.replace(homes[wanted.find((l) => homes[l]) || 'en']);
     </script>
+    <meta name="description" content={t(DEFAULT_LOCALE, 'site.description')} />
+    {Astro.site && <link rel="canonical" href={absolute(homePath(DEFAULT_LOCALE))} />}
+    <script is:inline type="application/ld+json" set:html={serializeJsonLd([website])} />
     <noscript>
       <meta http-equiv="refresh" content={`0;url=${homePath(DEFAULT_LOCALE)}`} />
     </noscript>

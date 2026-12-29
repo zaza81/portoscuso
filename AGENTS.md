@@ -22,7 +22,7 @@ Non-profit static web portal for Portoscuso (Sulcis, Sardinia), built with Astro
 8. **One card format (owner's request, 2026-12-23):** every listing uses `src/components/Card.astro` (picture, date or category, title, place, text, details, links). Do not write card markup by hand in pages.
 9. **Event pictures (organizer's permission, 2026-12-24):** posters, photos and videos published by [Portoscuso in Festa](https://www.facebook.com/portoscusoinfesta) may be hosted here, with credit and a link to the original post. This does not cover posts it shares from others or pictures signed by someone else. No recognizable children. Videos go in `public/video/` without audio. One listing per event: merge duplicates and redirect the old address in `astro.config.mjs`.
 
-10. **Links and search titles (owner's request, 2026-12-28):** detail pages end with `src/components/RelatedPages.astro` (choices in `src/lib/related.ts`). Titles and descriptions go through `src/lib/seo.ts`: town named once, 65 and 160 characters at most. When a title does not fit, add `seoTitle` to the page's Markdown.
+10. **Links and search titles (owner's request, 2026-12-28):** detail pages end with `src/components/RelatedPages.astro` (choices in `src/lib/related.ts`). Titles and descriptions go through `src/lib/seo.ts`: town named once, 65 and 160 characters at most. When a title does not fit, add `seoTitle` to the page's Markdown. The home answers the search "portoscuso" (owner's request, 2026-12-29): keep the name first in its title, description and `h1`, and `src/components/TownIntro.astro` with facts taken from the guides.
 
 ## Planning & Specs
 

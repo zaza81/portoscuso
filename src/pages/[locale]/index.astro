@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Card from '../../components/Card.astro';
 import EventCard from '../../components/EventCard.astro';
+import TownIntro from '../../components/TownIntro.astro';
 import WhatsAppBanner from '../../components/WhatsAppBanner.astro';
 import { homePath, LOCALES, sectionPath, t } from '../../i18n';
 import { getActiveEvents, guidePath } from '../../lib/content';
@@ -148,5 +149,7 @@ const quickLinks = [
         <a class="link-arrow" href={sectionPath(locale, 'info')} slot="actions">{t(locale, 'home.info.cta')}</a>
       </Card>
     </div>
+
+    <TownIntro locale={locale} />
   </main>
 </BaseLayout>

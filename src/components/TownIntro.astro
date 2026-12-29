@@ -1,0 +1,43 @@
+---
+import { t } from '../i18n';
+import { guidePath, placePath } from '../lib/content';
+
+/** What Portoscuso is, for visitors who only searched its name: where, what to see, beaches, ferry. */
+interface Props {
+  locale: string;
+}
+const { locale } = Astro.props;
+
+const GUIDES = new Set(['come-arrivare', 'regole-e-collegamenti']);
+
+/** Texts name their links by the Italian page: `[label](torre-spagnola)`. */
+const withLinks = (text: string) =>
+  Promise.all(
+    text.split(/(\[[^\]]+\]\([^)]+\))/).map(async (part) => {
+      const [, label, page] = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/) ?? [];
+      if (!page) return { label: part };
+      return { label, href: await (GUIDES.has(page) ? guidePath(locale, page) : placePath(locale, page)) };
+    }),
+  );
+
+const blocks = await Promise.all(
+  ['where', 'see', 'beaches', 'ferry'].map(async (key) => ({
+    title: t(locale, `home.town.${key}.title`),
+    parts: await withLinks(t(locale, `home.town.${key}.text`)),
+  })),
+);
+---
+
+<section class="town-intro">
+  <div class="sec-header">
+    <h2>{t(locale, 'home.town.title')}</h2>
+  </div>
+  <div class="grid-2">
+    {blocks.map((block) => (
+      <div>
+        <h3>{block.title}</h3>
+        <p>{block.parts.map((part) => (part.href ? <a href={part.href}>{part.label}</a> : part.label))}</p>
+      </div>
+    ))}
+  </div>
+</section>
