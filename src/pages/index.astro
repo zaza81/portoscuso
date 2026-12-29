@@ -1,5 +1,5 @@
 ---
-import { DEFAULT_LOCALE, homePath, LOCALES, t } from '../i18n';
+import { DEFAULT_LOCALE, homePath, LOCALES, t, withBase } from '../i18n';
 import { serializeJsonLd } from '../lib/structured-data';
 const homes = Object.fromEntries(LOCALES.map((loc) => [loc.code, homePath(loc.code)]));
 const absolute = (path: string) => (Astro.site ? new URL(path, Astro.site).href : undefined);
