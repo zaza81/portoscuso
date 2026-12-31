@@ -36,6 +36,7 @@ import coverSaCenaPiscarori from '../assets/events/cover-sa-cena-piscarori.jpg';
 import coverArrusteddara from '../assets/events/cover-arrusteddara.jpg';
 import coverGemelliDiversi from '../assets/events/cover-gemelli-diversi-2026.jpg';
 import coverZirichiltaggia from '../assets/events/cover-zirichiltaggia-2026.jpg';
+import coverBestChristmas from '../assets/events/cover-best-christmas-2026.jpg';
 import coverNatale from '../assets/events/cover-natale-2026.jpg';
 import locandinaNatale from '../assets/events/locandina-natale-2026.jpg';
 import locandinaEscursione from '../assets/events/locandina-escursione-punta-maiorchina-2026.jpg';
@@ -159,6 +160,7 @@ export type PlaceImageKey =
   | 'cover-san-giovanni-battista'
   | 'cover-gemelli-diversi-2026'
   | 'cover-zirichiltaggia-2026'
+  | 'cover-best-christmas-2026'
   | 'cover-natale-2026'
   | 'locandina-natale-2026'
   | 'locandina-escursione-punta-maiorchina-2026'
@@ -454,6 +456,14 @@ export const PLACE_IMAGES: Record<PlaceImageKey, CuratedImage> = {
     altEn: 'Poster for the Gemelli Diversi concert with the Sandro Murru DJ Show, 27 December 2026 on Lungomare Cristoforo Colombo',
     credit: 'Portoscuso in Festa · Comune di Portoscuso',
     licenseUrl: 'https://www.facebook.com/photo/?fbid=122216311952463267',
+    kind: 'graphic',
+  },
+  'cover-best-christmas-2026': {
+    src: coverBestChristmas,
+    altIt: 'Locandina della festa per bambini Best Christmas, 30 dicembre 2026 alle 15:30 sul Lungomare Cristoforo Colombo',
+    altEn: 'Poster for the children’s party Best Christmas, 30 December 2026 at 15:30 on Lungomare Cristoforo Colombo',
+    credit: 'Portoscuso in Festa · Comune di Portoscuso',
+    licenseUrl: 'https://www.facebook.com/photo/?fbid=122217363506463267',
     kind: 'graphic',
   },
   'cover-zirichiltaggia-2026': {

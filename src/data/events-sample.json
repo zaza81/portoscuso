@@ -22,12 +22,12 @@
     "detailsIt": [
       "Quasi tutti gli appuntamenti serali si tengono nella Sala Corpus della Tonnara Su Pranu. Il concerto dei Gemelli Diversi del 27 dicembre è stato all'aperto, sul Lungomare Cristoforo Colombo.",
       "Dal 19 dicembre l'associazione Sa Fabbrica espone un piccolo presepe al caseggiato della Tonnara e lavori artigianali in ceramica in Piazza Giovanni XXIII.",
-      "Rinviati a data da destinarsi: il concerto della OMA Big Band (previsto il 19 dicembre) e Best Christmas per bambini (previsto il 22 dicembre)."
+      "Rinviato a data da destinarsi: il concerto della OMA Big Band (previsto il 19 dicembre)."
     ],
     "detailsEn": [
       "Most evening events take place in Sala Corpus at Tonnara Su Pranu. The Gemelli Diversi concert on 27 December was outdoors, on Lungomare Cristoforo Colombo.",
       "From 19 December the association Sa Fabbrica shows a small nativity scene in the Tonnara buildings and handmade ceramics in Piazza Giovanni XXIII.",
-      "Postponed, new dates to be announced: the OMA Big Band concert (planned for 19 December) and Best Christmas for children (planned for 22 December)."
+      "Postponed, new date to be announced: the OMA Big Band concert (planned for 19 December)."
     ],
     "schedule": [
       {
@@ -99,6 +99,16 @@
         "descriptionIt": "Tango entre Islas: esibizione di Daniel Matta e Francesca Aneris, poi dalle 20:00 milonga aperta a tutti. Sala Corpus, ingresso gratuito.",
         "descriptionEn": "Tango entre Islas: a show by Daniel Matta and Francesca Aneris, then from 20:00 a milonga open to everyone. Sala Corpus, free entry.",
         "date": "2026-12-29"
+      },
+      {
+        "dayIt": "Mercoledì 30 Dicembre 2026",
+        "dayEn": "Wednesday 30 December 2026",
+        "time": "15:30",
+        "titleIt": "Best Christmas, festa per bambini",
+        "titleEn": "Best Christmas, children's party",
+        "descriptionIt": "Animazione e musica a cura di Angel Eventi. Lungomare Cristoforo Colombo, nella piazza sotto il Comune.",
+        "descriptionEn": "Entertainment and music by Angel Eventi. Lungomare Cristoforo Colombo, in the square below the town hall.",
+        "date": "2026-12-30"
       },
       {
         "dayIt": "Mercoledì 30 Dicembre 2026",
@@ -224,6 +234,38 @@
       "Zirichiltaggia are a Sardinian band, on stage since 2011.",
       "The same evening sees the opening of the district hall, with the photo exhibition “Paringianu”.",
       "The concert is part of the Portoscuso in Festa — Christmas 2026 programme."
+    ],
+    "externalLabel": "Evento su Facebook ↗",
+    "externalLabelEn": "Event on Facebook ↗"
+  },
+  {
+    "id": "best-christmas-portoscuso-2026",
+    "slug": "best-christmas-portoscuso-2026",
+    "title": "Best Christmas, festa per bambini",
+    "titleEn": "Best Christmas, Children's Party",
+    "categoryIt": "Festa per bambini",
+    "categoryEn": "Children's party",
+    "dateStatus": "confirmed",
+    "startDate": "2026-12-30",
+    "endDate": "2026-12-30",
+    "startTime": "15:30",
+    "location": "Lungomare Cristoforo Colombo",
+    "address": "Lungomare Cristoforo Colombo, 09010 Portoscuso (SU)",
+    "lat": 39.20305,
+    "lon": 8.37893,
+    "imageKey": "cover-best-christmas-2026",
+    "sourceEntity": "Portoscuso in Festa · Comune di Portoscuso",
+    "organizerContact": "Portoscuso in Festa · +39 0781 5111415",
+    "externalUrl": "https://www.facebook.com/events/1211431901332148",
+    "summaryIt": "Pomeriggio di Natale per bambini e famiglie sul lungomare di Portoscuso, con animazione e musica a cura di Angel Eventi.",
+    "summaryEn": "A Christmas afternoon for children and families on the Portoscuso seafront, with entertainment and music by Angel Eventi.",
+    "detailsIt": [
+      "La festa era prevista per il 22 dicembre ed è stata spostata al 30 per il maltempo.",
+      "L'appuntamento è nella piazza sotto il Comune e fa parte del cartellone Portoscuso in Festa — Natale 2026."
+    ],
+    "detailsEn": [
+      "The party was planned for 22 December and moved to the 30th because of bad weather.",
+      "It takes place in the square below the town hall and is part of the Portoscuso in Festa — Christmas 2026 programme."
     ],
     "externalLabel": "Evento su Facebook ↗",
     "externalLabelEn": "Event on Facebook ↗"
