@@ -279,7 +279,7 @@
       "details": [
         "Die meisten Abendveranstaltungen finden in der Sala Corpus der Tonnara Su Pranu statt. Das Konzert der Gemelli Diversi am 27. Dezember fand im Freien auf dem Lungomare Cristoforo Colombo statt.",
         "Seit dem 19. Dezember zeigt der Verein Sa Fabbrica eine kleine Krippe in den Gebäuden der Tonnara und handgefertigte Keramik auf der Piazza Giovanni XXIII.",
-        "Verschoben, neue Termine stehen noch nicht fest: das Konzert der OMA Big Band (geplant am 19. Dezember) und Best Christmas für Kinder (geplant am 22. Dezember)."
+        "Verschoben, neuer Termin steht noch nicht fest: das Konzert der OMA Big Band (geplant am 19. Dezember)."
       ],
       "externalLabel": "Aktuelles auf Facebook ↗",
       "visitorTips": [
@@ -322,6 +322,11 @@
           "day": "Dienstag, 29. Dezember 2026",
           "title": "Tango-Show & Milonga",
           "description": "Tango entre Islas: Show von Daniel Matta und Francesca Aneris, ab 20:00 Uhr Milonga für alle. Sala Corpus, Eintritt frei."
+        },
+        {
+          "day": "Mittwoch, 30. Dezember 2026",
+          "title": "Best Christmas, Kinderfest",
+          "description": "Animation und Musik von Angel Eventi. Lungomare Cristoforo Colombo, auf dem Platz unterhalb des Rathauses."
         },
         {
           "day": "Mittwoch, 30. Dezember 2026",
@@ -395,6 +400,16 @@
         "Zirichiltaggia ist eine sardische Band, die seit 2011 auf der Bühne steht.",
         "Am selben Abend wird das Ortsteilbüro mit der Fotoausstellung „Paringianu“ eingeweiht.",
         "Das Konzert gehört zum Programm Portoscuso in Festa — Weihnachten 2026."
+      ],
+      "externalLabel": "Veranstaltung auf Facebook ↗"
+    },
+    "best-christmas-portoscuso-2026": {
+      "title": "Best Christmas, Kinderfest",
+      "category": "Kinderfest",
+      "summary": "Weihnachtsnachmittag für Kinder und Familien an der Uferpromenade von Portoscuso, mit Animation und Musik von Angel Eventi.",
+      "details": [
+        "Das Fest war für den 22. Dezember geplant und wurde wegen schlechten Wetters auf den 30. verschoben.",
+        "Treffpunkt ist der Platz unterhalb des Rathauses. Das Fest gehört zum Programm Portoscuso in Festa — Weihnachten 2026."
       ],
       "externalLabel": "Veranstaltung auf Facebook ↗"
     }
@@ -679,7 +694,7 @@
       "details": [
         "La plupart des soirées ont lieu dans la Sala Corpus de la Tonnara Su Pranu. Le concert des Gemelli Diversi du 27 décembre a eu lieu en plein air, sur le Lungomare Cristoforo Colombo.",
         "Depuis le 19 décembre, l’association Sa Fabbrica présente une petite crèche dans les bâtiments de la Tonnara et des céramiques artisanales Piazza Giovanni XXIII.",
-        "Reportés à une date ultérieure : le concert de l’OMA Big Band (prévu le 19 décembre) et Best Christmas pour les enfants (prévu le 22 décembre)."
+        "Reporté à une date ultérieure : le concert de l’OMA Big Band (prévu le 19 décembre)."
       ],
       "externalLabel": "Actualités sur Facebook ↗",
       "visitorTips": [
@@ -722,6 +737,11 @@
           "day": "Mardi 29 décembre 2026",
           "title": "Tango Show & Milonga",
           "description": "Tango entre Islas : spectacle de Daniel Matta et Francesca Aneris, puis milonga ouverte à tous dès 20 h. Sala Corpus, entrée gratuite."
+        },
+        {
+          "day": "Mercredi 30 décembre 2026",
+          "title": "Best Christmas, fête pour enfants",
+          "description": "Animation et musique par Angel Eventi. Lungomare Cristoforo Colombo, sur la place en contrebas de la mairie."
         },
         {
           "day": "Mercredi 30 décembre 2026",
@@ -795,6 +815,16 @@
         "Les Zirichiltaggia sont un groupe sarde, sur scène depuis 2011.",
         "Le même soir a lieu l’inauguration de la maison de quartier, avec l’exposition photo « Paringianu ».",
         "Le concert fait partie du programme Portoscuso in Festa — Noël 2026."
+      ],
+      "externalLabel": "Événement sur Facebook ↗"
+    },
+    "best-christmas-portoscuso-2026": {
+      "title": "Best Christmas, fête pour enfants",
+      "category": "Fête pour enfants",
+      "summary": "Un après-midi de Noël pour les enfants et les familles sur le front de mer de Portoscuso, avec animation et musique par Angel Eventi.",
+      "details": [
+        "Prévue le 22 décembre, la fête a été reportée au 30 en raison du mauvais temps.",
+        "Elle a lieu sur la place en contrebas de la mairie et fait partie du programme Portoscuso in Festa — Noël 2026."
       ],
       "externalLabel": "Événement sur Facebook ↗"
     }
