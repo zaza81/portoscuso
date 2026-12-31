@@ -1,0 +1,21 @@
+---
+import { DEFAULT_LOCALE, homePath, LOCALES, t } from '../i18n';
+
+/**
+ * The bare address always opens the Italian home. This line, on that page only, offers visitors
+ * whose browser asks for another language the home they can read. Nothing is stored.
+ */
+const others = LOCALES.filter((loc) => loc.code !== DEFAULT_LOCALE);
+---
+
+<div class="lang-hint" data-nosnippet>
+  {others.map((loc) => (
+    <a class="wrap" href={homePath(loc.code)} lang={loc.code} hreflang={loc.code} hidden>{t(loc.code, 'langHint')}</a>
+  ))}
+</div>
+<script is:inline define:vars={{ known: LOCALES.map((loc) => loc.code) }}>
+  // First supported browser language wins; anyone else is offered English.
+  const wanted = (navigator.languages || [navigator.language || '']).map((l) => l.slice(0, 2).toLowerCase());
+  const link = document.querySelector(`.lang-hint a[lang="${wanted.find((l) => known.includes(l)) || 'en'}"]`);
+  if (link) link.hidden = false;
+</script>
