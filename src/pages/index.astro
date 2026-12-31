@@ -1,7 +1,7 @@
 ---
 import { DEFAULT_LOCALE, homePath, LOCALES, t, withBase } from '../i18n';
 import { serializeJsonLd } from '../lib/structured-data';
-const homes = Object.fromEntries(LOCALES.map((loc) => [loc.code, homePath(loc.code)]));
+const home = homePath(DEFAULT_LOCALE);
 const absolute = (path: string) => (Astro.site ? new URL(path, Astro.site).href : undefined);
 // Search engines read the site's name from this address, and links to it should count for the Italian home.
 const website = {
@@ -19,17 +19,15 @@ const website = {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Portoscuso</title>
     <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href={withBase('/favicon.ico')} />
-    {/* First supported browser language wins; anyone else gets English. Nothing is stored. */}
-    <script is:inline define:vars={{ homes }}>
-      const wanted = (navigator.languages || [navigator.language || '']).map((l) => l.slice(0, 2).toLowerCase());
-      window.location.replace(homes[wanted.find((l) => homes[l]) || 'en']);
+    {/* Always Italian (owner's request, 2026-12-31): choosing by browser language sent search engines to the
+        English home. LanguageHint.astro offers the other languages there. */}
+    <script is:inline define:vars={{ home }}>
+      window.location.replace(home + window.location.search + window.location.hash);
     </script>
     <meta name="description" content={t(DEFAULT_LOCALE, 'site.description')} />
-    {Astro.site && <link rel="canonical" href={absolute(homePath(DEFAULT_LOCALE))} />}
+    {Astro.site && <link rel="canonical" href={absolute(home)} />}
     <script is:inline type="application/ld+json" set:html={serializeJsonLd([website])} />
-    <noscript>
-      <meta http-equiv="refresh" content={`0;url=${homePath(DEFAULT_LOCALE)}`} />
-    </noscript>
+    <meta http-equiv="refresh" content={`0;url=${home}`} />
   </head>
   <body>
     <p>

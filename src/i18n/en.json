@@ -8,6 +8,7 @@
   "nav.primaryLabel": "Primary navigation",
   "nav.mobileLabel": "Mobile navigation",
   "nav.languageLabel": "Language selection",
+  "langHint": "Read this site in English →",
   "nav.events": "Events",
   "nav.activities": "Activities",
   "nav.guide": "Guide & History",

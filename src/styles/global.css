@@ -1017,6 +1017,15 @@ h3 {
 }
 
 /* PWA Mobile Install Prompt */
+.lang-hint { background: var(--color-surface-sand); }
+.lang-hint a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+.lang-hint a[hidden] { display: none; }
 .pwa-banner {
   background: var(--color-surface-sea-mid);
   color: var(--color-ink-inverse);

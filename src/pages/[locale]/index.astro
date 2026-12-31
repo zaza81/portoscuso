@@ -3,9 +3,10 @@ import { Image } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Card from '../../components/Card.astro';
 import EventCard from '../../components/EventCard.astro';
+import LanguageHint from '../../components/LanguageHint.astro';
 import TownIntro from '../../components/TownIntro.astro';
 import WhatsAppBanner from '../../components/WhatsAppBanner.astro';
-import { homePath, LOCALES, sectionPath, t } from '../../i18n';
+import { DEFAULT_LOCALE, homePath, LOCALES, sectionPath, t } from '../../i18n';
 import { getActiveEvents, guidePath } from '../../lib/content';
 import { getBusinessImage, getCuratedImage } from '../../lib/images';
 import { websiteJsonLd } from '../../lib/structured-data';
@@ -39,6 +40,7 @@ const quickLinks = [
     url: Astro.site && new URL(homePath(locale), Astro.site).href,
   })}
 >
+  {locale === DEFAULT_LOCALE && <LanguageHint />}
   <section class="hero-band">
     <div class="wrap hero-grid">
       <div>
